@@ -1,128 +1,644 @@
 {
   "id": "warmup-general-knowledge",
-  "name": "Warm-Up \u00b7 General Knowledge",
-  "badge": "Crowd pleasers",
-  "description": "Easy mixed trivia to get the room going before the big sets",
+  "name": "Warm-Up · Crowd Pleasers",
+  "badge": "Crowd Pleasers",
+  "description": "Fun, fast, feel-good pub icebreakers where every table has a shot",
   "questions": [
-    {
-      "q": "What is the capital of Australia?",
-      "answers": [
-        "Sydney",
-        "Canberra",
-        "Melbourne",
-        "Perth"
-      ],
-      "correct": 1,
-      "round": "Crowd Pleasers",
-      "fact": "Canberra was purpose-built as the compromise capital between Sydney and Melbourne."
-    },
     {
       "q": "How many hearts does an octopus have?",
       "answers": [
         "1",
         "2",
-        "3",
-        "8"
+        "8",
+        "3"
       ],
-      "correct": 2,
-      "round": "Crowd Pleasers",
-      "fact": "Two pump blood to the gills, one to the rest of the body."
+      "correct": 3,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Two pump blood to the gills and one pumps it to the rest of the body."
     },
     {
-      "q": "Which planet is closest to the Sun?",
+      "q": "Which planet in our solar system is closest to the Sun?",
       "answers": [
+        "Mercury",
         "Venus",
         "Earth",
-        "Mercury",
-        "Mars"
-      ],
-      "correct": 2,
-      "round": "Crowd Pleasers",
-      "fact": ""
-    },
-    {
-      "q": "In which year did South Africa win their first Rugby World Cup?",
-      "answers": [
-        "1995",
-        "2007",
-        "2003",
-        "2019"
+        "Neptune"
       ],
       "correct": 0,
-      "round": "Crowd Pleasers",
-      "fact": "Francois Pienaar lifted the trophy, with Nelson Mandela in the stands."
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Mercury orbits the Sun in just 88 Earth days."
     },
     {
-      "q": "What is the most consumed beverage in the world after water?",
+      "q": "What is the most consumed manufactured beverage in the world right after plain water?",
       "answers": [
         "Coffee",
-        "Beer",
         "Tea",
-        "Cola"
-      ],
-      "correct": 2,
-      "round": "Crowd Pleasers",
-      "fact": ""
-    },
-    {
-      "q": "Which city is South Africa's administrative capital?",
-      "answers": [
-        "Cape Town",
-        "Pretoria",
-        "Bloemfontein",
-        "Johannesburg"
+        "Beer",
+        "Orange Juice"
       ],
       "correct": 1,
-      "round": "Crowd Pleasers",
-      "fact": "SA has three capitals: executive Pretoria, legislative Cape Town, judicial Bloemfontein."
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Billions of cups of tea are brewed daily across Asia, Africa, and Europe."
     },
     {
-      "q": "What is the only mammal capable of true flight?",
+      "q": "How many minutes are there in one full 24-hour day?",
       "answers": [
-        "Flying squirrel",
-        "Sugar glider",
-        "Bat",
-        "Colugo"
-      ],
-      "correct": 2,
-      "round": "Crowd Pleasers",
-      "fact": ""
-    },
-    {
-      "q": "How many minutes are there in a full day?",
-      "answers": [
-        "1200",
-        "1440",
-        "1800",
+        "1,200",
+        "1,800",
+        "1,440",
         "960"
       ],
-      "correct": 1,
-      "round": "Crowd Pleasers",
-      "fact": ""
+      "correct": 2,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "24 hours multiplied by 60 minutes equals 1,440."
     },
     {
-      "q": "Which country has the most time zones?",
+      "q": "Thanks to its overseas territories scattered around the globe, which country spans the most time zones (12)?",
       "answers": [
         "Russia",
-        "USA",
+        "United States",
         "China",
         "France"
       ],
       "correct": 3,
-      "round": "Crowd Pleasers",
-      "fact": "France has 12 thanks to its overseas territories."
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Mainland China actually uses just one single time zone across the entire country!"
     },
     {
-      "q": "What is the smallest country in the world by area?",
+      "q": "What is the smallest independent country in the world by land area?",
       "answers": [
-        "Monaco",
-        "Nauru",
         "Vatican City",
-        "San Marino"
+        "Monaco",
+        "San Marino",
+        "Liechtenstein"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Enclave inside Rome covering just 0.49 square kilometres."
+    },
+    {
+      "q": "How many colours appear in a traditional rainbow?",
+      "answers": [
+        "6",
+        "7",
+        "8",
+        "5"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Red, Orange, Yellow, Green, Blue, Indigo, and Violet."
+    },
+    {
+      "q": "Which mighty European river flows through four capital cities — Vienna, Bratislava, Budapest, and Belgrade?",
+      "answers": [
+        "The Rhine",
+        "The Thames",
+        "The Seine",
+        "The Danube"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Flows 2,850 km from Germany's Black Forest to the Black Sea."
+    },
+    {
+      "q": "What do you call a word — such as \"RADAR\", \"LEVEL\", or \"RACECAR\" — that reads the exact same forwards and backwards?",
+      "answers": [
+        "A Palindrome",
+        "An Anagram",
+        "An Oxymoron",
+        "A Homonym"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Even dates like 02/02/2020 can be palindromes!"
+    },
+    {
+      "q": "How many days are there in the month of February during a standard (non-leap) year?",
+      "answers": [
+        "29 days",
+        "28 days",
+        "30 days",
+        "27 days"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Icebreaker Classics",
+      "fact": "Adds a 29th day once every leap year."
+    },
+    {
+      "q": "In Pixar's Finding Nemo, what bright orange-and-white striped reef fish are Nemo and his dad Marlin?",
+      "answers": [
+        "Angelfish",
+        "Blue Tang",
+        "Clownfish",
+        "Pufferfish"
       ],
       "correct": 2,
-      "round": "Crowd Pleasers",
-      "fact": ""
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Dory, voiced by Ellen DeGeneres, is a Pacific Regal Blue Tang."
+    },
+    {
+      "q": "What is the name of Shrek's talkative four-legged best friend voiced by Eddie Murphy?",
+      "answers": [
+        "Mule",
+        "Buster",
+        "Donkey",
+        "Barnaby"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Stole almost every scene in the 2001 animated smash."
+    },
+    {
+      "q": "In Disney's Frozen, what is the name of the cheerful talking snowman who dreams of summer and warm hugs?",
+      "answers": [
+        "Sven",
+        "Kristoff",
+        "Marshmallow",
+        "Olaf"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Sven is Kristoff's loyal reindeer!"
+    },
+    {
+      "q": "Who was dubbed the \"King of Rock and Roll\" and lived at Graceland Mansion in Memphis, Tennessee?",
+      "answers": [
+        "Elvis Presley",
+        "Chuck Berry",
+        "Buddy Holly",
+        "Johnny Cash"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Graceland remains the second most-visited house in America after the White House."
+    },
+    {
+      "q": "In Toy Story, what is the name of the pull-string cowboy doll voiced by Tom Hanks?",
+      "answers": [
+        "Buzz Lightyear",
+        "Sheriff Woody",
+        "Jessie",
+        "Bullseye"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "\"There's a snake in my boot!\""
+    },
+    {
+      "q": "Which iconic British pop group walked barefoot across a zebra crossing on the cover of their 1969 album Abbey Road?",
+      "answers": [
+        "The Beach Boys",
+        "The Bee Gees",
+        "The Beatles",
+        "Oasis"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Paul McCartney was the barefoot Beatle on the crosswalk."
+    },
+    {
+      "q": "In the Home Alone Christmas movies, what is the first name of the resourceful boy accidentally left behind by his family?",
+      "answers": [
+        "Buzz",
+        "Fuller",
+        "Charlie",
+        "Kevin"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Played by Macaulay Culkin as Kevin McCallister."
+    },
+    {
+      "q": "Which singer is famous worldwide as the \"Queen of Pop\" with 80s hits like \"Like a Prayer\" and \"Material Girl\"?",
+      "answers": [
+        "Madonna",
+        "Cher",
+        "Cyndi Lauper",
+        "Kylie Minogue"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Best-selling female recording artist of all time."
+    },
+    {
+      "q": "What colour is the grumpy monster Oscar who lives inside a trash can on Sesame Street?",
+      "answers": [
+        "Blue",
+        "Green",
+        "Red",
+        "Purple"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "He actually started out orange in Season 1 before turning his famous mossy green!"
+    },
+    {
+      "q": "In Titanic (1997), what priceless blue diamond necklace does Rose wear for her portrait?",
+      "answers": [
+        "The Star of Africa",
+        "The Blue Moon",
+        "The Heart of the Ocean",
+        "The Hope Emerald"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Pop, Tunes & Screen",
+      "fact": "Inspired by the real-life Hope Diamond."
+    },
+    {
+      "q": "Which instrument has 88 black and white keys?",
+      "answers": [
+        "Accordion",
+        "Harpsichord",
+        "Pipe Organ",
+        "Piano"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "52 white keys and 36 black keys."
+    },
+    {
+      "q": "What do bees collect from flowers to turn into honey back at the hive?",
+      "answers": [
+        "Nectar",
+        "Pollen",
+        "Tree Sap",
+        "Morning Dew"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Bees carry pollen on their legs for protein, while nectar is evaporated into honey."
+    },
+    {
+      "q": "Which zodiac sign is represented by a pair of twins?",
+      "answers": [
+        "Libra",
+        "Gemini",
+        "Pisces",
+        "Sagittarius"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Named after Castor and Pollux in Greek mythology."
+    },
+    {
+      "q": "If you freeze carbon dioxide gas into a solid block used for stage fog effects, what is it commonly called?",
+      "answers": [
+        "Liquid Nitrogen",
+        "Blue Ice",
+        "Dry Ice",
+        "Hard Frost"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Sublimates straight from solid to misty gas without melting into water."
+    },
+    {
+      "q": "How many zeros are written in one billion (modern international short scale)?",
+      "answers": [
+        "6 zeros",
+        "8 zeros",
+        "12 zeros",
+        "9 zeros"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "1,000,000,000 — a thousand million."
+    },
+    {
+      "q": "Which continent is completely uninhabited by native reptiles or snakes and holds roughly 70% of Earth's fresh water in ice?",
+      "answers": [
+        "Antarctica",
+        "Europe",
+        "North America",
+        "Australia"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Technically also the largest polar desert on Earth."
+    },
+    {
+      "q": "What is a baby kangaroo called?",
+      "answers": [
+        "A Kit",
+        "A Joey",
+        "A Foal",
+        "A Calf"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Koalas, wombats, and opossums also have joeys!"
+    },
+    {
+      "q": "On a standard computer QWERTY keyboard, which letter sits directly between Q and E?",
+      "answers": [
+        "A",
+        "R",
+        "W",
+        "S"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Literally spelling Q-W-E-R-T-Y across the top row!"
+    },
+    {
+      "q": "Which human organ is capable of regenerating itself back to full size even if over half of it is surgically removed?",
+      "answers": [
+        "The Spleen",
+        "The Kidney",
+        "The Pancreas",
+        "The Liver"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "The only internal human organ with natural full-scale tissue regeneration."
+    },
+    {
+      "q": "On remote Easter Island (Rapa Nui) in the Pacific, what are the hundreds of giant carved volcanic-stone human figures called?",
+      "answers": [
+        "Moai",
+        "Totems",
+        "Obelisks",
+        "Gargoyles"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Everyday Brain Ticklers",
+      "fact": "Most Moai actually have full torsos buried deep beneath centuries of soil!"
+    },
+    {
+      "q": "Which country gave the world Neapolitan pizza, espresso, and tiramisu?",
+      "answers": [
+        "France",
+        "Italy",
+        "Greece",
+        "Spain"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Traditional Margherita pizza proudly displays the red, white, and green of the Italian flag."
+    },
+    {
+      "q": "Which famous hazelnut-and-cocoa spread was created in Piedmont, Italy by baker Pietro Ferrero when cocoa was scarce after WWII?",
+      "answers": [
+        "Biscoff",
+        "Nutella",
+        "Marmite",
+        "speculoos"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Today Nutella uses roughly a quarter of the entire world's hazelnut supply!"
+    },
+    {
+      "q": "From which type of nut is traditional almond marzipan paste made?",
+      "answers": [
+        "Hazelnut",
+        "Cashew",
+        "Macadamia",
+        "Almond"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Ground almonds kneaded with sugar and honey."
+    },
+    {
+      "q": "Which sparkling French wine can legally only bear its famous name if produced in its namesake region northeast of Paris?",
+      "answers": [
+        "Champagne",
+        "Prosecco",
+        "Cava",
+        "Cap Classique"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "In South Africa, bottle-fermented bubbly made the same way is proudly called Cap Classique."
+    },
+    {
+      "q": "What pungent kitchen bulb is famously said in folklore to ward off vampires?",
+      "answers": [
+        "Red Onion",
+        "Garlic",
+        "Ginger Root",
+        "Horseradish"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Rich in allicin, which gives crushed garlic its unmistakable bite."
+    },
+    {
+      "q": "Which dark roasted bean is brewed to pull a shot of espresso for a flat white or cappuccino?",
+      "answers": [
+        "Cocoa bean",
+        "Vanilla pod",
+        "Coffee bean",
+        "Tonka bean"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Technically the seed inside a bright red coffee cherry."
+    },
+    {
+      "q": "What Japanese dish pairs seasoned vinegared rice with sliced seafood, vegetables, or nori seaweed?",
+      "answers": [
+        "Ramen",
+        "Tempura",
+        "Dim Sum",
+        "Sushi"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "\"Sushi\" actually refers to the seasoned vinegared rice, not raw fish (\"sashimi\")!"
+    },
+    {
+      "q": "Which spice — harvested by hand from purple crocus flower stigmas — is ounce-for-ounce the most expensive spice in the world?",
+      "answers": [
+        "Saffron",
+        "Vanilla",
+        "Cinnamon",
+        "Turmeric"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "It takes roughly 150,000 crocus flowers to harvest a single kilogram of saffron."
+    },
+    {
+      "q": "What crisp snack was supposedly invented in 1853 when chef George Crum sliced potatoes paper-thin for a fussy diner?",
+      "answers": [
+        "French fries",
+        "Potato crisps (chips)",
+        "Onion rings",
+        "Pretzels"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Originally called \"Saratoga Chips\" in New York."
+    },
+    {
+      "q": "Which green citrus fruit is traditionally wedged alongside salt for a classic tequila shot or Margarita?",
+      "answers": [
+        "Grapefruit",
+        "Lime",
+        "Blood Orange",
+        "Kumquat"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Food, Drink & Good Times",
+      "fact": "Salt softens the burn and fresh lime juice balances the earthy agave."
+    },
+    {
+      "q": "How many rings interlock on the official Olympic flag?",
+      "answers": [
+        "6 rings",
+        "4 rings",
+        "7 rings",
+        "5 rings"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Representing the five inhabited continents united in sport."
+    },
+    {
+      "q": "In the classic wooden block-stacking party game Jenga, how many wooden blocks sit side-by-side in each horizontal layer at the start?",
+      "answers": [
+        "4 blocks per layer",
+        "5 blocks per layer",
+        "3 blocks per layer",
+        "2 blocks per layer"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "54 precision-cut blocks stacked 18 layers high — \"Jenga\" means \"to build\" in Swahili!"
+    },
+    {
+      "q": "What tall iron lattice landmark in Paris was built for the 1889 World's Fair and grows ~15 cm taller in summer heat?",
+      "answers": [
+        "Arc de Triomphe",
+        "The Eiffel Tower",
+        "Notre-Dame Spire",
+        "Sacré-Cœur"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Thermal expansion causes the iron structure to expand slightly on hot summer days."
+    },
+    {
+      "q": "Which majestic striped big cat is the largest wild feline species on Earth?",
+      "answers": [
+        "African Lion",
+        "Jaguar",
+        "Siberian / Bengal Tiger",
+        "Snow Leopard"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "No two tigers share the same stripe pattern — even their skin underneath is striped!"
+    },
+    {
+      "q": "If you add up all the pips across every face of a single standard six-sided die, what is the total?",
+      "answers": [
+        "18",
+        "24",
+        "20",
+        "21"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Opposite faces on a proper die always add up to 7 (three pairs of 7 = 21)."
+    },
+    {
+      "q": "Which classic puzzle toy invented by Hungarian sculptor Ernő Rubik in 1974 has six coloured faces of nine stickers each?",
+      "answers": [
+        "Rubik's Cube",
+        "Jenga Tower",
+        "Tangram",
+        "Etch A Sketch"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Over 450 million Rubik's Cubes have been sold worldwide."
+    },
+    {
+      "q": "What navigational instrument always points toward magnetic north?",
+      "answers": [
+        "A Sextant",
+        "A Compass",
+        "A Barometer",
+        "A Sundial"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "First used for maritime navigation during China's Song Dynasty."
+    },
+    {
+      "q": "Which tall spotted African mammal has the same number of neck vertebrae as a human (seven), despite its two-metre neck?",
+      "answers": [
+        "Okapi",
+        "Kudu",
+        "Giraffe",
+        "Camel"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Each giraffe neck vertebra can be over 25 cm long!"
+    },
+    {
+      "q": "What do the letters \"VIP\" stand for?",
+      "answers": [
+        "Verified Inner Pass",
+        "Valued Invited Patron",
+        "Venue Priority Pass",
+        "Very Important Person"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Popularised in aviation during the 1940s for high-ranking passengers."
+    },
+    {
+      "q": "Which American city is nicknamed \"The Big Apple\" and features Central Park and Times Square?",
+      "answers": [
+        "New York City",
+        "Los Angeles",
+        "Las Vegas",
+        "Miami"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Crowd Favourites",
+      "fact": "Popularised by 1920s sportswriter John J. Fitz Gerald."
+    },
+    {
+      "q": "How many teeth does a full adult human set typically include (counting all four wisdom teeth)?",
+      "answers": [
+        "28 teeth",
+        "32 teeth",
+        "36 teeth",
+        "24 teeth"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Children first grow 20 baby teeth before developing 32 permanent adult teeth."
+    },
+    {
+      "q": "At what temperature do the Celsius and Fahrenheit scales read the exact same number?",
+      "answers": [
+        "0 degrees",
+        "-32 degrees",
+        "-40 degrees",
+        "100 degrees"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "-40°C is equal to -40°F!"
+    },
+    {
+      "q": "How many seconds are there in one hour?",
+      "answers": [
+        "1,800 seconds",
+        "6,000 seconds",
+        "2,400 seconds",
+        "3,600 seconds"
+      ],
+      "correct": 3,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "60 minutes multiplied by 60 seconds."
     }
   ]
 }

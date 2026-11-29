@@ -1,0 +1,644 @@
+{
+  "id": "set-13-heists-weird-wild-facts",
+  "name": "Set 13: Heists, Con Artists & Wild Facts",
+  "badge": "Set 13 • Strange But True",
+  "description": "Audacious Heists, Prison Breaks, Bizarre Nature & Unbelievable Pub Bets",
+  "questions": [
+    {
+      "q": "In 1962, Frank Morris and the Anglin brothers escaped from Alcatraz Island prison using a makeshift raft stitched together from 50 of what prison-issue items?",
+      "answers": [
+        "Canvas mailbags",
+        "Woollen blankets",
+        "Leather boots",
+        "Rubberised raincoats"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "They also sculpted papier-mâché dummy heads with real human hair from the prison barbershop!"
+    },
+    {
+      "q": "In November 1971, a man in a suit calling himself \"D.B. Cooper\" hijacked a Boeing 727, collected $200,000 ransom, and vanished forever by doing what?",
+      "answers": [
+        "Parachuting out the rear airstair into a stormy night over Washington state",
+        "Slipping into the baggage hold in Mexico",
+        "Disguising himself as the co-pilot",
+        "Boarding a waiting speedboat in Seattle"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Remains the only unsolved commercial aviation hijacking in FBI history."
+    },
+    {
+      "q": "When Vincenzo Peruggia stole the Mona Lisa from the Louvre in Paris in 1911, how did the former museum handyman walk out with it?",
+      "answers": [
+        "He abseiled through a skylight",
+        "He hid in a broom closet overnight and walked out with the painting under his white worker's smock",
+        "He swapped it with a fake during a fire drill",
+        "He bribed four night guards with champagne"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Because Louvre staff wore white smocks, nobody looked twice as he strolled out the front door!"
+    },
+    {
+      "q": "Which real-life master impostor posed as a Pan Am pilot, paediatric doctor, and prosecutor before turning 21 — inspiring Leonardo DiCaprio's Catch Me If You Can?",
+      "answers": [
+        "Jordan Belfort",
+        "Charles Ponzi",
+        "Frank Abagnale Jr.",
+        "Victor Lustig"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Later consulted on cheque fraud prevention for decades."
+    },
+    {
+      "q": "In 1925, smooth-talking con artist Victor Lustig famously tricked a French scrap-metal dealer into paying him a fortune to buy which Paris landmark — TWICE?",
+      "answers": [
+        "The Louvre Pyramid",
+        "Notre-Dame's bells",
+        "Versailles Palace gates",
+        "The Eiffel Tower"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Convinced the buyer the French government secretly needed to scrap the Eiffel Tower because upkeep was too expensive!"
+    },
+    {
+      "q": "During London's 2015 Hatton Garden Easter weekend heist, what surprised police most when they finally caught the mastermind gang?",
+      "answers": [
+        "Most of the burglars were retired pensioners in their 60s and 70s (\"The Diamond Wheezers\")",
+        "They used trained ferrets to pull alarm wires",
+        "They dug in from the River Thames",
+        "They returned half the gems with an apology note"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Oldest gang member Brian Reader was 76 years old and rode the bus to the crime scene using his senior pass!"
+    },
+    {
+      "q": "In 1963's \"Great Train Robbery\" in England, thieves rigged a trackside signal to stop a Royal Mail night train travelling between London and which Scottish city?",
+      "answers": [
+        "Edinburgh",
+        "Glasgow",
+        "Aberdeen",
+        "Inverness"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Made off with £2.6 million (worth over £60 million today) in 120 mailbags."
+    },
+    {
+      "q": "Notorious 1920s Chicago prohibition gangster Al Capone avoided murder convictions for years, only to be sent to federal prison for 11 years on what charge?",
+      "answers": [
+        "Unpaid parking tickets",
+        "Mail fraud",
+        "Income tax evasion",
+        "Counterfeiting nickels"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Even illegal bootlegging profits were ruled taxable income by the US Supreme Court."
+    },
+    {
+      "q": "Which Boston art museum still hangs empty frames on its walls and offers a $10 million reward after two men dressed as police officers stole 13 masterpieces in 1990?",
+      "answers": [
+        "Isabella Stewart Gardner Museum",
+        "Guggenheim Museum",
+        "Smithsonian Institution",
+        "Getty Center"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "Over $500 million worth of Rembrandt, Vermeer, and Degas works remain missing."
+    },
+    {
+      "q": "After whom is a fraudulent financial pyramid scheme named, where early investors are paid solely using new investors' money?",
+      "answers": [
+        "Charles Ponzi",
+        "Bernie Madoff",
+        "Arthur Ferguson",
+        "Gregor MacGregor"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Legendary Heists & Daring Escapes",
+      "fact": "In 1920 Boston, Ponzi promised 50% returns in 45 days using international postal reply coupons."
+    },
+    {
+      "q": "Which Australian marsupial famously produces cube-shaped droppings so they stack neatly on rocks to mark territory without rolling away?",
+      "answers": [
+        "Platypus",
+        "Wombat",
+        "Tasmanian Devil",
+        "Quokka"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Won researchers an Ig Nobel Prize in Physics for working out how its intestines mould cubes!"
+    },
+    {
+      "q": "What unusual anatomical location houses the heart of a shrimp?",
+      "answers": [
+        "In the tip of its tail",
+        "Inside its largest claw",
+        "In its head (cephalothorax)",
+        "Underneath its eye stalks"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "A shrimp's head and thorax are fused under a single protective shell."
+    },
+    {
+      "q": "Which playful marine mammals hold hands while floating on their backs asleep so they don't drift apart in ocean currents?",
+      "answers": [
+        "Bottlenose dolphins",
+        "Harbour seals",
+        "Manatees",
+        "Sea otters"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Groups of resting sea otters are called a \"raft\"."
+    },
+    {
+      "q": "What colour is a polar bear's actual skin underneath its thick coat of translucent fur?",
+      "answers": [
+        "Jet black",
+        "Snow white",
+        "Pale pink",
+        "Silver grey"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Black skin absorbs warming sunlight while hollow transparent hairs scatter light to look white!"
+    },
+    {
+      "q": "Which bird is the ONLY bird species capable of flying backwards as well as hovering effortlessly in mid-air?",
+      "answers": [
+        "Kingfisher",
+        "Hummingbird",
+        "Barn Swallow",
+        "Peregrine Falcon"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Its wings beat in a figure-eight pattern up to 80 times per second."
+    },
+    {
+      "q": "If a group of crows is famously called \"a murder\", what delightfully polite collective noun describes a group of owls?",
+      "answers": [
+        "A Senate",
+        "A Choir",
+        "A Parliament",
+        "A Conspiracy"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Conspiracy is actually the collective noun for lemurs — owls form a Parliament!"
+    },
+    {
+      "q": "Which bizarre egg-laying Australian mammal has a duck-like bill, beaver tail, no stomach, glows bluish-green under UV light, and venomous ankle spurs on males?",
+      "answers": [
+        "Echidna",
+        "Bandicoot",
+        "Numbat",
+        "Platypus"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "When British scientists saw the first preserved platypus in 1799, they thought someone had sewn a duck onto a beaver as a prank!"
+    },
+    {
+      "q": "Roughly how many hours per day does a koala spend sleeping to conserve energy from its low-calorie eucalyptus diet?",
+      "answers": [
+        "18 to 22 hours a day",
+        "8 to 10 hours a day",
+        "12 hours a day",
+        "4 hours a day"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Eucalyptus leaves are tough, fibrous, and mildly toxic, taking huge energy to digest."
+    },
+    {
+      "q": "Which tiny colourful crustacean packs the fastest punch in the animal kingdom — striking with the acceleration of a .22 bullet and boiling the water around its claws?",
+      "answers": [
+        "Pistol crab",
+        "Mantis shrimp",
+        "Hermit lobster",
+        "Krill"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Aquariums have to use thick acrylic because mantis shrimp routinely shatter standard glass tanks!"
+    },
+    {
+      "q": "Why can't a crocodile stick its tongue out at you?",
+      "answers": [
+        "Crocodiles have no tongue at all",
+        "Its teeth lock over the front",
+        "Its tongue is attached to the floor of its mouth by a membrane",
+        "Only saltwater crocodiles have tongues"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Bizarre Animal Kingdom",
+      "fact": "Keeps the airway sealed underwater while snapping at prey."
+    },
+    {
+      "q": "Botanically speaking, which of these is genuinely a BERRY, whereas a strawberry is NOT?",
+      "answers": [
+        "A raspberry",
+        "A blackberry",
+        "An almond",
+        "A banana"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Bananas, avocados, tomatoes, and watermelons are true botanical berries — strawberries aren't!"
+    },
+    {
+      "q": "Despite his nickname \"Little Corporal\", how tall was French Emperor Napoleon Bonaparte compared to the average Frenchman of his era?",
+      "answers": [
+        "Slightly ABOVE average height (~1.69 m / 5 ft 6.5 in)",
+        "Under 1.45 m (4 ft 9 in)",
+        "Over 1.95 m (6 ft 5 in)",
+        "Exactly 1.50 m (4 ft 11 in)"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Old French \"pouces\" (inches) were longer than British inches — 5'2\" in French units was ~5'6.5\" in English!"
+    },
+    {
+      "q": "In which country were crisp, fortune-slip \"Fortune Cookies\" actually popularised and first served in restaurants?",
+      "answers": [
+        "Mainland China",
+        "The United States (California)",
+        "Thailand",
+        "Korea"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Adapted by Japanese-American bakers in California from Japanese tsujiura senbei crackers!"
+    },
+    {
+      "q": "Surprisingly, which US state sits geographically closest to the African continent?",
+      "answers": [
+        "Florida",
+        "Maine",
+        "North Carolina",
+        "Texas"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Quoddy Head, Maine is ~5,075 km from Morocco — over 600 km closer to Africa than Florida!"
+    },
+    {
+      "q": "How long did the shortest war in recorded history — the 1896 Anglo-Zanzibar War — last from first shot to surrender?",
+      "answers": [
+        "3 days",
+        "6 hours",
+        "12 minutes",
+        "38 to 45 minutes"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Started at 09:02 AM on 27 August 1896 and ended before 09:45 AM!"
+    },
+    {
+      "q": "When bulls charge at a Spanish matador's bright red muleta cape, what actually triggers the bull to charge?",
+      "answers": [
+        "The whipping movement of the cape — cattle are red-green colour-blind",
+        "The scent of red dye",
+        "The reflection of ultraviolet light",
+        "Bulls hate the colour crimson instinctively"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "MythBusters proved bulls charge white, blue, and red capes identically ONLY when they move."
+    },
+    {
+      "q": "Cleopatra lived closer in time to the invention of the iPhone and Moon landing than she did to the construction of which Egyptian monument?",
+      "answers": [
+        "The Lighthouse of Alexandria",
+        "The Great Pyramid of Giza",
+        "Luxor Temple's Roman court",
+        "The Aswan Dam"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Great Pyramid (~2560 BC) was already 2,500+ years old when Cleopatra ruled (30 BC)!"
+    },
+    {
+      "q": "What were chainsaws originally invented by two Scottish doctors in the 1780s to assist with?",
+      "answers": [
+        "Felling Scottish highland pines",
+        "Cuttingblocks of river ice",
+        "Surgical bone cutting during difficult childbirths (symphysiotomy)",
+        "Whale blubber processing"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "A tiny hand-cranked surgical chain knife invented over a century before timber chainsaws!"
+    },
+    {
+      "q": "What country actually borders the longest continuous land frontier with France?",
+      "answers": [
+        "Spain",
+        "Germany",
+        "Belgium",
+        "Brazil"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "French Guiana in South America is an integral part of France, sharing a 730 km border with Brazil!"
+    },
+    {
+      "q": "In the nursery rhyme \"Humpty Dumpty\", how many times does the poem state that Humpty Dumpty is an egg?",
+      "answers": [
+        "Zero — it never mentions an egg once!",
+        "Once",
+        "Twice",
+        "Three times"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Bar Bets & Common Myths Exposed",
+      "fact": "Originating as a riddle, artists like Lewis Carroll's illustrator John Tenniel drew him as an egg later."
+    },
+    {
+      "q": "On Germany's unrestricted Autobahn highways, why is it strictly illegal to run out of fuel?",
+      "answers": [
+        "Fuel trucks are banned on highways",
+        "Stopping needlessly is treated as preventable driver negligence endangering traffic",
+        "Cars are impounded for emissions",
+        "Only electric cars may stop"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Running dry on the Autobahn is considered avoidable human error rather than a mechanical breakdown."
+    },
+    {
+      "q": "In 1932, the Australian military deployed soldiers armed with Lewis machine guns to wage — and embarrassingly lose — a \"war\" against 20,000 of what crop-raiding animals?",
+      "answers": [
+        "Kangaroos",
+        "Dingos",
+        "Emus (The Great Emu War)",
+        "Wild Camels"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "After firing nearly 10,000 rounds, Major Meredith admitted the emus had guerrilla command skills matching any army!"
+    },
+    {
+      "q": "Which chewy product has been banned from sale and import in Singapore (except for therapeutic dental/nicotine gum) since 1992 to keep subways and pavements spotless?",
+      "answers": [
+        "Bubble tea pearls",
+        "Sunflower seeds",
+        "Toffee apples",
+        "Chewing gum"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Introduced after vandals stuck chewing gum onto MRT train door sensors, halting trains."
+    },
+    {
+      "q": "Before selling video games like Mario and Zelda, what product did Nintendo originally manufacture when founded in Kyoto back in 1889?",
+      "answers": [
+        "Handmade playing cards (Hanafuda)",
+        "Wooden abacuses",
+        "Silk kites",
+        "Clockwork tin trains"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Nintendo was already nearly 100 years old when the NES console launched!"
+    },
+    {
+      "q": "What everyday sticky fastener was invented in 1941 by Swiss engineer George de Mestral after picking burdock plant burrs off his dog's fur after an alpine walk?",
+      "answers": [
+        "Duct tape",
+        "Velcro",
+        "Zippers",
+        "Post-it Notes"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Blended the French words \"velours\" (velvet) and \"crochet\" (hook)."
+    },
+    {
+      "q": "How did engineer Percy Spencer accidentally discover microwave oven cooking in 1945 while working with radar magnetrons?",
+      "answers": [
+        "His mug of tea boiled over on a Submarine",
+        "A pigeon roasted on a radio mast",
+        "A chocolate/peanut bar melted inside his trouser pocket next to an active radar tube",
+        "His wristwatch glowed in the dark"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "The very second food he intentionally tested with it was popcorn kernels!"
+    },
+    {
+      "q": "Why did the Michelin TYRE company originally start publishing restaurant star guides in France in 1900?",
+      "answers": [
+        "Because André Michelin married a famous Parisian chef",
+        "To rate truck-stop mechanics",
+        "As a wartime food rationing handbook",
+        "To encourage motorists to drive further on road trips and wear out more tyres"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Fewer than 3,000 cars existed in all of France in 1900 — Michelin wanted people driving!"
+    },
+    {
+      "q": "What famous book of superlatives was commissioned in 1954 by Sir Hugh Beaver, managing director of an Irish brewery, to settle arguments in pubs?",
+      "answers": [
+        "Guinness World Records",
+        "Ripley's Believe It or Not!",
+        "Wisden Almanack",
+        "Brewer's Dictionary"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Yes — Guinness World Records is literally the exact same Guinness stout company!"
+    },
+    {
+      "q": "What popular bubbly medicine was originally sold in 19th-century pharmacies before John Pemberton's Atlanta soda fountain turned it into the world's biggest soft drink?",
+      "answers": [
+        "Fanta",
+        "Coca-Cola",
+        "Sprite",
+        "Red Bull"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "First sold for five cents a glass at Jacob's Pharmacy in Atlanta in 1886."
+    },
+    {
+      "q": "What unusual item was briefly worth more than a luxury canal house in Amsterdam during the famous Dutch speculative bubble of 1637?",
+      "answers": [
+        "A nutmeg seed",
+        "A porcelain teacup",
+        "A single rare Tulip bulb",
+        "A block of Gouda cheese"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Strange Laws, Origins & Quirky History",
+      "fact": "Known to economists forever as \"Tulip Mania\"."
+    },
+    {
+      "q": "Aside from identical twins' DNA, which other patterned body feature — alongside fingerprints — is completely unique to every individual human?",
+      "answers": [
+        "Your kneecap shape",
+        "Your eyelash count",
+        "Your earlobe thickness",
+        "Your tongue print (and iris pattern)"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Every human tongue has a unique map of ridges and taste papillae."
+    },
+    {
+      "q": "Where is the smallest bone in the entire human body — the stapes (stirrup), roughly the size of a grain of rice — located?",
+      "answers": [
+        "Inside the middle ear",
+        "In the tip of the little toe",
+        "At the bridge of the nose",
+        "Inside the thumb joint"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Vibrates to transmit sound waves into the inner ear."
+    },
+    {
+      "q": "On which scorching planet in our solar system is a single day (one full rotation on its axis) actually LONGER than its entire year around the Sun?",
+      "answers": [
+        "Mercury",
+        "Venus",
+        "Jupiter",
+        "Mars"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Venus takes 243 Earth days to spin once, but only 225 Earth days to orbit the Sun — and spins backwards!"
+    },
+    {
+      "q": "Why will Neil Armstrong's Apollo 11 bootprints on the Moon remain sharp for millions of years?",
+      "answers": [
+        "NASA sprayed sealant on the lunar soil",
+        "Lunar gravity freezes dust solid",
+        "The Moon has no atmosphere, wind, or liquid rain to erode them",
+        "Solar radiation turns footprints into glass"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Only micrometeorite impacts slowly disturb lunar regolith over millions of years."
+    },
+    {
+      "q": "About what percentage of human DNA is shared with a common chimpanzee?",
+      "answers": [
+        "Roughly 75%",
+        "Roughly 84%",
+        "Roughly 60%",
+        "Roughly 98.8%"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Humans even share around 60% of fundamental cellular genes with a banana!"
+    },
+    {
+      "q": "Why do astronauts grow up to 5 centimetres taller temporarily while living aboard the International Space Station?",
+      "answers": [
+        "Without gravity compressing their spine, fluid expands the discs between their vertebrae",
+        "Their leg bones stretch permanently",
+        "Space suits pull their shoulders upward",
+        "Zero gravity increases growth hormone"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "They shrink right back to normal height within days of returning to Earth's gravity."
+    },
+    {
+      "q": "Which human muscle — measured by the force it can exert relative to its compact size when biting down — is the strongest single muscle for its weight?",
+      "answers": [
+        "The Tongue",
+        "The Masseter (jaw muscle)",
+        "The Bicep",
+        "The Calf muscle"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Human molars can clamp down with over 70–90 kg of bite force!"
+    },
+    {
+      "q": "Roughly how long does it take sunlight travelling at 300,000 km/s to reach Earth from the surface of the Sun?",
+      "answers": [
+        "Instantaneously (0.5 seconds)",
+        "About 45 minutes",
+        "About 8 minutes and 20 seconds",
+        "About 2 hours"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "When you look at a sunset, you are seeing the Sun as it was 8 minutes ago!"
+    },
+    {
+      "q": "In space, if two clean, uncoated pieces of the exact same metal touch each other in a vacuum, what surprising physics phenomenon happens?",
+      "answers": [
+        "They repel like magnets",
+        "They shatter like dry ice",
+        "They generate sparks",
+        "They permanently fuse together (\"cold welding\")"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "With no layer of air oxidation separating the atoms, the metal atoms don't \"know\" they belong to separate pieces!"
+    },
+    {
+      "q": "Which ancient food found sealed inside 3,000-year-old Egyptian pharaohs' tombs was discovered by archaeologists to still be completely unspoiled and edible?",
+      "answers": [
+        "Pure Honey",
+        "Dried Figs",
+        "Salted Lamb",
+        "Olive Oil"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Human Body & Space Oddities",
+      "fact": "Low moisture and natural acidity prevent bacteria from growing in sealed pure honey indefinitely."
+    },
+    {
+      "q": "Despite spanning over 5,000 kilometres from east to west, how many official time zones does all of mainland China operate on?",
+      "answers": [
+        "5 time zones",
+        "4 time zones",
+        "1 single time zone",
+        "7 time zones"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Every city across mainland China runs on Beijing Standard Time (UTC+8)."
+    },
+    {
+      "q": "In what year was the world's first text message (SMS) — reading \"Merry Christmas\" — sent over the Vodafone network?",
+      "answers": [
+        "1996",
+        "1989",
+        "1992",
+        "1999"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Sent on December 3, 1992 by engineer Neil Papworth from a PC to an Orbitel 901 handset."
+    },
+    {
+      "q": "How many eyelids does a camel have on EACH eye to shield its vision during desert sandstorms?",
+      "answers": [
+        "2 eyelids",
+        "4 eyelids",
+        "1 eyelid",
+        "3 eyelids"
+      ],
+      "correct": 3,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Two eyelids with long lashes plus a third translucent nictitating membrane that wipes sideways like a windscreen wiper!"
+    }
+  ]
+}

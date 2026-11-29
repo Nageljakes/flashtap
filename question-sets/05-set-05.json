@@ -65,16 +65,16 @@
       "fact": "An eight-sided octagon."
     },
     {
-      "q": "In golf, what is the term used for when a player finishes a hole two strokes over par?",
+      "q": "In badminton, what is the cone-shaped feathered projectile hit back and forth over the net officially called?",
       "answers": [
-        "Bogey",
-        "Double Bogey",
-        "Birdie",
-        "Eagle"
+        "A Wiffleball",
+        "A Pelota",
+        "A Shuttlecock",
+        "A Puck"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 1 · Easy Pints & Everyday Smarts",
-      "fact": "One over = Bogey; two over = Double Bogey."
+      "fact": "Traditionally crafted with 16 overlapping goose feathers embedded into a rounded cork base."
     },
     {
       "q": "What is the common English name for the constellation called the 'Suiderkruis' in Afrikaans?",
@@ -101,16 +101,16 @@
       "fact": "Created in Birmingham, England by Anthony E. Pratt in 1944."
     },
     {
-      "q": "What gas makes up approximately 78% of the Earth's atmosphere?",
+      "q": "What is the chemical symbol for Gold on the periodic table of elements?",
       "answers": [
-        "Oxygen",
-        "Nitrogen",
-        "Carbon Dioxide",
-        "Argon"
+        "Ag",
+        "Au",
+        "Gd",
+        "Go"
       ],
       "correct": 1,
       "round": "Round 1 · Easy Pints & Everyday Smarts",
-      "fact": "Nitrogen ~78%, Oxygen ~21%, Argon ~0.9%."
+      "fact": "Derived from the Latin word \"aurum\", meaning shining dawn."
     },
     {
       "q": "Which fruit is dried in the sun to become a raisin?",
@@ -389,28 +389,28 @@
       "fact": "From Cape Malay tradition: seasoned with curry, tamarind, and turmeric."
     },
     {
-      "q": "Which Namibian beer, brewed under the German Purity Law with only malted barley, hops, and water, is famous across South Africa?",
+      "q": "What hearty traditional Xhosa dish of slow-cooked stamped maize (samp) and sugar beans was famously Nelson Mandela's favourite meal?",
       "answers": [
-        "Windhoek Lager",
-        "Tafel Lager",
-        "Castle Draught",
-        "Hansa Pilsener"
+        "Morogo",
+        "Ting",
+        "Dombolo",
+        "Umngqusho"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Meat on the Coals, Sauces & Breweries",
+      "fact": "Slow-simmered with butter, onions, potatoes, and mild chilli."
+    },
+    {
+      "q": "What iconic no-bake South African fridge dessert layers coconut Tennis biscuits with whipped cream, caramel, and bright green mint-crisp chocolate?",
+      "answers": [
+        "Peppermint Crisp Tart",
+        "Tipsy Tart",
+        "Cremora Tart",
+        "Hertzoggie"
       ],
       "correct": 0,
       "round": "Round 4 · Meat on the Coals, Sauces & Breweries",
-      "fact": "Brewed by Namibia Breweries Limited in Windhoek since 1920."
-    },
-    {
-      "q": "What is the traditional South African sweet confection made of a tart pastry crust filled with baked custard and dusted with cinnamon?",
-      "answers": [
-        "Koeksister",
-        "Hertzoggie",
-        "Melktert (Milk Tart)",
-        "Malva Pudding"
-      ],
-      "correct": 2,
-      "round": "Round 4 · Meat on the Coals, Sauces & Breweries",
-      "fact": "Melktert: smooth, cinnamon-dusted custard perfection."
+      "fact": "No South African Sunday lunch is complete without a dish of Peppermint Crisp Tart in the fridge."
     },
     {
       "q": "What is the term used in wine tasting for the aroma profile of an aged wine as opposed to a young wine?",
@@ -581,16 +581,16 @@
       "fact": "The freestanding bell tower of Pisa Cathedral in Italy."
     },
     {
-      "q": "What international wall dividing an iconic European city fell on 9 November 1989, marking the end of the Cold War era?",
+      "q": "Which Scottish scientist accidentally discovered Penicillin in 1928 after noticing mould killing bacteria in a petri dish?",
       "answers": [
-        "The Warsaw Wall",
-        "The Berlin Wall",
-        "The Iron Curtain Wall",
-        "The Danube Wall"
+        "Alexander Fleming",
+        "Louis Pasteur",
+        "Edward Jenner",
+        "Joseph Lister"
       ],
-      "correct": 1,
+      "correct": 0,
       "round": "Round 5 · World History, Inventions & Discoveries",
-      "fact": "The fall of the Berlin Wall reunited East and West Germany."
+      "fact": "Revolutionised modern medicine and earned the 1945 Nobel Prize."
     },
     {
       "q": "Which ancient civilization built the colossal stone monument known as the Great Sphinx at Giza?",
@@ -629,16 +629,16 @@
       "fact": "Standard breakwater dolosse weigh approximately 20 tons each."
     },
     {
-      "q": "In what calendar year did the historic Apollo 11 moon landing take place?",
+      "q": "In what calendar year did the RMS Titanic sink in the North Atlantic Ocean on her maiden voyage?",
       "answers": [
-        "1967",
-        "1968",
-        "1969",
-        "1970"
+        "1908",
+        "1912",
+        "1915",
+        "1920"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "July 1969."
+      "fact": "Struck an iceberg late on April 14 and sank in the early hours of April 15, 1912."
     }
   ]
 }

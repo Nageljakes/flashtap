@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Money in the Bag · Host Screen</title>
+  <link rel="stylesheet" href="/moneybag/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="tb-btn" href="/platform">← Main Menu</a>
+      <span class="brand-pill">💰 MONEY IN THE BAG</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="tb-btn shooter" id="shooter-btn" title="Pick a random online player for a surprise free shooter">🥃 Drop Shooter</button>
+      <button type="button" class="tb-btn" id="pause-btn" title="Pause or resume (P)">⏸ Pause (P)</button>
+      <button type="button" class="tb-btn" id="mute-btn" title="Mute or unmute sound &amp; voice">🔊 Sound On</button>
+      <button type="button" class="tb-btn danger" id="stop-btn" title="Stop game and return to lobby or main menu">⏹ Stop Game</button>
+    </div>
+  </header>
+
+  <main id="app" class="host-app"></main>
+  <div id="floats"></div>
+  <canvas id="confetti"></canvas>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/moneybag/host.js"></script>
+</body>
+</html>

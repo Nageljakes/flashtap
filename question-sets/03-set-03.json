@@ -65,16 +65,16 @@
       "fact": "February 29 gives a leap year 366 days."
     },
     {
-      "q": "What is the capital city of Australia?",
+      "q": "What is the capital city of the Czech Republic, nicknamed \"The City of a Hundred Spires\"?",
       "answers": [
-        "Sydney",
-        "Melbourne",
-        "Canberra",
-        "Brisbane"
+        "Prague",
+        "Budapest",
+        "Warsaw",
+        "Vienna"
       ],
-      "correct": 2,
+      "correct": 0,
       "round": "Round 1 · Rapid-Fire Pub Trivia",
-      "fact": "Canberra was selected in 1908 as a compromise between Sydney and Melbourne."
+      "fact": "Famous for its 14th-century Charles Bridge and medieval Astronomical Clock."
     },
     {
       "q": "In South African slang, if someone says 'nou-nou', roughly when do they mean?",
@@ -101,16 +101,16 @@
       "fact": "Tuned E-A-D-G-B-E."
     },
     {
-      "q": "Which planet in our solar system is nicknamed 'The Red Planet'?",
+      "q": "Which planet in our solar system is famous for its spectacular icy ring system?",
       "answers": [
-        "Venus",
-        "Mars",
-        "Jupiter",
-        "Mercury"
+        "Neptune",
+        "Saturn",
+        "Uranus",
+        "Venus"
       ],
       "correct": 1,
       "round": "Round 1 · Rapid-Fire Pub Trivia",
-      "fact": "Iron oxide (rust) on Mars's surface gives it a reddish hue."
+      "fact": "Saturn's rings span over 280,000 km across yet are often only tens of metres thick."
     },
     {
       "q": "What is the main spirit used to make a classic Margarita cocktail?",
@@ -245,28 +245,28 @@
       "fact": "The All Blacks defeated France 29-9 at Eden Park, Auckland."
     },
     {
-      "q": "Which legendary British rock band recorded the operatic masterpiece 'Bohemian Rhapsody' in 1975?",
+      "q": "Which British hard-rock band wrote \"Smoke on the Water\" after watching a flare gun burn down the Montreux Casino over Lake Geneva?",
       "answers": [
-        "Led Zeppelin",
-        "Queen",
-        "The Rolling Stones",
-        "The Who"
+        "Black Sabbath",
+        "Uriah Heep",
+        "Rainbow",
+        "Deep Purple"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Round 3 · Rock Anthems & Legendary Cinema",
-      "fact": "Fronted by Freddie Mercury, on their album A Night at the Opera."
+      "fact": "Features Ritchie Blackmore's four-chord riff known to every guitarist on Earth."
     },
     {
-      "q": "In the 1984 sci-fi action film The Terminator, what is Arnold Schwarzenegger's immortal five-word catchphrase?",
+      "q": "In the 1995 historical epic Braveheart, which 13th-century Scottish warrior does Mel Gibson portray?",
       "answers": [
-        "I will find you",
-        "I'll be back",
-        "Hasta la vista baby",
-        "Get to the chopper"
+        "William Wallace",
+        "Rob Roy MacGregor",
+        "Robert the Bruce",
+        "Connor MacLeod"
       ],
-      "correct": 1,
+      "correct": 0,
       "round": "Round 3 · Rock Anthems & Legendary Cinema",
-      "fact": "'I'll be back' was spoken at the police precinct desk before he drives a car through the front doors."
+      "fact": "Won five Academy Awards including Best Picture and Best Director."
     },
     {
       "q": "Which South African rock band had huge hits in the late 90s and 2000s with songs like 'Bubblegum On My Sole' and 'Genie'?",
@@ -293,28 +293,28 @@
       "fact": "Sung by Timon and Pumbaa."
     },
     {
-      "q": "Which Australian hard rock band released the timeless 1980 rock anthem 'Back in Black'?",
+      "q": "Fronted by Sting on bass and vocals, which trio topped the charts in 1983 with \"Every Breath You Take\"?",
       "answers": [
-        "INXS",
-        "Midnight Oil",
-        "AC/DC",
-        "Silverchair"
+        "Genesis",
+        "The Police",
+        "Supertramp",
+        "Talking Heads"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Round 3 · Rock Anthems & Legendary Cinema",
-      "fact": "Their first album featuring new singer Brian Johnson following Bon Scott's death."
+      "fact": "Joined by Andy Summers on guitar and Stewart Copeland on drums."
     },
     {
-      "q": "In the Lord of the Rings trilogy, what creature continuously refers to the One Ring as 'My Precious'?",
+      "q": "In Pirates of the Caribbean, what is the name of Captain Jack Sparrow's beloved black-sailed ship?",
       "answers": [
-        "Sauron",
-        "Saruman",
-        "Gollum",
-        "Bilbo Baggins"
+        "The Flying Dutchman",
+        "The Black Pearl",
+        "Queen Anne's Revenge",
+        "The Interceptor"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Round 3 · Rock Anthems & Legendary Cinema",
-      "fact": "Portrayed by Andy Serkis via groundbreaking motion capture."
+      "fact": "Commanded by Johnny Depp's eccentric pirate captain."
     },
     {
       "q": "What British spy's signature cocktail order is a vodka martini, 'shaken, not stirred'?",
@@ -557,16 +557,16 @@
       "fact": "The City of Light, home to the Eiffel Tower and the Louvre."
     },
     {
-      "q": "Which mammal is known as the fastest land animal in the world, capable of sprinting over 100 km/h?",
+      "q": "Which large African mammal is responsible for deeply worn river trails and secretes a natural reddish \"blood sweat\" sunscreen?",
       "answers": [
-        "Springbok",
-        "Cheetah",
-        "Lion",
-        "Blue Wildebeest"
+        "White Rhinoceros",
+        "Cape Buffalo",
+        "Hippopotamus",
+        "African Warthog"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 5 · Safari, Wildlife & World Capitals",
-      "fact": "Cheetahs can accelerate from 0 to 95 km/h in under 3 seconds."
+      "fact": "Hippos secrete hipposudoric acid to protect their skin from sunburn and bacteria."
     },
     {
       "q": "Which South African bay along the Garden Route is renowned globally as one of the best land-based whale-watching spots?",
@@ -617,16 +617,16 @@
       "fact": "Approximately 1,000 km of boundary fencing."
     },
     {
-      "q": "In what calendar year did South Africa win its second Rugby World Cup in Paris under captain John Smit?",
+      "q": "How many Big Five animal species are represented on the current series of South African Rand banknotes?",
       "answers": [
-        "2003",
-        "2007",
-        "2011",
-        "2015"
+        "3",
+        "4",
+        "None",
+        "All 5"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "20 October 2007: Springboks 15 - England 6."
+      "fact": "R10 Rhino, R20 Elephant, R50 Lion, R100 Buffalo, and R200 Leopard."
     },
     {
       "q": "How many total test runs did Jacques Kallis score in his international Test cricket career?",

@@ -1,0 +1,644 @@
+{
+  "id": "set-12-streaming-modern-pop",
+  "name": "Set 12: Binge-Watchers & Modern Pop",
+  "badge": "Set 12 • Streaming & Hits",
+  "description": "Netflix Megahits, Prestige TV, 2000s–2020s Chart Bangers & Blockbusters",
+  "questions": [
+    {
+      "q": "In Breaking Bad, what street alias does high-school chemistry teacher Walter White adopt when his blue crystal hits Albuquerque?",
+      "answers": [
+        "Oppenheimer",
+        "Schrödinger",
+        "Heisenberg",
+        "Scarface"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Named after German quantum physicist Werner Heisenberg."
+    },
+    {
+      "q": "In Netflix's Stranger Things, what terrifying parallel dimension lurks directly beneath the town of Hawkins, Indiana?",
+      "answers": [
+        "The Netherworld",
+        "The Shadow Realm",
+        "The Black Lodge",
+        "The Upside Down"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Home to the Demogorgon, Mind Flayer, and Vecna."
+    },
+    {
+      "q": "In Game of Thrones, what is the ominous three-word motto of House Stark of Winterfell?",
+      "answers": [
+        "Winter Is Coming",
+        "Hear Me Roar",
+        "Fire and Blood",
+        "Ours Is the Fury"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Unlike other houses, the Starks issue a warning rather than a boast."
+    },
+    {
+      "q": "In Peaky Blinders, which Irish actor plays icy Birmingham gang boss Tommy Shelby?",
+      "answers": [
+        "Colin Farrell",
+        "Cillian Murphy",
+        "Tom Hardy",
+        "Michael Fassbender"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Later won the Best Actor Oscar for Oppenheimer."
+    },
+    {
+      "q": "In the global Netflix phenomenon Squid Game, what number tracksuit does indebted protagonist Seong Gi-hun wear?",
+      "answers": [
+        "001",
+        "218",
+        "456",
+        "067"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "456 desperate contestants competing for 45.6 billion Korean won."
+    },
+    {
+      "q": "In the US sitcom The Office, what paper company employs Michael Scott, Jim Halpert, and Dwight Schrute in Scranton?",
+      "answers": [
+        "Wernham Hogg",
+        "Initech",
+        "Sterling Cooper",
+        "Dunder Mifflin"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Wernham Hogg was the paper merchant in the original UK version."
+    },
+    {
+      "q": "In Yellowstone, which Hollywood star plays Montana ranch patriarch John Dutton?",
+      "answers": [
+        "Kevin Costner",
+        "Harrison Ford",
+        "Sam Elliott",
+        "Jeff Bridges"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Owner of the massive Yellowstone Dutton Ranch."
+    },
+    {
+      "q": "In Apple TV's feel-good comedy Ted Lasso, what fictional Premier League football club is American gridiron coach Ted hired to manage?",
+      "answers": [
+        "Wrexham AFC",
+        "AFC Richmond",
+        "West Ham United",
+        "Melchester Rovers"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Home of the Greyhounds and the \"BELIEVE\" locker-room sign."
+    },
+    {
+      "q": "In HBO's The Last of Us, what real-world parasitic fungus mutates to turn humans into \"Clickers\"?",
+      "answers": [
+        "Penicillium",
+        "Psilocybe",
+        "Cordyceps",
+        "Truffle spore"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "In real life, Ophiocordyceps actually hijacks carpenter ants in tropical rainforests!"
+    },
+    {
+      "q": "In Money Heist (La Casa de Papel), which famous 20th-century Spanish surrealist painter inspires the red-jumpsuit gang's moustachioed masks?",
+      "answers": [
+        "Pablo Picasso",
+        "Francisco Goya",
+        "Joan Miró",
+        "Salvador Dalí"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Prestige TV & Streaming Giants",
+      "fact": "Paired with the Italian resistance folk anthem \"Bella Ciao\"."
+    },
+    {
+      "q": "Which Canadian superstar spent a record-shattering run atop the Billboard charts with his 80s-inspired synthwave anthem \"Blinding Lights\"?",
+      "answers": [
+        "The Weeknd",
+        "Drake",
+        "Shawn Mendes",
+        "Justin Bieber"
+      ],
+      "correct": 0,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "Officially crowned Billboard's #1 Hot 100 song of all time."
+    },
+    {
+      "q": "Which British singer-songwriter names his albums after mathematical symbols like +, x, ÷, and =, giving us \"Shape of You\" and \"Bad Habits\"?",
+      "answers": [
+        "Sam Smith",
+        "Ed Sheeran",
+        "Harry Styles",
+        "George Ezra"
+      ],
+      "correct": 1,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "\"Shape of You\" was the first song in history to pass 3 billion streams on Spotify."
+    },
+    {
+      "q": "In 2014, Mark Ronson teamed up with which singer to deliver the unstoppable wedding-and-bar funk smash \"Uptown Funk\"?",
+      "answers": [
+        "Pharrell Williams",
+        "Justin Timberlake",
+        "Bruno Mars",
+        "Usher"
+      ],
+      "correct": 2,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "\"Don't believe me, just watch!\""
+    },
+    {
+      "q": "Which Detroit rapper won the Academy Award for Best Original Song for \"Lose Yourself\" from the movie 8 Mile?",
+      "answers": [
+        "50 Cent",
+        "Kendrick Lamar",
+        "Jay-Z",
+        "Eminem"
+      ],
+      "correct": 3,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "\"His palms are sweaty, knees weak, arms are heavy — mom's spaghetti!\""
+    },
+    {
+      "q": "Which powerhouse British vocalist sang the sweeping 2012 James Bond theme song \"Skyfall\" as well as \"Rolling in the Deep\"?",
+      "answers": [
+        "Adele",
+        "Amy Winehouse",
+        "Dua Lipa",
+        "Florence Welch"
+      ],
+      "correct": 0,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "Her album 21 sold over 31 million copies worldwide."
+    },
+    {
+      "q": "Which Las Vegas rock band made \"Mr. Brightside\" (2003) a permanent fixture that has stayed on the UK Singles Chart for over 400 weeks?",
+      "answers": [
+        "Kings of Leon",
+        "The Killers",
+        "Arctic Monkeys",
+        "Foo Fighters"
+      ],
+      "correct": 1,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "Written by Brandon Flowers and Dave Keuning — arguably the ultimate millennial pub singalong."
+    },
+    {
+      "q": "Which global pop icon broke every concert-grossing record in history with her 2023–2024 billion-dollar \"Eras Tour\"?",
+      "answers": [
+        "Beyoncé",
+        "Lady Gaga",
+        "Taylor Swift",
+        "Rihanna"
+      ],
+      "correct": 2,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "First concert tour ever to surpass $1 billion — and then $2 billion — in revenue."
+    },
+    {
+      "q": "In 2012, South Korean artist PSY broke YouTube's view counter with which horse-riding dance craze?",
+      "answers": [
+        "Despacito",
+        "Macarena",
+        "Dynamite",
+        "Gangnam Style"
+      ],
+      "correct": 3,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "First video on YouTube ever to hit 1 billion views."
+    },
+    {
+      "q": "Which Colombian superstar sang the 2010 FIFA World Cup anthem \"Waka Waka (This Time for Africa)\" alongside Cape Town band Freshlyground?",
+      "answers": [
+        "Shakira",
+        "Jennifer Lopez",
+        "Camila Cabello",
+        "Karol G"
+      ],
+      "correct": 0,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "\"Tsamina mina, eh eh!\""
+    },
+    {
+      "q": "Which masked French electronic duo collaborated with Pharrell Williams and Nile Rodgers on the 2013 disco revival hit \"Get Lucky\"?",
+      "answers": [
+        "David Guetta",
+        "Daft Punk",
+        "Justice",
+        "Swedish House Mafia"
+      ],
+      "correct": 1,
+      "round": "Round 2 · 2000s–2020s Chart Bangers",
+      "fact": "Thomas Bangalter and Guy-Manuel de Homem-Christo in their trademark robot helmets."
+    },
+    {
+      "q": "In the John Wick action franchise starring Keanu Reeves, what tragedy pushes the retired hitman back into the criminal underworld in the first film?",
+      "answers": [
+        "His brother is kidnapped in Rome",
+        "The Continental Hotel burns down",
+        "Gangsters steal his vintage Mustang and kill his beagle puppy",
+        "His gold coins are forged"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "The puppy, Daisy, was a final gift from his late wife."
+    },
+    {
+      "q": "In The Hunger Games starring Jennifer Lawrence, which numbered coal-mining district does Katniss Everdeen volunteer from to save her sister Prim?",
+      "answers": [
+        "District 1",
+        "District 7",
+        "District 13",
+        "District 12"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "\"I volunteer as tribute!\""
+    },
+    {
+      "q": "In James Cameron's Avatar films, what is the name of the lush, bioluminescent alien moon inhabited by the tall blue Na'vi?",
+      "answers": [
+        "Pandora",
+        "Arrakis",
+        "Endor",
+        "LV-426"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Avatar (2009) remains the highest-grossing box-office movie in history."
+    },
+    {
+      "q": "What 2023 summer cinema phenomenon paired Greta Gerwig's Barbie opening on the exact same weekend as Christopher Nolan's Oppenheimer?",
+      "answers": [
+        "Oppiebie",
+        "Barbenheimer",
+        "Pinkhattan",
+        "BombShell"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Turned a double-feature marathon into a global cultural event."
+    },
+    {
+      "q": "In Denis Villeneuve's Dune films, what giant creatures guard the precious spice Melange beneath the desert sands of Arrakis?",
+      "answers": [
+        "Sarlaccs",
+        "Kraken",
+        "Sandworms (Shai-Hulud)",
+        "Graboids"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Fremen warriors ride them across the deep desert using maker hooks."
+    },
+    {
+      "q": "In The Hangover (2009), which retired heavyweight boxing legend do Stu, Phil, and Alan find waiting in their trashed Las Vegas hotel suite — looking for his pet tiger?",
+      "answers": [
+        "Evander Holyfield",
+        "Lennox Lewis",
+        "Floyd Mayweather",
+        "Mike Tyson"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Complete with air-drumming to Phil Collins' \"In the Air Tonight\"!"
+    },
+    {
+      "q": "Which actor portrayed Batman across Christopher Nolan's acclaimed Dark Knight trilogy (2005–2012)?",
+      "answers": [
+        "Christian Bale",
+        "Robert Pattinson",
+        "George Clooney",
+        "Val Kilmer"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Alongside Heath Ledger's unforgettable Oscar-winning Joker."
+    },
+    {
+      "q": "In Mad Max: Fury Road (2015), largely filmed in the Namib Desert, which South African-born Oscar winner played Imperator Furiosa?",
+      "answers": [
+        "Margot Robbie",
+        "Charlize Theron",
+        "Emily Blunt",
+        "Rebecca Ferguson"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Born in Benoni, Gauteng."
+    },
+    {
+      "q": "In The Wolf of Wall Street (2013), Leonardo DiCaprio plays real-life stockbroker Jordan Belfort alongside which actor as his chaotic partner Donnie Azoff?",
+      "answers": [
+        "Matthew McConaughey",
+        "Miles Teller",
+        "Jonah Hill",
+        "Seth Rogen"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Jonah Hill famously took union minimum pay ($60k) just to work with Martin Scorsese."
+    },
+    {
+      "q": "In Casino Royale (2006), what high-stakes card game replaces baccarat at the Montenegro table between Daniel Craig's James Bond and Le Chiffre?",
+      "answers": [
+        "Blackjack",
+        " Omaha Hi-Lo",
+        "Three-Card Brag",
+        "No-Limit Texas Hold'em Poker"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Modern Cinema & Franchises",
+      "fact": "Bond wins the $115 million pot with a straight flush!"
+    },
+    {
+      "q": "What five-letter daily word puzzle game, bought by The New York Times in 2022, had millions sharing green and yellow square grids in WhatsApp groups?",
+      "answers": [
+        "Wordle",
+        "Connections",
+        "Sudoku",
+        "Crosswordle"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Created by software engineer Josh Wardle for his partner during lockdown."
+    },
+    {
+      "q": "Which short-form vertical video app, owned by ByteDance, launched as Douyin in China before merging with Musical.ly internationally?",
+      "answers": [
+        "Snapchat",
+        "TikTok",
+        "Vine",
+        "BeReal"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Became the fastest app in history to hit 1 billion active monthly users."
+    },
+    {
+      "q": "In 2015, a viral photo split the entire internet into two warring camps arguing over the colours of a striped garment. Was it black-and-blue, or white-and-gold?",
+      "answers": [
+        "The Sneaker",
+        "The Handbag",
+        "The Dress",
+        "The Laurel Jacket"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Neuroscientists wrote dozens of papers studying how human brains interpret ambient lighting on #TheDress."
+    },
+    {
+      "q": "Which eccentric Turkish butcher and restaurateur, Nusret Gökçe, went viral in 2017 for flamboyantly sprinkling seasoning down his forearm onto steaks?",
+      "answers": [
+        "Gordon Ramsay",
+        "Chef Burak",
+        "Guy Fieri",
+        "Salt Bae"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Turned a single 36-second Instagram clip into a global steakhouse chain."
+    },
+    {
+      "q": "Which messaging app — originally founded in 2009 by former Yahoo employees Jan Koum and Brian Acton — gets its name from a pun on \"What's Up\"?",
+      "answers": [
+        "WhatsApp",
+        "Telegram",
+        "Signal",
+        "Viber"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "South Africa's #1 daily communication lifeline."
+    },
+    {
+      "q": "What single-word name did Elon Musk rebrand Twitter to in July 2023, retiring the blue bird logo Larry?",
+      "answers": [
+        "Meta",
+        "X",
+        "Threads",
+        "Starlink"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Musk originally registered X.com back in 1999 before it merged into PayPal."
+    },
+    {
+      "q": "On YouTube, which American creator — real name Jimmy Donaldson — became the platform's most-subscribed individual with massive giveaway stunts and Beast Games?",
+      "answers": [
+        "PewDiePie",
+        "Mark Rober",
+        "MrBeast",
+        "Logan Paul"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Passed 300 million YouTube subscribers in 2024."
+    },
+    {
+      "q": "What insulated stainless-steel tumbler cup with a handle and straw triggered massive retail stampedes and viral collections in 2023–2024?",
+      "answers": [
+        "Yeti Rambler",
+        "Hydro Flask",
+        "KeepCup",
+        "The Stanley Quencher Cup"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "A 110-year-old camping thermos brand suddenly became a fashion status symbol."
+    },
+    {
+      "q": "In texting and internet slang, what do the four letters \"FOMO\" stand for?",
+      "answers": [
+        "Fear Of Missing Out",
+        "Friends Only Message Once",
+        "Friday Out Making Memories",
+        "First One Moves Out"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Added to the Oxford English Dictionary in 2013."
+    },
+    {
+      "q": "Which Swedish music-streaming service wraps up every December by showing users their personalised \"Wrapped\" top artists and minutes listened?",
+      "answers": [
+        "SoundCloud",
+        "Spotify",
+        "Deezer",
+        "Tidal"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Viral Culture, Apps & Modern Life",
+      "fact": "Spotify Wrapped launched in 2016 and goes viral every December."
+    },
+    {
+      "q": "Before becoming Hollywood's highest-paid action star, under what ring name did Dwayne Johnson electrify WWE crowds?",
+      "answers": [
+        "Stone Cold",
+        "Triple H",
+        "The Rock",
+        "Goldberg"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "\"If ya smell what The Rock is cookin'!\""
+    },
+    {
+      "q": "Which Canadian actor co-purchased Welsh lower-league football club Wrexham AFC alongside Rob McElhenney, inspiring Welcome to Wrexham?",
+      "answers": [
+        "Ryan Gosling",
+        "Keanu Reeves",
+        "Paul Rudd",
+        "Ryan Reynolds"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Guided Wrexham to historic back-to-back promotions."
+    },
+    {
+      "q": "Which Barbadian pop superstar founded the billion-dollar Fenty Beauty empire and performed the 2023 Super Bowl Halftime Show suspended on floating platforms while pregnant?",
+      "answers": [
+        "Rihanna",
+        "Nicki Minaj",
+        "Cardi B",
+        "Doja Cat"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Born Robyn Rihanna Fenty in Bridgetown, Barbados."
+    },
+    {
+      "q": "In Amazon Prime's Clarkson's Farm, what is the name of Jeremy Clarkson's chaotic Oxfordshire farm and farm shop?",
+      "answers": [
+        "Top Gear Grange",
+        "Diddly Squat Farm",
+        "Chipping Norton Acres",
+        "Cotswold Meadow"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Co-starring young tractor prodigy Kaleb Cooper and long-suffering land agent Charlie Ireland."
+    },
+    {
+      "q": "Which hot-ones talk show hosted by Sean Evans interviews A-list celebrities while they eat ten progressively hotter chicken wings?",
+      "answers": [
+        "Chicken Shop Date",
+        "Between Two Ferns",
+        "Hot Ones",
+        "Carpool Karaoke"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Featuring the dreaded \"Da Bomb Beyond Insanity\" at wing #8."
+    },
+    {
+      "q": "Which actor played Captain Jack Bauer in 24 before starring as accidental US President Tom Kirkman in Designated Survivor?",
+      "answers": [
+        "Kevin Bacon",
+        "Bryan Cranston",
+        "Damian Lewis",
+        "Kiefer Sutherland"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Son of screen legend Donald Sutherland."
+    },
+    {
+      "q": "In the survival reality hit Survivor, what five words does host Jeff Probst say right before snuffing an eliminated player's torch?",
+      "answers": [
+        "The tribe has spoken",
+        "Pack your bags now",
+        "Your fire is gone",
+        "Leave the island tonight"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Jeff Probst has snuffed hundreds of torches since Season 1 in 2000."
+    },
+    {
+      "q": "Which fiery Scottish celebrity chef shouts \"It's RAW!\" and hosts Hell's Kitchen and Kitchen Nightmares?",
+      "answers": [
+        "Jamie Oliver",
+        "Gordon Ramsay",
+        "Marco Pierre White",
+        "Heston Blumenthal"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "His restaurants have earned 17 Michelin stars over his career."
+    },
+    {
+      "q": "In Marvel's Deadpool & Wolverine (2024), which actor came out of superhero retirement after seven years to don Wolverine's iconic yellow-and-blue suit?",
+      "answers": [
+        "Henry Cavill",
+        "Chris Hemsworth",
+        "Hugh Jackman",
+        "Josh Brolin"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Hugh Jackman first played Wolverine back in 2000's X-Men — 24 years earlier!"
+    },
+    {
+      "q": "What four-letter acronym describes the exclusive club of performers who have won an Emmy, Grammy, Oscar, AND Tony Award?",
+      "answers": [
+        "GOAT",
+        "BAFTA",
+        "FAME",
+        "EGOT"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Pop Showdown & Celebrity Surprises",
+      "fact": "Includes Audrey Hepburn, Mel Brooks, Whoopi Goldberg, John Legend, and Elton John."
+    },
+    {
+      "q": "How many seasons of Game of Thrones aired on HBO between 2011 and 2019?",
+      "answers": [
+        "8 seasons",
+        "7 seasons",
+        "9 seasons",
+        "10 seasons"
+      ],
+      "correct": 0,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "73 episodes across 8 seasons."
+    },
+    {
+      "q": "In what year did Netflix originally launch as a mail-order DVD rental company before streaming existed?",
+      "answers": [
+        "2004",
+        "1997",
+        "2007",
+        "2001"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Founded in 1997; streaming video arrived a full decade later in 2007!"
+    },
+    {
+      "q": "How many Infinity Stones did Thanos collect for his gauntlet in Avengers: Infinity War?",
+      "answers": [
+        "5 stones",
+        "7 stones",
+        "6 stones",
+        "4 stones"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Space, Mind, Reality, Power, Time, and Soul."
+    }
+  ]
+}

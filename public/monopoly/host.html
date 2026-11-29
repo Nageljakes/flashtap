@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>FlashPoly SA 3D · Host Board</title>
+  <link rel="icon" href="/brand/logo.jpeg">
+  <link rel="stylesheet" href="/monopoly/style.css">
+</head>
+<body class="host-body">
+  <header class="topbar">
+    <div class="topbar-left">
+      <a class="tb-btn" href="/platform">← Main Menu</a>
+      <span class="brand-pill">🎩 FLASHPOLY 3D · SOUTH AFRICA</span>
+    </div>
+    <div class="topbar-right">
+      <button type="button" class="tb-btn cam" id="cam-btn" title="Switch 3D Camera Angle (C) · Drag board to orbit">🎥 Cam: Director (C)</button>
+      <button type="button" class="tb-btn shooter" id="shooter-btn" title="Pick a random online player for a surprise free shooter">🥃 Drop Shooter</button>
+      <button type="button" class="tb-btn" id="pause-btn" title="Pause or resume (P)">⏸ Pause (P)</button>
+      <button type="button" class="tb-btn" id="mute-btn" title="Mute or unmute sound &amp; voice">🔊 Sound On</button>
+      <button type="button" class="tb-btn danger" id="stop-btn" title="Stop game and return to lobby or main menu">⏹ Stop Game</button>
+    </div>
+  </header>
+
+  <main id="app" class="host-app"></main>
+  <div id="world-floats" class="world-floats"></div>
+  <div id="floats"></div>
+  <canvas id="confetti"></canvas>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="module" src="/monopoly/host.js"></script>
+</body>
+</html>

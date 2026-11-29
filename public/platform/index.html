@@ -1,0 +1,39 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Flash Games · FlashTap, FlashBingo, Money in the Bag &amp; FlashPoly</title><link rel="stylesheet" href="/platform/base.css"><link rel="stylesheet" href="/platform/platform.css"></head><body>
+<main class="shell"><header class="topbar"><a class="wordmark" href="/platform"><span class="logo">ϟ</span>FLASH GAMES</a><div class="toolbar"><span class="badge">YOUR LOCAL GAME NIGHT</span><button id="setup" aria-label="Game setup" title="Game setup">⚙ <span>Game setup</span></button></div></header>
+<section class="hero" style="display:flex;align-items:center;justify-content:space-between;gap:24px;flex-wrap:wrap;max-width:100%"><div><div class="eyebrow" id="venue-label">LET’S MAKE A NIGHT OF IT</div><h1>One room.<br>Everyone in the game.</h1><p id="welcome">Choose tonight’s game. Your guests scan the barcode on their phones, and you run the show.</p></div><aside id="platform-qr-box" class="panel" style="padding:14px 18px;text-align:center;min-width:184px" hidden><div class="eyebrow" style="margin-bottom:8px">SCAN TO JOIN</div><img id="platform-qr" alt="Scan to join FlashTap" style="width:144px;height:144px;border-radius:10px;background:#fff;padding:6px;display:block;margin:0 auto"><div id="platform-qr-url" class="small muted" style="margin-top:8px;font-family:ui-monospace,Consolas,monospace;font-weight:700;color:#fff"></div></aside></section>
+<section class="game-grid" aria-label="Choose a game">
+  <article class="game-card">
+    <div class="game-icon">ϟ</div>
+    <h2>FlashTap</h2>
+    <p>Big questions, spoken aloud. Answer choices unlock together as soon as the question finishes reading — fastest correct finger takes the points.</p>
+    <div class="tags"><span class="tag" id="flashtap-sets-tag">17 question sets</span><span class="tag">Voice TTS host</span><span class="tag">Auto-ramping difficulty</span></div>
+    <a class="button primary" href="/host">Host FlashTap <span>↗</span></a>
+  </article>
+  <article class="game-card bingo">
+    <div class="game-icon">◎</div>
+    <h2>FlashBingo</h2>
+    <p>The classic crowd favourite, a fresh way to play. Call the balls, deal mobile slips, and celebrate every bingo across four stages.</p>
+    <div class="tags"><span class="tag">10 game sets</span><span class="tag">Mobile slips</span><span class="tag">75 &amp; 90 ball</span></div>
+    <a class="button primary" href="/bingo/host">Host FlashBingo <span>↗</span></a>
+  </article>
+  <article class="game-card">
+    <div class="game-icon">💰</div>
+    <h2>Money in the Bag</h2>
+    <p>16 mystery bags, one lucky contestant in the hot seat. Open bags, face dramatic Banker cash offers, and let the room vote Deal or Open the Bag live on their phones.</p>
+    <div class="tags"><span class="tag">16 mystery bags</span><span class="tag">Live crowd voting</span><span class="tag">Banker offers &amp; TTS</span></div>
+    <a class="button primary" href="/moneybag/host">Host Money in the Bag <span>↗</span></a>
+  </article>
+  <article class="game-card">
+    <div class="game-icon">🎩</div>
+    <h2>FlashPoly SA</h2>
+    <p>Fast party Monopoly across 24 iconic South African spaces — buy Camps Bay &amp; V&amp;A Waterfront, dodge SARS &amp; Eskom, build hotels, and scoop the Free Parking jackpot.</p>
+    <div class="tags"><span class="tag">3D Tabletop</span><span class="tag">2–8 players</span><span class="tag">SA 24-space board</span><span class="tag">3D Phone dice &amp; deeds</span></div>
+    <a class="button primary" href="/monopoly/host">Host FlashPoly SA <span>↗</span></a>
+  </article>
+</section>
+<div class="statusbar"><span><i class="dot"></i><span id="network">Checking your network…</span></span><span>Same Wi-Fi. Persistent join barcode on every screen.</span></div><div class="ticker" id="ticker" hidden><span></span></div><footer class="footer">Built for good nights · Jaxtech</footer></main>
+<dialog id="settings"><form id="settings-form"><div class="dialog-head"><div><div class="eyebrow">MAKE IT YOUR NIGHT</div><h2>Game setup</h2></div><button type="button" id="close-settings" aria-label="Close setup">✕</button></div><p class="muted">Your venue branding and prizes carry into FlashTap and FlashBingo.</p>
+<label class="field">Choose a venue<select id="venue-preset"><option value="">Custom venue</option></select></label>
+<div class="fields"><label class="field">Venue name<input name="venueName" maxlength="60"></label><label class="field">Branch / location<input name="branch" maxlength="40"></label><label class="field">DJ / company name<input name="hostName" maxlength="40"></label><label class="field">Short venue name<input name="shortName" maxlength="30"></label><label class="field">Tagline<input name="tagline" maxlength="90"></label><label class="field">Brand colour<input name="themeColor" type="color"></label></div>
+<label class="field">Venue ticker<textarea name="ticker" rows="2" maxlength="240"></textarea></label><div class="fields"><label class="field">Four corners prize (Bingo)<input name="fourCorners" maxlength="120"></label><label class="field">First prize / one line<input name="stage1" maxlength="120"></label><label class="field">Second prize / two lines<input name="stage2" maxlength="120"></label><label class="field">Grand prize / full house<input name="stage3" maxlength="120"></label><label class="field">FlashTap questions per round (5 rounds per game)<input name="roundSize" type="number" min="1" max="60"></label></div><p id="settings-error" class="error" role="alert"></p><div class="dialog-foot"><button type="button" id="cancel-settings">Cancel</button><button class="primary" type="submit">Save game setup</button></div></form></dialog>
+<script src="/platform/platform.js"></script></body></html>

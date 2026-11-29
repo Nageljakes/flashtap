@@ -1,0 +1,644 @@
+{
+  "id": "set-16-ultimate-music-jukebox",
+  "name": "Set 16: Ultimate Jukebox & Singalongs",
+  "badge": "Set 16 • Music Special",
+  "description": "Finish The Lyric, One-Hit Wonders, Movie Soundtracks & Dancefloor Anthems",
+  "questions": [
+    {
+      "q": "Finish Neil Diamond's ultimate stadium chorus: \"Sweet Caroline... (BA, BA, BAAA!) — Good times never seemed...\"",
+      "answers": [
+        "So bright!",
+        "So good! (So good! So good! So good!)",
+        "This sweet!",
+        "So real!"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Written in 1969 — guaranteed to make an entire pub shout \"SO GOOD! SO GOOD!\""
+    },
+    {
+      "q": "Finish Journey's immortal 1981 rock opener: \"Just a small-town girl, livin' in a lonely world — she took the midnight train going...\"",
+      "answers": [
+        "To Georgia",
+        "Down south",
+        "Anywhere",
+        "Home tonight"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Funnily enough, there IS no \"South Detroit\" — directly south of downtown Detroit across the river is Windsor, Canada!"
+    },
+    {
+      "q": "Finish Bon Jovi's 1986 chorus: \"Whoa, we're halfway there — Whoa-oh...\"",
+      "answers": [
+        "Runnin' through the night!",
+        "Standin' in the rain!",
+        "Holdin' onto love!",
+        "Livin' on a prayer!"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Featuring Richie Sambora's iconic talk-box guitar intro."
+    },
+    {
+      "q": "Finish John Denver's beloved anthem: \"Country roads, take me home, to the place I belong...\"",
+      "answers": [
+        "West Virginia, mountain mama!",
+        "Old Kentucky, rolling river!",
+        "Sweet Montana, canyon valley!",
+        "North Carolina, smoky pines!"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Ironically, songwriters Bill Danoff and Taffy Nivert had never even visited West Virginia when they started writing it!"
+    },
+    {
+      "q": "Finish Oasis's 1995 Britpop classic: \"Today is gonna be the day that they're gonna throw it back to you... I said maybe, you're gonna be the one that...\"",
+      "answers": [
+        "Loves me",
+        "Saves me (Wonderwall)",
+        "Finds me",
+        "Calls me"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Written by Noel Gallagher and sung by his brother Liam."
+    },
+    {
+      "q": "Finish The Proclaimers' 1988 Scottish marching stomp: \"But I would walk 500 miles, and I would walk...\"",
+      "answers": [
+        "Across the shore!",
+        "Right through your door!",
+        "500 more!",
+        "1,000 more!"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Identical twin brothers Craig and Charlie Reid."
+    },
+    {
+      "q": "Finish Bryan Adams's nostalgic rocker: \"I got my first real six-string, bought it at the five-and-dime — played it 'til my fingers bled, was the summer of...\"",
+      "answers": [
+        "'79",
+        "'84",
+        "'65",
+        "'69"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Bryan Adams was actually only 9 years old in 1969 — he later admitted the title wasn't strictly about the calendar year!"
+    },
+    {
+      "q": "Finish Lynyrd Skynyrd's Southern rock riff classic: \"Sweet Home Alabama — where the skies are so...\"",
+      "answers": [
+        "Blue!",
+        "Clear!",
+        "Wide!",
+        "Gold!"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Written in response to Neil Young's songs \"Southern Man\" and \"Alabama\"."
+    },
+    {
+      "q": "Finish Chumbawamba's 1997 pub-chant smash: \"I get knocked down, but I get up again...\"",
+      "answers": [
+        "Pass another lager round!",
+        "You're never gonna keep me down! (Tubthumping)",
+        "Singing 'til the sun comes round!",
+        "Dancing on solid ground!"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "\"He drinks a Whiskey drink, he drinks a Vodka drink, he drinks a Lager drink, he drinks a Cider drink!\""
+    },
+    {
+      "q": "Finish Gloria Gaynor's disco empowerment anthem: \"At first I was afraid, I was...\"",
+      "answers": [
+        "Mystified!",
+        "Terrified!",
+        "Petrified! (I Will Survive)",
+        "Paralyzed!"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Finish The Pub Singalong Lyric",
+      "fact": "Originally released in 1978 as the B-side before radio DJs flipped the vinyl single over!"
+    },
+    {
+      "q": "Which German band sang the reggae-pop holiday earworm \"Coco Jamboo\" (\"Ya ya ya Coco Jamboo, ya ya yeah!\") in 1996?",
+      "answers": [
+        "Boney M.",
+        "Snap!",
+        "Scooter",
+        "Mr. President"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "An instant 90s school-disco and beach-bar flashback."
+    },
+    {
+      "q": "Who asked the world \"Who Let the Dogs Out?\" in the inescapable 2000 stadium party hit?",
+      "answers": [
+        "Baha Men",
+        "Shaggy",
+        "Inner Circle",
+        "Lou Bega"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Won the Grammy Award for Best Dance Recording in 2001!"
+    },
+    {
+      "q": "In 1999, German-born singer Lou Bega counted Monica, Erica, Rita, Tina, Sandra, Mary, and Jessica in which brass-drenched hit?",
+      "answers": [
+        "Livin' la Vida Loca",
+        "Mambo No. 5 (A Little Bit of...)",
+        "Bailamos",
+        "La Bomba"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Built over Perez Prado's 1949 instrumental mambo classic."
+    },
+    {
+      "q": "Which Danish-Norwegian bubblegum-pop group declared \"Life in plastic, it's fantastic!\" on their 1997 megahit \"Barbie Girl\"?",
+      "answers": [
+        "Vengaboys",
+        "Whigfield",
+        "Aqua",
+        "Eiffel 65"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Mattel famously sued them — then 26 years later licensed the song for the 2023 Barbie movie trailer!"
+    },
+    {
+      "q": "Which Australian-Belgian artist teamed up with Kimbra in 2011 for the xylophone breakup smash \"Somebody That I Used to Know\", then never released another solo album under that name?",
+      "answers": [
+        "Hozier",
+        "Passenger",
+        "Vance Joy",
+        "Gotye"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Wally De Backer recorded it in his parents' barn near Melbourne."
+    },
+    {
+      "q": "In 1990, which white American rapper sampled Queen & David Bowie's \"Under Pressure\" bassline on \"Ice Ice Baby\"?",
+      "answers": [
+        "Vanilla Ice",
+        "MC Hammer",
+        "Beastie Boys",
+        "Marky Mark"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "First hip-hop single ever to top the US Billboard Hot 100."
+    },
+    {
+      "q": "Which Italian Eurodance trio had clubs singing \"Da ba dee da ba di\" in 1998's \"Blue\"?",
+      "answers": [
+        "Gigi D'Agostino",
+        "Eiffel 65",
+        "Darude",
+        " Cascada"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Picked the name \"Eiffel\" randomly by computer and added \"65\" when someone scribbled a phone number onto their demo sheet!"
+    },
+    {
+      "q": "Which 4 Non Blondes frontwoman belted out the 1993 rock singalong \"What's Up?\" (\"And I say HEY-YEY-YEY-YEY!\")?",
+      "answers": [
+        "Alanis Morissette",
+        "Dolores O'Riordan",
+        "Linda Perry",
+        "Sheryl Crow"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Linda Perry went on to write monster hits like Pink's \"Get the Party Started\" and Christina Aguilera's \"Beautiful\"."
+    },
+    {
+      "q": "Which Spanish duo's 1993 track \"Macarena\" sparked the biggest synchronised wedding-and-party line dance of the 1990s?",
+      "answers": [
+        "Gipsy Kings",
+        "Las Ketchup",
+        "Kaoma",
+        "Los del Río"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Spent 14 straight weeks at #1 on the US Billboard Hot 100 in 1996."
+    },
+    {
+      "q": "Which Finnish trance producer created the iconic 1999 synth-storm instrumental \"Sandstorm\" played at stadiums worldwide?",
+      "answers": [
+        "Darude",
+        "Tiësto",
+        "Armin van Buuren",
+        "Avicii"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Legendary One-Hit Wonders & Throwbacks",
+      "fact": "Still the internet's favourite joke answer whenever anyone asks \"What song is this?\""
+    },
+    {
+      "q": "Which Canadian powerhouse sang \"My Heart Will Go On\", the Oscar-winning love theme from 1997's Titanic?",
+      "answers": [
+        "Whitney Houston",
+        "Céline Dion",
+        "Mariah Carey",
+        "Shania Twain"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Céline recorded the vocal in a single demo take — and that very first take is what you hear on the record!"
+    },
+    {
+      "q": "Which rock band recorded \"Eye of the Tiger\" specifically at Sylvester Stallone's request for 1982's Rocky III?",
+      "answers": [
+        "Foreigner",
+        "REO Speedwagon",
+        "Survivor",
+        "Boston"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Stallone originally wanted Queen's \"Another One Bites the Dust\", couldn't get the rights, and called Survivor instead!"
+    },
+    {
+      "q": "In The Bodyguard (1992), Whitney Houston turned \"I Will Always Love You\" into the best-selling soundtrack ballad ever — but which country legend originally wrote and sang it in 1973?",
+      "answers": [
+        "Patsy Cline",
+        "Tammy Wynette",
+        "Loretta Lynn",
+        "Dolly Parton"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Dolly Parton wrote BOTH \"I Will Always Love You\" and \"Jolene\" on the exact same day!"
+    },
+    {
+      "q": "Which Bee Gees falsetto disco classic opens John Travolta's famous strut down a Brooklyn street carrying a paint can in Saturday Night Fever (1977)?",
+      "answers": [
+        "Stayin' Alive",
+        "Night Fever",
+        "You Should Be Dancing",
+        "Tragedy"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "At 103 beats per minute, doctors literally teach \"Stayin' Alive\" as the ideal rhythm for chest compressions during CPR!"
+    },
+    {
+      "q": "Who sang the infectious 1984 Ghostbusters theme song asking \"Who ya gonna call?\"",
+      "answers": [
+        "Lionel Richie",
+        "Ray Parker Jr.",
+        "Billy Ocean",
+        "Rick James"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Huey Lewis sued over its similarity to \"I Want a New Drug\", settling out of court."
+    },
+    {
+      "q": "In Dirty Dancing (1987), Patrick Swayze lifts Jennifer Grey during the finale to \"(I've Had) The Time of My Life\", sung by Jennifer Warnes and which Righteous Brothers singer?",
+      "answers": [
+        "Joe Cocker",
+        "Michael McDonald",
+        "Bill Medley",
+        "Kenny Loggins"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "\"Nobody puts Baby in a corner.\""
+    },
+    {
+      "q": "Which Scottish band's 1985 anthem \"Don't You (Forget About Me)\" plays as Judd Nelson pumps his fist into the air at the end of The Breakfast Club?",
+      "answers": [
+        "Tears for Fears",
+        "Spandau Ballet",
+        "INXS",
+        "Simple Minds"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Billy Idol and Bryan Adams both turned the song down before Simple Minds made it immortal."
+    },
+    {
+      "q": "In Shrek (2001), which Smash Mouth track kicks off the opening credits as Shrek bursts out of his outhouse door?",
+      "answers": [
+        "All Star",
+        "Walkin' on the Sun",
+        "I'm a Believer",
+        "Tubthumping"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "\"Somebody once told me the world is gonna roll me...\""
+    },
+    {
+      "q": "Which West Coast rapper won a Grammy for the haunting 1995 #1 hit \"Gangsta's Paradise\", featured in Michelle Pfeiffer's film Dangerous Minds?",
+      "answers": [
+        "Snoop Dogg",
+        "Ice Cube",
+        "Coolio (feat. L.V.)",
+        "Warren G"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Built around Stevie Wonder's 1976 classic \"Pastime Paradise\"."
+    },
+    {
+      "q": "Composer John Williams wrote the terrifying two-note tuba/cello shark motif (\"dun-dun... dun-dun...\") for Jaws, as well as the themes for Star Wars, Indiana Jones, and which dinosaur blockbuster?",
+      "answers": [
+        "Avatar",
+        "Gladiator",
+        "Jurassic Park",
+        "Pirates of the Caribbean"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Movie Soundtracks & Iconic Themes",
+      "fact": "Hans Zimmer composed Gladiator and Pirates; John Williams scored Jurassic Park!"
+    },
+    {
+      "q": "Known as the \"Prince of Darkness\", which heavy metal icon fronted Black Sabbath before famously biting the head off a bat during a 1982 solo concert?",
+      "answers": [
+        "Alice Cooper",
+        "Rob Halford",
+        "Lemmy Kilmister",
+        "Ozzy Osbourne"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Ozzy swore he thought a fan had tossed a rubber Halloween bat onto the Des Moines stage!"
+    },
+    {
+      "q": "Which legendary Jamaican musician brought reggae to the global stage with timeless anthems like \"Three Little Birds\", \"One Love\", and \"No Woman, No Cry\"?",
+      "answers": [
+        "Bob Marley (& The Wailers)",
+        "Jimmy Cliff",
+        "Peter Tosh",
+        "Toots Hibbert"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "His compilation album Legend is the best-selling reggae album of all time."
+    },
+    {
+      "q": "Which country-pop icon known as the \"Queen of Country Pop\" kicked off her 1997 crossover smash with the spoken line \"Let's go, girls!\"?",
+      "answers": [
+        "Faith Hill",
+        "Shania Twain (\"Man! I Feel Like a Woman!\")",
+        "Carrie Underwood",
+        "LeAnn Rimes"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Produced alongside her then-husband, legendary South African-raised rock producer Robert John \"Mutt\" Lange!"
+    },
+    {
+      "q": "Born Reginald Kenneth Dwight, which flamboyant British piano legend gave us \"Rocket Man\", \"Tiny Dancer\", and \"I'm Still Standing\"?",
+      "answers": [
+        "David Bowie",
+        "Rod Stewart",
+        "Sir Elton John",
+        "Billy Joel"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Long-time songwriting partnership with lyricist Bernie Taupin."
+    },
+    {
+      "q": "Which American \"Piano Man\" sang the rapid-fire historical tongue-twister \"We Didn't Start the Fire\" and \"Uptown Girl\"?",
+      "answers": [
+        "Paul Simon",
+        "Lionel Richie",
+        "Stevie Wonder",
+        "Billy Joel"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Covers 119 historical headlines between 1949 (the year Billy Joel was born) and 1989!"
+    },
+    {
+      "q": "On Fleetwood Mac's 1977 masterpiece Rumours — recorded while the band's two couples were breaking up with each other — which mystical vocalist sang \"Dreams\" and \"Rhiannon\"?",
+      "answers": [
+        "Stevie Nicks",
+        "Christine McVie",
+        "Debbie Harry",
+        "Joan Jett"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Rumours has sold over 40 million copies worldwide."
+    },
+    {
+      "q": "Fronted by John Fogerty, which roots-rock powerhouse released \"Bad Moon Rising\", \"Fortunate Son\", and \"Have You Ever Seen the Rain?\" within just two astonishing years?",
+      "answers": [
+        "Creedence Clearwater Revival (CCR)",
+        "The Doobie Brothers",
+        "ZZ Top",
+        "Steppenwolf"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Remarkably never had a US #1 single — yet holds the record for the most #2 hits (five!) without hitting #1."
+    },
+    {
+      "q": "Which soulful \"Queen of Rock 'n' Roll\" roared back in the 1980s with \"What's Love Got to Do with It\" and \"(Simply) The Best\"?",
+      "answers": [
+        "Aretha Franklin",
+        "Diana Ross",
+        "Tina Turner",
+        "Chaka Khan"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "\"The Best\" became a massive rugby anthem across Australia and South Africa too."
+    },
+    {
+      "q": "Which gravel-voiced Canadian singer-poet originally wrote the haunting masterpiece \"Hallelujah\" — reportedly drafting up to 80 verses over five years?",
+      "answers": [
+        "Jeff Buckley",
+        "Bob Dylan",
+        "Neil Young",
+        "Leonard Cohen"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Later famously covered by John Cale, Jeff Buckley, and featured in Shrek."
+    },
+    {
+      "q": "In 1985, Bob Geldof and Midge Ure staged which simultaneous dual-continent charity concert at London's Wembley Stadium and Philadelphia's JFK Stadium?",
+      "answers": [
+        "Live Aid",
+        "Woodstock",
+        "Glastonbury",
+        "Farm Aid"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Rock, Pop & Band Trivia",
+      "fact": "Phil Collins famously flew on Concorde to play drums at BOTH Wembley and Philadelphia on the exact same day!"
+    },
+    {
+      "q": "Cyndi Lauper made \"Girls Just Want to Have Fun\" a feminist pop classic in 1983 — who actually wrote and originally recorded it in 1979 as a fast punk-pop track?",
+      "answers": [
+        "Prince",
+        "A male musician named Robert Hazard",
+        "Joan Jett",
+        "Blondie"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Cyndi Lauper tweaked the lyrics from a guy's point of view into an iconic celebratory anthem!"
+    },
+    {
+      "q": "Which village-themed 1970s disco group dressed as a cop, construction worker, cowboy, biker, soldier, and Native American while spelling out \"Y.M.C.A.\"?",
+      "answers": [
+        "KC and the Sunshine Band",
+        "Earth, Wind & Fire",
+        "Village People",
+        "Boney M."
+      ],
+      "correct": 2,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Impossible to hear in a bar without everyone throwing their arms up into the four letters!"
+    },
+    {
+      "q": "Earth, Wind & Fire's funk classic asks: \"Do you remember, the ____ night of September?\" — which date in September is it?",
+      "answers": [
+        "1st night of September",
+        "15th night of September",
+        "30th night of September",
+        "21st night of September"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Songwriter Allee Willis asked Maurice White if \"21st\" had deep meaning — he said no, it just sang smoother than any other date!"
+    },
+    {
+      "q": "Which purple-clad Minneapolis musical genius wrote Sinead O'Connor's #1 tearjerker \"Nothing Compares 2 U\" AND sang \"Purple Rain\" and \"Kiss\"?",
+      "answers": [
+        "Prince",
+        "Stevie Wonder",
+        "Lenny Kravitz",
+        "George Michael"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Played 27 instruments on his debut album all by himself."
+    },
+    {
+      "q": "Which British 90s girl group stormed the planet shouting \"Tell me what you want, what you really, really want\" in 1996's \"Wannabe\"?",
+      "answers": [
+        "All Saints",
+        "Spice Girls",
+        "TLC",
+        "Destiny's Child"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Scary, Sporty, Baby, Ginger, and Posh."
+    },
+    {
+      "q": "In 1999, guitar legend Carlos Santana returned to #1 for 12 weeks with \"Smooth\", featuring vocals from which Matchbox Twenty frontman?",
+      "answers": [
+        "Chad Kroeger",
+        "Chris Cornell",
+        "Rob Thomas",
+        "Eddie Vedder"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Won three Grammy Awards including Record and Song of the Year."
+    },
+    {
+      "q": "Which OutKast party classic tells everyone on the dancefloor to \"shake it like a Polaroid picture\"?",
+      "answers": [
+        "Ms. Jackson",
+        "Roses",
+        "Crazy",
+        "Hey Ya!"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Polaroid actually issued a lighthearted press note reminding people NOT to shake real instant film!"
+    },
+    {
+      "q": "Which Swedish DJ and producer blended folk-country vocals with festival EDM on timeless 2013–2014 anthems \"Wake Me Up\" and \"The Nights\"?",
+      "answers": [
+        "Avicii (Tim Bergling)",
+        "Calvin Harris",
+        "Kygo",
+        "Zedd"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Featuring soulful vocals by Aloe Blacc on \"Wake Me Up\"."
+    },
+    {
+      "q": "Joan Jett & the Blackhearts topped the charts for seven weeks with \"I Love Rock 'n' Roll\" — what instrument sat inside the bar jukebox in the opening verse (\"Put another dime in the jukebox, baby\")?",
+      "answers": [
+        "A golden saxophone",
+        "Just records — the singer spots a 17-year-old dancing by the record machine!",
+        "A busted Fender amp",
+        "A neon microphone"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Originally recorded in 1975 by British band The Arrows before Joan Jett saw them on UK TV!"
+    },
+    {
+      "q": "Which legendary Cash in Black — \"The Man in Black\" — recorded a deeply moving acoustic cover of Nine Inch Nails' \"Hurt\" shortly before his passing in 2003?",
+      "answers": [
+        "Willie Nelson",
+        "Kris Kristofferson",
+        "Johnny Cash",
+        "Waylon Jennings"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Dancefloor Classics & Surprising Covers",
+      "fact": "Trent Reznor said after seeing Johnny Cash's video: \"That song isn't mine anymore.\""
+    },
+    {
+      "q": "At what RPM speed does a standard full-size 12-inch vinyl LP album spin on a turntable?",
+      "answers": [
+        "45 RPM",
+        "78 RPM",
+        "60 RPM",
+        "33⅓ RPM"
+      ],
+      "correct": 3,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "7-inch singles spin at 45 RPM, while full LPs spin at 33⅓ revolutions per minute."
+    },
+    {
+      "q": "How many members made up the classic lineup of The Beatles (John, Paul, George, and Ringo)?",
+      "answers": [
+        "4 members",
+        "5 members",
+        "3 members",
+        "6 members"
+      ],
+      "correct": 0,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "The \"Fab Four\" from Liverpool."
+    },
+    {
+      "q": "In the song \"The Twelve Days of Christmas\", what gift is given on the FIFTH day (\"Fiiiiive...\")?",
+      "answers": [
+        "Calling birds",
+        "Golden rings",
+        "Geese a-laying",
+        "French hens"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Everybody belts out that fifth line louder than all the rest combined!"
+    }
+  ]
+}

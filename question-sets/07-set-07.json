@@ -125,16 +125,16 @@
       "fact": "A dedicated braai room or lapa is the social center of any South African home."
     },
     {
-      "q": "What was the final score in the 2023 Rugby World Cup Final when South Africa defeated New Zealand in Paris?",
+      "q": "Which prestigious tennis Grand Slam tournament is played exclusively on red clay courts in Paris each year?",
       "answers": [
-        "12 - 11",
-        "15 - 12",
-        "32 - 12",
-        "19 - 16"
+        "Wimbledon",
+        "The US Open",
+        "The French Open (Roland-Garros)",
+        "The Australian Open"
       ],
-      "correct": 0,
+      "correct": 2,
       "round": "Round 2 · Ball Sports, Tournaments & Stadiums",
-      "fact": "Springboks 12 - All Blacks 11 at Stade de France on 28 October 2023."
+      "fact": "Rafael Nadal won a staggering 14 men's singles titles on its red clay."
     },
     {
       "q": "In golf, what is the term for scoring three under par on a single hole (or a hole-in-one on a par 4)?",
@@ -149,16 +149,16 @@
       "fact": "An albatross is three strokes under par."
     },
     {
-      "q": "Which South African cricket captain led the Proteas to the number 1 Test ranking in the world in 2012 by beating England at Lord's?",
+      "q": "In which coastal Eastern Cape city is the historic cricket ground Buffalo Park located?",
       "answers": [
-        "Hansie Cronje",
-        "Shaun Pollock",
-        "Graeme Smith",
-        "AB de Villiers"
+        "East London",
+        "Makhanda",
+        "George",
+        "Richards Bay"
       ],
-      "correct": 2,
+      "correct": 0,
       "round": "Round 2 · Ball Sports, Tournaments & Stadiums",
-      "fact": "Graeme Smith captained South Africa to historic series victories in England and Australia."
+      "fact": "Sitting right beside the Buffalo River near Nahoon."
     },
     {
       "q": "What is the name of the stadium in Bloemfontein that serves as the home ground of the Free State Cheetahs?",
@@ -305,16 +305,16 @@
       "fact": "Based on a Stephen King novella."
     },
     {
-      "q": "In The Lord of the Rings, what is the fictional volcanic mountain in Mordor where the One Ring was forged?",
+      "q": "In the 1975 thriller Jaws, what is Chief Brody's famous reaction line after seeing the giant great white shark up close for the first time?",
       "answers": [
-        "Mount Doom (Orodruin)",
-        "Lonely Mountain",
-        "Caradhras",
-        "Orthanc"
+        "You're gonna need a bigger boat",
+        "Stay out of the water",
+        "Aim for the gills",
+        "Drop the anchor now"
       ],
       "correct": 0,
       "round": "Round 3 · Cinema Trivia & Screen Legends",
-      "fact": "Where Frodo Baggins must cast the Ring into the fires."
+      "fact": "Improvised by actor Roy Scheider on set!"
     },
     {
       "q": "Who played the eccentric British detective Sherlock Holmes in Guy Ritchie's 2009 action-mystery film?",
@@ -341,16 +341,16 @@
       "fact": "'Stay classy, San Diego.'"
     },
     {
-      "q": "Which 1986 film starred Tom Cruise as naval aviator Maverick and featured Kenny Loggins' hit 'Danger Zone'?",
+      "q": "Across the Mission: Impossible movie franchise, what is the name of the fearless IMF field agent portrayed by Tom Cruise?",
       "answers": [
-        "Days of Thunder",
-        "Top Gun",
-        "Iron Eagle",
-        "Cocktail"
+        "Jack Reacher",
+        "Pete Mitchell",
+        "Ethan Hunt",
+        "Jerry Maguire"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 3 · Cinema Trivia & Screen Legends",
-      "fact": "Directed by Tony Scott."
+      "fact": "Famous for hanging off an Airbus A400M and scaling Dubai's Burj Khalifa for real."
     },
     {
       "q": "Which South African actor played the brutal villain Sharlto Copley's sidekick or featured as Wikus van de Merwe in District 9 (2009)?",
@@ -389,16 +389,16 @@
       "fact": "Coating with fat or oil and baking it creates a polymerized protective layer."
     },
     {
-      "q": "What popular South African dry snack is made from thin curls of seasoned beef dried until crunchy and brittle?",
+      "q": "What beloved South African flaky flatbread, folded in square layers and fried on a griddle or skottel, came from Cape Malay culinary heritage?",
       "answers": [
-        "Biltong powder",
-        "Biltong shavings / chips",
-        "Crackling",
-        "Chicharrón"
+        "Roosterkoek",
+        "Dombolo",
+        "Roti",
+        "Pampoenkoekie"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 4 · Potjiekos Secrets & Braai Etiquette",
-      "fact": "Thin biltong shavings are a favorite bar snack."
+      "fact": "Unbeatable alongside a rich Durban or Cape Malay curry."
     },
     {
       "q": "In a potjie, in what order should ingredients traditionally be layered from bottom to top?",

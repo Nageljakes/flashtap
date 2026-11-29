@@ -41,16 +41,16 @@
       "fact": "A red disc representing the rising sun on a white field."
     },
     {
-      "q": "In golf, what is the term for a score of one over par on a single hole?",
+      "q": "In tennis, what single word is called by the chair umpire when the score is tied at 40–40?",
       "answers": [
-        "Birdie",
-        "Bogey",
-        "Eagle",
-        "Albatross"
+        "Love",
+        "Deuce",
+        "Let",
+        "Advantage"
       ],
       "correct": 1,
       "round": "Round 1 · Ultimate Bar Warm-Up",
-      "fact": "One over par is a bogey."
+      "fact": "From the Old French \"à deux le jeu\" — meaning both players need two consecutive points to win."
     },
     {
       "q": "Which fruit is famous for having its seeds on the outside of its skin?",
@@ -65,16 +65,16 @@
       "fact": "Strawberries carry roughly 200 seed-like achenes on the outer skin."
     },
     {
-      "q": "What is the capital city of Greece?",
+      "q": "What is the sprawling high-tech capital city of South Korea?",
       "answers": [
-        "Athens",
-        "Sparta",
-        "Rhodes",
-        "Heraklion"
+        "Seoul",
+        "Busan",
+        "Incheon",
+        "Taipei"
       ],
       "correct": 0,
       "round": "Round 1 · Ultimate Bar Warm-Up",
-      "fact": "Athens."
+      "fact": "Bisected by the Han River, home to nearly half of South Korea's metropolitan population."
     },
     {
       "q": "How many players are on the field for one team during an Australian Rules Football match?",
@@ -173,16 +173,16 @@
       "fact": "Faf de Klerk, celebrated double World Cup winning scrumhalf."
     },
     {
-      "q": "Who was the Springbok captain when South Africa won their second World Cup in Paris in 2007?",
+      "q": "Which classy inside centre earned 109 Test caps for South Africa and captained the Springboks into the 2015 Rugby World Cup?",
       "answers": [
-        "Victor Matfield",
-        "John Smit",
-        "Percy Montgomery",
-        "Bobby Skinstad"
+        "Jaque Fourie",
+        "Jean de Villiers",
+        "De Wet Barry",
+        "Damian de Allende"
       ],
       "correct": 1,
       "round": "Round 2 · Springbok Legends & Rugby Hall of Fame",
-      "fact": "John Smit captained the Springboks in a record 83 test matches."
+      "fact": "Formed one of rugby's greatest midfield combinations alongside Jaque Fourie."
     },
     {
       "q": "Which South African winger was named World Rugby Breakthrough Player of the Year in 2018, famous for his stepping and sidestep?",
@@ -341,16 +341,16 @@
       "fact": "PJ Powers ('Thandeka') fronted Hotline with hits like 'Jabulani'."
     },
     {
-      "q": "Which American band featured Kurt Cobain, Krist Novoselic, and Dave Grohl?",
+      "q": "Which British rock band fronted by Mick Jagger and Keith Richards released timeless classics like \"Paint It, Black\" and \"(I Can't Get No) Satisfaction\"?",
       "answers": [
-        "Pearl Jam",
-        "Soundgarden",
-        "Nirvana",
-        "Alice in Chains"
+        "The Rolling Stones",
+        "The Kinks",
+        "The Animals",
+        "oasis"
       ],
-      "correct": 2,
+      "correct": 0,
       "round": "Round 3 · Classic Rock, Pop & Soundtrack Icons",
-      "fact": "Pioneered the worldwide grunge explosion."
+      "fact": "Formed in London in 1962 and still touring over six decades later."
     },
     {
       "q": "Which British rock icon released 'Space Oddity' in 1969 introducing the astronaut Major Tom?",
@@ -629,16 +629,16 @@
       "fact": "Opened on 10 January 1888."
     },
     {
-      "q": "How many test tries did Joost van der Westhuizen score in his international rugby career for the Springboks?",
+      "q": "How many black and white squares are there in total on a standard chessboard?",
       "answers": [
-        "32 tries",
-        "38 tries",
-        "44 tries",
-        "50 tries"
+        "49 squares",
+        "64 squares",
+        "81 squares",
+        "100 squares"
       ],
       "correct": 1,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "38 tries in 89 test matches."
+      "fact": "An 8-by-8 grid of 32 light and 32 dark squares."
     }
   ]
 }

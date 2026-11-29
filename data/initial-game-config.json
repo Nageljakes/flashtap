@@ -1,0 +1,23 @@
+{
+  "hostName": "TJ Entertainment",
+  "venueName": "Potties Pub",
+  "shortName": "Potties",
+  "branch": "Montana",
+  "tagline": "Live Pub Entertainment",
+  "ticker": "",
+  "themeColor": "#ab0af5",
+  "prizes": {
+    "stage1": "",
+    "stage2": "",
+    "stage3": "",
+    "fourCorners": ""
+  },
+  "roundSize": 20,
+  "questionSeconds": null,
+  "luckyNumberPrize": "Shooter",
+  "ttsEnabled": true,
+  "ttsRate": 1,
+  "ttsVoice": "en-ZA-LukeNeural",
+  "shootersPerRound": 1,
+  "shooterLabel": "Free Shooter at the Bar!"
+}

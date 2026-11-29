@@ -1,0 +1,644 @@
+{
+  "id": "set-14-arcade-gaming-tech",
+  "name": "Set 14: Arcade, Gaming & Tech Icons",
+  "badge": "Set 14 • Geeks & Gamers",
+  "description": "Retro Arcades, Blockbuster Games, Indestructible Gadgets & Sci-Fi Universes",
+  "questions": [
+    {
+      "q": "In the 1980 arcade classic Pac-Man, what are the names of the four colourful ghosts: Blinky, Pinky, Inky, and who?",
+      "answers": [
+        "Spooky",
+        "Speedy",
+        "Clyde",
+        "Casper"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Blinky (red), Pinky (pink), Inky (cyan), and Clyde (orange)."
+    },
+    {
+      "q": "Before getting his famous name Mario, what was Nintendo's moustachioed hero originally called when dodging barrels in 1981's Donkey Kong?",
+      "answers": [
+        "Plumber Joe",
+        "Mr. Video",
+        "Luigi",
+        "Jumpman"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Also originally worked as a carpenter before becoming a plumber in Mario Bros.!"
+    },
+    {
+      "q": "Which addictive falling-block puzzle game was programmed in 1984 by Soviet software engineer Alexey Pajitnov in Moscow?",
+      "answers": [
+        "Tetris",
+        "Columns",
+        "Arkanoid",
+        "Breakout"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Bundled with the original Nintendo Game Boy in 1989, selling hundreds of millions of copies."
+    },
+    {
+      "q": "Which speedy blue mascot with red sneakers became SEGA's flagship rival to Mario on the Mega Drive / Genesis in 1991?",
+      "answers": [
+        "Crash Bandicoot",
+        "Sonic the Hedgehog",
+        "Spyro the Dragon",
+        "Rayman"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Joined in Sonic 2 by his two-tailed flying fox sidekick Miles \"Tails\" Prower."
+    },
+    {
+      "q": "In Street Fighter II, what fiery two-handed projectile attack do Ryu and Ken shout as they hurl energy across the screen?",
+      "answers": [
+        "Shoryuken!",
+        "Sonic Boom!",
+        "Hadouken!",
+        "Fatality!"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Roughly translates from Japanese as \"Wave Motion Fist\"."
+    },
+    {
+      "q": "Which gory 1992 arcade fighting game featuring Sub-Zero and Scorpion sparked such outrage in the US Congress that the ESRB age-rating system was created?",
+      "answers": [
+        "Tekken",
+        "Killer Instinct",
+        "Virtua Fighter",
+        "Mortal Kombat"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "\"GET OVER HERE!\" — famous for its finishing \"Fatalities\"."
+    },
+    {
+      "q": "On early black-and-green Nokia phones like the indestructible Nokia 3310, what game had commuters guiding a growing pixelated line chasing dots?",
+      "answers": [
+        "Snake (Snake II)",
+        "Space Impact",
+        "Brick Breaker",
+        "Minesweeper"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Pre-loaded on over 350 million Nokia handsets worldwide."
+    },
+    {
+      "q": "Which classic Windows PC game forced office workers in the 1990s to plant little red flags on a grey grid without clicking a hidden bomb?",
+      "answers": [
+        "FreeCell",
+        "Minesweeper",
+        "3D Pinball Space Cadet",
+        "SkiFree"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Included with Windows originally to teach users precision left-clicking and right-clicking!"
+    },
+    {
+      "q": "What famous Konami cheat code sequence starts with \"Up, Up, Down, Down...\" to grant 30 extra lives in Contra?",
+      "answers": [
+        "A, B, A, C, A, B, B",
+        "L1, R1, Triangle, Circle",
+        "Left, Right, Left, Right, B, A",
+        "Jump, Crouch, Spin, Start"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Created by Kazuhisa Hashimoto because he found Contra too hard while testing it!"
+    },
+    {
+      "q": "Which British archaeologist heroine debuted on PlayStation and PC in 1996 armed with twin pistols in Tomb Raider?",
+      "answers": [
+        "Jill Valentine",
+        "Samus Aran",
+        "Aloy",
+        "Lara Croft"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Retro Arcade & Classic Consoles",
+      "fact": "Portrayed on the big screen by both Angelina Jolie and Alicia Vikander."
+    },
+    {
+      "q": "What blocky sandbox survival game created by Markus \"Notch\" Persson is the single best-selling video game in history with over 300 million copies sold?",
+      "answers": [
+        "Minecraft",
+        "Roblox",
+        "Terraria",
+        "The Sims"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Microsoft acquired Mojang and Minecraft in 2014 for $2.5 billion."
+    },
+    {
+      "q": "In Grand Theft Auto V (GTA V), the sprawling city of Los Santos is a satirical recreation of which real-world US metropolis?",
+      "answers": [
+        "Miami",
+        "Los Angeles",
+        "New York City",
+        "Las Vegas"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Vice City is Miami, while Liberty City is New York."
+    },
+    {
+      "q": "After ending its 30-year naming deal with football's world governing body in 2023, what did EA Sports rename its flagship annual soccer game?",
+      "answers": [
+        "Pro Evolution Football",
+        "Ultimate Striker",
+        "EA Sports FC",
+        "Champions Pitch"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Launched with EA Sports FC 24."
+    },
+    {
+      "q": "In Minecraft, what silent, green, four-legged mob sneaks up behind players and hisses right before blowing up their house?",
+      "answers": [
+        "An Enderman",
+        "A Zombie Piglin",
+        "A Ghast",
+        "A Creeper"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Born from a coding bug when Notch accidentally swapped height and length while modelling a pig!"
+    },
+    {
+      "q": "In Rockstar's epic Wild West masterpiece Red Dead Redemption 2, what is the name of the rugged Van der Linde gang outlaw you play across the main story?",
+      "answers": [
+        "Arthur Morgan",
+        "John Marston",
+        "Dutch van der Linde",
+        "Max Payne"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Set in 1899 across the fading American frontier."
+    },
+    {
+      "q": "In Call of Duty's Modern Warfare series, which moustachioed, bucket-hat-wearing British SAS officer leads Task Force 141?",
+      "answers": [
+        "Ghost",
+        "Captain Price",
+        "Soap MacTavish",
+        "Master Chief"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "\"Bravo Six, going dark.\""
+    },
+    {
+      "q": "Which battle-royale phenomenon drops 100 players out of a flying \"Battle Bus\" onto a shrinking island?",
+      "answers": [
+        "PUBG",
+        "Apex Legends",
+        "Fortnite",
+        "Warzone"
+      ],
+      "correct": 2,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Famous for crossover skins ranging from Goku and Spider-Man to Eminem."
+    },
+    {
+      "q": "In Halo, what is the name of Master Chief's blue holographic AI companion?",
+      "answers": [
+        "GLaDOS",
+        "EDI",
+        "Jarvis",
+        "Cortana"
+      ],
+      "correct": 3,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Microsoft loved the character so much they named Windows 10's voice assistant Cortana!"
+    },
+    {
+      "q": "During 2020 lockdowns, which colourful cartoon spaceship game had friend groups yelling \"SUS!\" and voting crewmates out the airlock?",
+      "answers": [
+        "Among Us",
+        "Fall Guys",
+        "Phasmophobia",
+        "Overcooked"
+      ],
+      "correct": 0,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Actually released quietly in 2018 before exploding globally two years later."
+    },
+    {
+      "q": "In The Witcher 3: Wild Hunt and the Netflix series, what is the name of the white-haired monster hunter known as the Butcher of Blaviken?",
+      "answers": [
+        "Ezio Auditore",
+        "Geralt of Rivia",
+        "Kratos",
+        "Arthur Pendragon"
+      ],
+      "correct": 1,
+      "round": "Round 2 · Modern Gaming Blockbusters",
+      "fact": "Created by Polish fantasy author Andrzej Sapkowski."
+    },
+    {
+      "q": "When Steve Jobs unveiled the original iPod in 2001, what memorable five-word slogan promised to replace bulky CD wallets?",
+      "answers": [
+        "Music wherever you walk",
+        "Think smaller, play louder",
+        "1,000 songs in your pocket",
+        "Your jukebox in aluminium"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Packed a tiny 5 GB spinning hard drive inside a deck-of-cards shell."
+    },
+    {
+      "q": "Uploaded on April 23, 2005 by co-founder Jawed Karim, where was the very first video ever posted on YouTube (\"Me at the zoo\") filmed?",
+      "answers": [
+        "At the Golden Gate Bridge",
+        "Inside a Stanford dorm room",
+        "At a Tokyo ramen bar",
+        "In front of the elephants at San Diego Zoo"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Just 19 seconds long, talking about how elephants have \"really, really, really long trunks\"."
+    },
+    {
+      "q": "Which portable cassette player launched by Sony in 1979 transformed how people listened to music on the move?",
+      "answers": [
+        "Sony Walkman",
+        "Discman",
+        "Boombox",
+        "Zune"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Co-founder Masaru Ibuka wanted a lightweight player so he could listen to operas on long international flights."
+    },
+    {
+      "q": "When Amazon.com launched out of Jeff Bezos's Seattle garage in July 1995, what was the ONLY category of product it originally sold?",
+      "answers": [
+        "DVDs and VHS tapes",
+        "Books",
+        "Computer RAM chips",
+        "Coffee machines"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Billed itself as \"Earth's Biggest Bookstore\"."
+    },
+    {
+      "q": "Named after a 10th-century Viking king who united Denmark and Norway, what short-range wireless technology connects your phone to wireless earbuds and car stereos?",
+      "answers": [
+        "Wi-Fi",
+        "AirDrop",
+        "Bluetooth",
+        "Zigbee"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "The Bluetooth logo is literally a bind-rune combining King Harald Bluetooth's initials (H and B)!"
+    },
+    {
+      "q": "In smartphone photography and computer screens, what two words was the term \"pixel\" shortened from?",
+      "answers": [
+        "Pinpoint X-Light",
+        "Photo Cell",
+        "Primary Matrix",
+        "Picture Element"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "First published in technical imaging papers by NASA Jet Propulsion Lab engineers in 1965."
+    },
+    {
+      "q": "In web browser error screens, what famous three-digit HTTP status code means \"Page Not Found\"?",
+      "answers": [
+        "404",
+        "500",
+        "200",
+        "301"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "200 means OK, 500 means Internal Server Error, and 404 is the universal \"Not Found\"."
+    },
+    {
+      "q": "Which playful virtual keychain pet from Japan swept playgrounds in 1997, beeping during class if you forgot to feed it or clean up after it?",
+      "answers": [
+        "Furby",
+        "Tamagotchi",
+        "Digimon",
+        "Beyblade"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Over 90 million egg-shaped Tamagotchis have been sold."
+    },
+    {
+      "q": "Launched by OpenAI in November 2022, what does the \"GPT\" in ChatGPT stand for?",
+      "answers": [
+        "Global Processing Terminal",
+        "General Predictive Text",
+        "Generative Pre-trained Transformer",
+        "Guided Prompt Technology"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Reached 100 million users in just two months."
+    },
+    {
+      "q": "Which Pretoria-born billionaire co-founded PayPal before leading electric automaker Tesla and rocket company SpaceX?",
+      "answers": [
+        "Elon Musk",
+        "Roelof Botha",
+        "David Sacks",
+        "Peter Thiel"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Gadgets, Internet & Tech Milestones",
+      "fact": "Attended Pretoria Boys High School before moving to Canada and the US."
+    },
+    {
+      "q": "In Star Wars, what glowing plasma-bladed weapon of the Jedi Order did Obi-Wan Kenobi call \"an elegant weapon for a more civilised age\"?",
+      "answers": [
+        "A Lightsaber",
+        "A Bowcaster",
+        "A Vibroblade",
+        "A Beskar Spear"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Powered by a Force-attuned kyber crystal inside the hilt."
+    },
+    {
+      "q": "At Hogwarts School of Witchcraft and Wizardry, what patched magical headwear reads each first-year student's mind to place them into Gryffindor, Hufflepuff, Ravenclaw, or Slytherin?",
+      "answers": [
+        "The Goblet of Fire",
+        "The Sorting Hat",
+        "The Pensieve",
+        "The Mirror of Erised"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Originally belonged to Hogwarts co-founder Godric Gryffindor."
+    },
+    {
+      "q": "In Star Trek, which half-human, half-Vulcan science officer gives the split-finger salute \"Live long and prosper\"?",
+      "answers": [
+        "Captain Kirk",
+        "Jean-Luc Picard",
+        "Mr. Spock",
+        "Lt. Commander Data"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Originator Leonard Nimoy adapted the Vulcan salute from a traditional priestly blessing gesture."
+    },
+    {
+      "q": "In Douglas Adams's The Hitchhiker's Guide to the Galaxy, what number does the supercomputer Deep Thought calculate as the \"Answer to the Ultimate Question of Life, the Universe, and Everything\"?",
+      "answers": [
+        "7",
+        "101",
+        "3.14",
+        "42"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Try typing \"the answer to life the universe and everything\" into Google's calculator!"
+    },
+    {
+      "q": "In Alien (1979), starring Sigourney Weaver as Ellen Ripley, what is the name of the commercial deep-space towing starship stalked by the Xenomorph?",
+      "answers": [
+        "USCSS Nostromo",
+        "USS Sulaco",
+        "Event Horizon",
+        "Serenity"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Named after Joseph Conrad's 1904 novel Nostromo."
+    },
+    {
+      "q": "In 2001: A Space Odyssey, what is the name of the calm, red-eyed shipboard computer that tells Dave: \"I'm sorry, Dave. I'm afraid I can't do that\"?",
+      "answers": [
+        "Skynet",
+        "HAL 9000",
+        "WOPR",
+        "MOTHER"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Each letter of H-A-L sits one step before I-B-M in the alphabet."
+    },
+    {
+      "q": "In Marvel's Guardians of the Galaxy, what are the only three words spoken repeatedly by the tree-like alien Groot (until one heroic exception)?",
+      "answers": [
+        "We rule space",
+        "Hold my branch",
+        "I am Groot",
+        "Follow Star-Lord"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Voiced across multiple languages by Vin Diesel himself!"
+    },
+    {
+      "q": "In Blade Runner (1982), what are the bioengineered androids hunted by Harrison Ford's Rick Deckard called?",
+      "answers": [
+        "Cylons",
+        "Synths",
+        "Autons",
+        "Replicants"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Tested for empathy using the fictional Voigt-Kampff eye test."
+    },
+    {
+      "q": "In Men in Black, what flashy silver pen-like gadget do Agents J and K use to wipe witnesses' memories?",
+      "answers": [
+        "A Neuralyzer",
+        "A Sonic Screwdriver",
+        "A Tricorder",
+        "A Noisy Cricket"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "\"Look right here please...\" *FLASH!*"
+    },
+    {
+      "q": "In Star Wars: The Mandalorian, what nickname did fans instantly give \"The Child\" (Grogu) long before his real name was revealed?",
+      "answers": [
+        "Little Jedi",
+        "Baby Yoda",
+        "Mini Jabba",
+        "Sprout"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Sci-Fi & Fantasy Worlds",
+      "fact": "Belongs to the same mysterious Force-sensitive species as Grand Master Yoda."
+    },
+    {
+      "q": "In October 2024, SpaceX made aerospace history by catching its giant Super Heavy Starship booster mid-air back on the launch tower using two giant mechanical arms nicknamed what?",
+      "answers": [
+        "The Eagle Claws",
+        "Sky Hooks",
+        "Mechazilla's \"Chopsticks\"",
+        "Titan Tongs"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Caught the 20-storey stainless-steel rocket booster right out of the sky at Boca Chica, Texas!"
+    },
+    {
+      "q": "Who became the first African in space (and the world's second self-funded space tourist) aboard Soyuz TM-34 in April 2002?",
+      "answers": [
+        "Mandla Maseko",
+        "Cobus van Rensburg",
+        "Mike Melvill",
+        "Mark Shuttleworth"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "South African tech entrepreneur who later founded Ubuntu Linux (Canonical)."
+    },
+    {
+      "q": "What does the \"Wi\" in Wi-Fi actually stand for according to the Wi-Fi Alliance?",
+      "answers": [
+        "Nothing — it was a catchy marketing play on \"Hi-Fi\" (not \"Wireless Fidelity\"!)",
+        "Wide Frequency",
+        "Wired Interface",
+        "Wave Internet"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Branding firm Interbrand coined \"Wi-Fi\" in 1999 because \"IEEE 802.11b Direct Sequence\" was unmarketable!"
+    },
+    {
+      "q": "Which NASA space telescope, launched on Christmas Day 2021 with a giant golden honeycomb mirror, succeeded Hubble to peer into the earliest galaxies?",
+      "answers": [
+        "Kepler Space Observatory",
+        "James Webb Space Telescope (JWST)",
+        "Voyager 1",
+        "Cassini-Huygens"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Orbits the Sun 1.5 million km away from Earth at Lagrange Point L2."
+    },
+    {
+      "q": "In computing, how many bits make up one standard byte?",
+      "answers": [
+        "4 bits",
+        "16 bits",
+        "8 bits",
+        "10 bits"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "And half a byte (4 bits) is officially called a \"nibble\"!"
+    },
+    {
+      "q": "Launched in 1977 and carrying a Golden Record of Earth's sounds and music, which NASA probe is the farthest human-made object from Earth, cruising through interstellar space?",
+      "answers": [
+        "Pioneer 10",
+        "New Horizons",
+        "Mariner 4",
+        "Voyager 1"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Over 24 billion kilometres away and still phoning home nearly half a century later!"
+    },
+    {
+      "q": "What iconic green cascading code rain streams down computer monitors in The Matrix — and what was it secretly made from by production designer Simon Whiteley?",
+      "answers": [
+        "Scanned characters from his wife's Japanese sushi cookbooks!",
+        "Encrypted Pentagon nuclear codes",
+        "Ancient Mayan calendar glyphs",
+        "Random binary multiplication tables"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Mirrored Japanese katakana characters straight out of sushi recipes!"
+    },
+    {
+      "q": "Which graphics chip company led by leather-jacket-wearing CEO Jensen Huang soared past $3 trillion in value powering the global AI boom?",
+      "answers": [
+        "Intel",
+        "NVIDIA",
+        "AMD",
+        "Qualcomm"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Originally founded in a Denny's roadside diner in 1993 to make 3D PC gaming cards!"
+    },
+    {
+      "q": "On an Apple keyboard or Mac shortcut, which symbol sits alongside \"Command\" (⌘) and looks like a looped four-leaf clover — originally borrowed from Swedish road signs?",
+      "answers": [
+        "Celtic knot",
+        "Infinity star",
+        "Looped square (\"Place of Interest\" sign)",
+        "Propeller crest"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Designer Susan Kare picked it from a Scandinavian campground sign meaning \"interesting landmark\"!"
+    },
+    {
+      "q": "In robotics and sci-fi, which author formulated the famous \"Three Laws of Robotics\" in his 1942 story Runaround?",
+      "answers": [
+        "Arthur C. Clarke",
+        "Philip K. Dick",
+        "Frank Herbert",
+        "Isaac Asimov"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Space, Inventions & Geek Showdown",
+      "fact": "Law 1: A robot may not injure a human being or, through inaction, allow a human being to come to harm."
+    },
+    {
+      "q": "In what year did Apple launch the very first iPhone?",
+      "answers": [
+        "2007",
+        "2005",
+        "2008",
+        "2009"
+      ],
+      "correct": 0,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Unveiled by Steve Jobs in January 2007 and went on sale June 29, 2007."
+    },
+    {
+      "q": "How many dots (pac-dots + power pellets) are on a classic original Pac-Man maze screen?",
+      "answers": [
+        "180",
+        "244",
+        "300",
+        "128"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "240 regular pac-dots plus 4 flashing corner power pellets."
+    },
+    {
+      "q": "In binary code, what decimal number does \"1010\" represent?",
+      "answers": [
+        "8",
+        "12",
+        "10",
+        "6"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "8 + 0 + 2 + 0 = 10."
+    }
+  ]
+}

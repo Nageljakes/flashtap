@@ -1,0 +1,644 @@
+{
+  "id": "set-11-mzansi-nostalgia-local",
+  "name": "Set 11: Mzansi Nostalgia & Lekker Local",
+  "badge": "Set 11 • Proudly Local",
+  "description": "Slang, SA Tunes, Schuster Laughs, Homegrown Inventions & Padkos Classics",
+  "questions": [
+    {
+      "q": "In South African English, if a friend promises to do something \"now-now\", when is it actually happening?",
+      "answers": [
+        "At this exact millisecond",
+        "Shortly / in a little while (sooner than \"just now\")",
+        "Next Tuesday",
+        "Never at all"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "In SA time: \"right now\" = immediately, \"now-now\" = soon, and \"just now\" = anywhere from 20 minutes to tomorrow!"
+    },
+    {
+      "q": "What everyday object are South Africans referring to when they tell you to turn left at the next \"robot\"?",
+      "answers": [
+        "Roundabout statue",
+        "Speed camera",
+        "Traffic light",
+        "Toll plaza"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Shortened from \"robotic traffic policeman\" when electric signals arrived in the 1920s."
+    },
+    {
+      "q": "If someone at a braai shouts \"Eish!\" or \"Yoh!\", what are they expressing?",
+      "answers": [
+        "Asking for the bill",
+        "Ordering two beers",
+        "Calling the dog",
+        "Surprise, shock, or exasperation"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Two of South Africa's most expressive one-word exclamations."
+    },
+    {
+      "q": "In local slang, what is a \"kota\" or \"spatlo\" bought from a township corner shop?",
+      "answers": [
+        "A hollowed-out quarter loaf of bread stuffed with chips, polony, cheese, and atchar",
+        "A vintage minibus taxi",
+        "A two-litre cold drink",
+        "A spicy chicken wing basket"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Derived from \"quarter\" loaf — closely related to Durban's Bunny Chow!"
+    },
+    {
+      "q": "When a South African calls their vehicle's storage compartment the \"cubbyhole\", what do Americans call it?",
+      "answers": [
+        "Trunk",
+        "Glove compartment (glovebox)",
+        "Sunroof",
+        "Hood"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Every SA road trip padkos stash starts in the cubbyhole."
+    },
+    {
+      "q": "What footwear is a South African wearing if they step out to the pool in \"slops\"?",
+      "answers": [
+        "Gumboots",
+        "Veldskoene",
+        "Flip-flops (thong sandals)",
+        "Running spikes"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Essential coastal uniform from Margate to Muizenberg."
+    },
+    {
+      "q": "When a South African family packs boiled eggs, frikkadels, sandwiches, and biltong in Tupperware for a long N1 road trip, what is that stash affectionately called?",
+      "answers": [
+        "Kosblik",
+        "Roosterkoek",
+        "Padkos",
+        "Potjiekos"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Literally \"road food\" — rules state you must start eating it before you even pass the first tollgate!"
+    },
+    {
+      "q": "If you're invited to a \"bring and braai\" (or \"dop en tjop\"), what does host etiquette expect you to arrive carrying?",
+      "answers": [
+        "Only paper plates and serviettes",
+        "Firewood and a cast-iron pot",
+        "Nothing — the host supplies everything",
+        "Your own meat to braai and your own drinks (plus maybe a salad or garlic bread)"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "The host provides the fire, salads, and hospitality; everyone brings their own chops and cooler box!"
+    },
+    {
+      "q": "If someone describes a party or meal as \"befok\" or \"lekker\", is that a compliment or an insult?",
+      "answers": [
+        "A terrible insult",
+        "A huge compliment (awesome / delicious)",
+        "A complaint about the weather",
+        "A request to turn down the music"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "High praise around any South African table."
+    },
+    {
+      "q": "What traditional suede leather ankle boots, first worn by 17th-century pioneers and farmers, are affectionately called \"vellies\"?",
+      "answers": [
+        "Espadrilles",
+        "Moccasins",
+        "Veldskoene",
+        "Brogues"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Mzansi Slang & Everyday Sayings",
+      "fact": "Literally \"field shoes\" — inspired by traditional Khoisan footwear design."
+    },
+    {
+      "q": "Which 1989 Mango Groove anthem features Claire Johnston's soaring vocals and a pennywhistle hook known by every South African?",
+      "answers": [
+        "Kaptein",
+        "Nkalakatha",
+        "Impi",
+        "Special Star"
+      ],
+      "correct": 3,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Written in tribute to kwela pennywhistle pioneer Spokes Mashiyane."
+    },
+    {
+      "q": "Which Cape Town live-electronic duo — Dominic Peters and David Poole — conquered Ibiza and global festivals blending house beats with live saxophone, flute, and double bass?",
+      "answers": [
+        "GoldFish",
+        "GoodLuck",
+        "Mi Casa",
+        "Beatenberg"
+      ],
+      "correct": 0,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Turned Clifton beach sunset sessions into an international touring sensation."
+    },
+    {
+      "q": "Which 2000 kwaito mega-banger by Mandoza guaranteed every person in a South African club or wedding hit the dancefloor instantly?",
+      "answers": [
+        "Sister Bettina",
+        "Nkalakatha",
+        "Shibobo",
+        "Vulindlela"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Crossed every cultural boundary in South Africa upon release in 2000."
+    },
+    {
+      "q": "Dubbed the \"MaBrrr\" and the \"Madonna of the Townships\", which iconic singer gave South Africa timeless hits like \"Weekend Special\" and \"Vulindlela\"?",
+      "answers": [
+        "Miriam Makeba",
+        "Yvonne Chaka Chaka",
+        "Brenda Fassie",
+        "Lira"
+      ],
+      "correct": 2,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Time magazine hailed her in 2001 as the undisputed Queen of African Pop."
+    },
+    {
+      "q": "Which Afrikaans sokkie superstar made \"Kaptein (Span Die Seile)\" and \"Loslappie\" mandatory late-night singalongs across South Africa?",
+      "answers": [
+        "Steve Hofmeyr",
+        "Juanita du Plessis",
+        "Robbie Wessels",
+        "Kurt Darren"
+      ],
+      "correct": 3,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "\"Kaptein, span die seile!\" has closed thousands of weddings and pub nights."
+    },
+    {
+      "q": "Formed in Witbank in 2000 and fronted for over two decades by Ross Learmonth, which South African rock band delivered anthems like \"Hello\" and \"She Always Gets What She Wants\"?",
+      "answers": [
+        "Watershed",
+        "Prime Circle",
+        "Just Jinjer",
+        "Seether"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "One of South Africa's biggest multi-platinum stadium rock exports."
+    },
+    {
+      "q": "Which South African singer won the inaugural Grammy Award for Best African Music Performance in 2024 with her viral global hit \"Water\"?",
+      "answers": [
+        "Sho Madjozi",
+        "Tyla",
+        "Makhadzi",
+        "Elaine"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Brought Johannesburg \"popiano\" (pop + amapiano) onto the global Billboard Top 10."
+    },
+    {
+      "q": "Which world-famous South African house music DJ and producer won the 2022 Grammy Award for Best Dance/Electronic Album for Subconsciously?",
+      "answers": [
+        "DJ Zinhle",
+        "Kabza De Small",
+        "Black Coffee",
+        "GoldFish"
+      ],
+      "correct": 2,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Born Nkosinathi Maphumulo, regular headliner from Ibiza to Madison Square Garden."
+    },
+    {
+      "q": "In 1998, Benni McCarthy rapped a verse on which TKZee stadium smash ahead of the France FIFA World Cup?",
+      "answers": [
+        "Palafala",
+        "Dlala Mapantsula",
+        "Mambotjie",
+        "Shibobo"
+      ],
+      "correct": 3,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Sampled Europe's \"The Final Countdown\" and became SA's greatest football anthem."
+    },
+    {
+      "q": "Which quirky comedian-singer gave South Africa the hilarious rugby dance craze \"Leeuloop\" in 2005?",
+      "answers": [
+        "Robbie Wessels",
+        "Casper de Vries",
+        "Barry Hilton",
+        "Schalk Bezuidenhout"
+      ],
+      "correct": 0,
+      "round": "Round 2 · SA Tunes, Sokkie & Anthems",
+      "fact": "Featured in a legendary Vodacom advert alongside John Smit and Victor Matfield."
+    },
+    {
+      "q": "Which master of candid-camera disguises created South African box-office comedy hits like Oh Schucks... It's Schuster!, Mr Bones, and Mama Jack?",
+      "answers": [
+        "Trevor Noah",
+        "Leon Schuster",
+        "Pieter-Dirk Uys",
+        "Marc Lottering"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Mr Bones held the record as the highest-grossing local film in SA for over a decade."
+    },
+    {
+      "q": "In the classic Afrikaans TV sitcom Orkney Snork Nie, what were the first names of the beloved Van Tonder couple (\"Ouboet\" and his family's household heads Hendrik & Maggie)?",
+      "answers": [
+        "Frik and Hessie",
+        "Koos and Tant Stienie",
+        "Hendrik and Maggie",
+        "Wimpie and Yollie"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "\"Bywoners!\" — Wimpie and Yollie were their iconic children."
+    },
+    {
+      "q": "What fictional Johannesburg hillside suburb gave its name to SABC 2's long-running Afrikaans soapie featuring Oppiekoffie café and Oom Oubaas?",
+      "answers": [
+        "Binnelanders",
+        "Egoli",
+        "Vetkoekpaleis",
+        "7de Laan (Hillside)"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Aired over 5,000 episodes between 2000 and 2023."
+    },
+    {
+      "q": "In Neill Blomkamp's Oscar-nominated 2009 sci-fi blockbuster set in Johannesburg, what was the numbered title of the restricted alien slum?",
+      "answers": [
+        "District 9",
+        "Sector 7",
+        "Zone 14",
+        "Area 51"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Starring Sharlto Copley as Wikus van der Merwe."
+    },
+    {
+      "q": "Which South African feature film starring Presley Chweneyagae won the Academy Award for Best Foreign Language Film in 2006?",
+      "answers": [
+        "Yesterday",
+        "Tsotsi",
+        "Sarafina!",
+        "My Octopus Teacher"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Adapted from Athol Fugard's novel."
+    },
+    {
+      "q": "In a legendary 1990s Cremora coffee creamer TV commercial, what immortal catchphrase did the frustrated husband utter on looking in the fridge?",
+      "answers": [
+        "Met eish, ja!",
+        "Make the circle bigger!",
+        "It's not inside, it's on top!",
+        "Yebo Gogo!"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Still quoted every time someone can't find the tomato sauce on the top shelf."
+    },
+    {
+      "q": "In Vodacom's beloved 1990s cellular adverts, which cheerful character greeted stranded motorist Michael de Pinna with \"Yebo Gogo\"?",
+      "answers": [
+        "Spud Milton",
+        "Corné & Twakkie",
+        "SuzelleDIY",
+        "Koleka / Professor Gogo (played by Ramolao Makhene)"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Turned \"Yebo Gogo\" into a nationwide catchphrase overnight."
+    },
+    {
+      "q": "Which Netflix nature documentary filmed in the icy Atlantic kelp forests off False Bay, Cape Town won the 2021 Oscar for Best Documentary Feature?",
+      "answers": [
+        "My Octopus Teacher",
+        "Chasing Coral",
+        "Blue Planet",
+        "Penguin Town"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Directed by Pippa Ehrlich and James Reed featuring diver Craig Foster."
+    },
+    {
+      "q": "Which sharp-witted South African satirist created the beloved koeksister-serving \"Tannie Evita Bezuidenhout\" of Bapetikosweti?",
+      "answers": [
+        "Casper de Vries",
+        "Nataniël",
+        "Pieter-Dirk Uys",
+        "Tolla van der Merwe"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Used fearless humour throughout the 1980s and 1990s to poke fun at politicians of every stripe."
+    },
+    {
+      "q": "In the 1980 international cult comedy The Gods Must Be Crazy, what everyday object thrown from a light aircraft turns Xi's Kalahari clan upside down?",
+      "answers": [
+        "A portable transistor radio",
+        "A pair of sunglasses",
+        "An empty glass Coca-Cola bottle",
+        "A golf ball"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Local TV, Ads & Schuster Laughs",
+      "fact": "Directed by South African filmmaker Jamie Uys."
+    },
+    {
+      "q": "Invented by Ferdinand Chauvier in Springs, Gauteng in 1974, which automatic swimming-pool cleaner became a backyard icon across the world?",
+      "answers": [
+        "Zodiac Vortex",
+        "Pool Gobbler",
+        "AquaBot",
+        "Kreepy Krauly"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "That rhythmic \"clack-clack-clack\" sound is pure South African summer."
+    },
+    {
+      "q": "Invented in Krugersdorp in the 1960s, which South African epoxy adhesive holds the distinction of being the only SA product sent to the Moon aboard NASA's Ranger spacecraft?",
+      "answers": [
+        "Pratley Putty",
+        "Q-Bond",
+        "Bostik Prestik",
+        "Pattex No More Nails"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "George Pratley developed it originally to insulate electrical terminal boxes in gold mines."
+    },
+    {
+      "q": "Invented in Pinetown, KwaZulu-Natal in 1950 — three years BEFORE American rival WD-40 — which blue-and-yellow moisture-repellent spray can sits in every SA garage (\"It's got 20 answers\")?",
+      "answers": [
+        "Spanjaard",
+        "Wynns Charge",
+        "Q20",
+        "Doom"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Mr Robertson invented Q20 in 1950 to stop coastal humidity stalling his Volkswagen Beetle's distributor cap!"
+    },
+    {
+      "q": "Invented in 1957 by South African CSIR genius Dr Trevor Wadley, what electronic microwave instrument revolutionised long-distance land surveying across the world?",
+      "answers": [
+        "The Tellurometer",
+        "The Theodolite",
+        "The Geiger Counter",
+        "The Seismograph"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Could measure 50 km distances to millimetre accuracy in minutes instead of weeks of chain surveying!"
+    },
+    {
+      "q": "In which small Eastern Cape town did Elizabeth Greyvensteyn start baking the buttermilk rusks that grew into the iconic \"Ouma Rusks\" brand during the Great Depression?",
+      "answers": [
+        "Cradock",
+        "Aliwal North",
+        "Somerset East",
+        "Molteno"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "\"Dip 'n Ouma!\" — baked from a church bazaar grant in 1939."
+    },
+    {
+      "q": "Where is the ONLY mountain region on planet Earth where authentic Rooibos (Aspalathus linearis) herbal tea grows naturally?",
+      "answers": [
+        "The Cederberg Mountains (Western Cape)",
+        "The Drakensberg",
+        "The Magaliesberg",
+        "The Outeniqua Mountains"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Protected with international Geographic Indicator (GI) status just like Champagne!"
+    },
+    {
+      "q": "Which crunchy, bright-orange cheese-flavoured maize snack features the mascot \"Nik the Nak\" in shades on the packet?",
+      "answers": [
+        "Ghost Pops",
+        "Simba NikNaks",
+        "Fritos",
+        "Chipniks"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Original Cheese NikNaks launched in South Africa in 1972."
+    },
+    {
+      "q": "Which octagonal fruit chutney bottled with a beige-and-brown label has been a staple on South African tables and inside bobotie since 1914?",
+      "answers": [
+        "All Gold Chutney",
+        "Wellington's Chutney",
+        "Mrs H.S. Ball's Chutney",
+        "Cross & Blackwell"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Amelia Ball began bottling her family peach-and-apricot recipe during WWI."
+    },
+    {
+      "q": "What radar ball-tracking technology used in international cricket, tennis, and PGA golf was originally invented by South African engineer Henri Johnson in Somerset West?",
+      "answers": [
+        "Snickometer",
+        "Hot Spot",
+        "VAR",
+        "FlightScope (and early SpeedGun radar tracking)"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "First deployed in international cricket in 1999 to measure bowling speeds and trajectories."
+    },
+    {
+      "q": "What sweet green-canned condensed milk treat, boiled unopened in water for hours until thick, turns into South Africa's favourite instant Peppermint Crisp tart filling?",
+      "answers": [
+        "Caramel Treat (boiled condensed milk)",
+        "Golden Syrup",
+        "Custard Powder",
+        "Maple Glaze"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Homegrown SA Inventions & Padkos Icons",
+      "fact": "Nestlé eventually pre-cooked it as Caramel Treat so nobody exploded cans on the stove!"
+    },
+    {
+      "q": "Which famous street in Vilakazi, Soweto is the only street in the world to have been home to TWO Nobel Peace Prize laureates?",
+      "answers": [
+        "Commissioner Street",
+        "Vilakazi Street",
+        "Long Street",
+        "Church Street"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Both Nelson Mandela and Archbishop Desmond Tutu lived on Vilakazi Street."
+    },
+    {
+      "q": "At the Bloukrans Bridge on the Garden Route, adventure seekers leap 216 metres in one of the world's highest commercial bridge jumps of what kind?",
+      "answers": [
+        "BASE parachute jump",
+        "Zip-line",
+        "Bungee jump",
+        "Abseil"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Straddles the border between the Eastern and Western Cape near Nature's Valley."
+    },
+    {
+      "q": "Which coastal town north of Cape Town is famous for its colony of African Penguins waddling freely at Boulders Beach?",
+      "answers": [
+        "Hermanus",
+        "Langebaan",
+        "Paternoster",
+        "Simon's Town"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Part of Table Mountain National Park along False Bay."
+    },
+    {
+      "q": "What giant hand-dug diamond excavation in Kimberley is celebrated as one of the deepest holes ever excavated without heavy machinery?",
+      "answers": [
+        "The Big Hole",
+        "Cullinan Pit",
+        "Jagersfontein Crater",
+        "Pilgrim's Rest Shaft"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Yielded over 2,700 kilograms of diamonds between 1871 and 1914."
+    },
+    {
+      "q": "Every August and September after winter rains, which arid Northern/Western Cape region transforms into a world-famous carpet of millions of wild daisies?",
+      "answers": [
+        "The Tankwa Karoo",
+        "Namaqualand",
+        "Mapungubwe",
+        "Magoebaskloof"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Home to over 3,500 plant species — hundreds found nowhere else on Earth."
+    },
+    {
+      "q": "Tucked into the Swartberg foothills near Oudtshoorn in the Klein Karoo, what magnificent 20-million-year-old limestone cavern network draws visitors from around the globe?",
+      "answers": [
+        "Sterkfontein Caves",
+        "Sudwala Caves",
+        "The Cango Caves",
+        "Echo Caves"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Famous for towering stalactites and the narrow \"Devil's Chimney\" squeeze."
+    },
+    {
+      "q": "At 3,106 carats uncut, what is the name of the largest gem-quality rough diamond ever found, discovered near Pretoria in 1905?",
+      "answers": [
+        "The Koh-i-Noor",
+        "The Eureka Diamond",
+        "The Lesotho Promise",
+        "The Cullinan Diamond"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Cut into the Great Star of Africa and set into the British Crown Jewels."
+    },
+    {
+      "q": "Which Eastern Cape surf town is world-famous for \"Supertubes\", widely rated one of the longest right-hand point breaks on the planet?",
+      "answers": [
+        "Jeffreys Bay (J-Bay)",
+        "Port Alfred",
+        "Coffee Bay",
+        "Cintsa"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Hosts the World Surf League Corona Open J-Bay."
+    },
+    {
+      "q": "Which flower — specifically the King variety — is the official national flower of South Africa?",
+      "answers": [
+        "Strelitzia (Bird of Paradise)",
+        "King Protea",
+        "Arum Lily",
+        "Namaqualand Daisy"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "Cynaroides boasts the largest flower head of the entire protea family."
+    },
+    {
+      "q": "At which headland in the Western Cape do the cold Atlantic and warm Indian oceans officially meet at the southernmost tip of the African continent?",
+      "answers": [
+        "Cape Point",
+        "Cape of Good Hope",
+        "Cape Agulhas",
+        "Robberg Peninsula"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Quirky Mzansi Places & Records",
+      "fact": "A classic trick question — Cape Agulhas sits roughly 150 km southeast and further south than Cape Point!"
+    },
+    {
+      "q": "How many official languages are recognised in the Constitution of South Africa (including South African Sign Language added in 2023)?",
+      "answers": [
+        "11",
+        "9",
+        "10",
+        "12"
+      ],
+      "correct": 3,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "South African Sign Language officially became the 12th official language in July 2023!"
+    },
+    {
+      "q": "How many provinces make up South Africa?",
+      "answers": [
+        "9 provinces",
+        "7 provinces",
+        "10 provinces",
+        "8 provinces"
+      ],
+      "correct": 0,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Replaced the old 4-province system in 1994."
+    },
+    {
+      "q": "What international dialing country code precedes South African phone numbers?",
+      "answers": [
+        "+26",
+        "+27",
+        "+254",
+        "+61"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Drop the leading zero and dial +27."
+    }
+  ]
+}

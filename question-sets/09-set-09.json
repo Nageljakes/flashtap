@@ -29,16 +29,16 @@
       "fact": "5 x 60 = 300 seconds."
     },
     {
-      "q": "What is the primary spirit used to make a classic Cuba Libre cocktail?",
+      "q": "Which clear distilled spirit mixes with Kahlúa coffee liqueur and fresh cream over ice to create \"The Dude's\" favourite cocktail, a White Russian?",
       "answers": [
-        "Vodka",
-        "Rum",
         "Gin",
-        "Bourbon"
+        "Bourbon",
+        "Ouzo",
+        "Vodka"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Round 1 · Taproom Trivia",
-      "fact": "Rum, cola, and fresh lime juice."
+      "fact": "Immortalised by Jeff Bridges in The Big Lebowski (1998)."
     },
     {
       "q": "Which bird is the national bird of South Africa?",
@@ -77,16 +77,16 @@
       "fact": "Dublin: home of St. James's Gate Brewery (Guinness)."
     },
     {
-      "q": "What is the common name for the dry meat snack made by stuffing sheep or beef casing with seasoned ground meat and drying it?",
+      "q": "What pickled curried fish dish, preserved with sliced onions, bay leaves, and turmeric sauce, is a traditional South African Easter staple?",
       "answers": [
-        "Boerewors",
-        "Droëwors",
-        "Salami",
-        "Chorizo"
+        "Smoorsnoek",
+        "Pickled Fish (Kerrievis)",
+        " Bokkoms",
+        "Perlemoen"
       ],
       "correct": 1,
       "round": "Round 1 · Taproom Trivia",
-      "fact": "Droëwors."
+      "fact": "Prepared days ahead so the sweet-and-tangy Malay spices soak into the firm white fish."
     },
     {
       "q": "What color is the middle stripe on the national flag of Germany?",
@@ -305,16 +305,16 @@
       "fact": "Won the Palme d'Or at Cannes in 1994."
     },
     {
-      "q": "In the Batman universe, what is the name of the fictional city protected by the Caped Crusader?",
+      "q": "In the Superman comics and films, what glowing green radioactive mineral from his home planet weakens the Man of Steel?",
       "answers": [
-        "Metropolis",
-        "Star City",
-        "Gotham City",
-        "Central City"
+        "Vibranium",
+        "Adamantium",
+        "Kryptonite",
+        "Unobtainium"
       ],
       "correct": 2,
       "round": "Round 3 · Sci-Fi, Superheroes & Hollywood",
-      "fact": "Metropolis is Superman's home; Gotham belongs to Batman."
+      "fact": "Fragments of the destroyed planet Krypton."
     },
     {
       "q": "Which actor played Indiana Jones in Raiders of the Lost Ark (1981)?",
@@ -341,16 +341,16 @@
       "fact": "Hidden behind the barrier between platforms 9 and 10."
     },
     {
-      "q": "What British rock band wrote and performed the iconic soundtrack to the 1986 film Highlander, including 'Princes of the Universe' and 'Who Wants to Live Forever'?",
+      "q": "In the 1985 classic Back to the Future, what speed in miles per hour must the DeLorean reach to trigger the flux capacitor?",
       "answers": [
-        "Queen",
-        "Def Leppard",
-        "Iron Maiden",
-        "Pink Floyd"
+        "77 mph",
+        "99 mph",
+        "100 mph",
+        "88 mph"
       ],
-      "correct": 0,
+      "correct": 3,
       "round": "Round 3 · Sci-Fi, Superheroes & Hollywood",
-      "fact": "Included on Queen's 1986 album A Kind of Magic."
+      "fact": "Requiring 1.21 gigawatts of electrical power!"
     },
     {
       "q": "What is the name of the green ogre who lives in a swamp alongside a talking Donkey in DreamWorks' hit animated film?",
@@ -377,16 +377,16 @@
       "fact": "A 'Suitcase': shot of Klipdrift followed by Passion Fruit soda."
     },
     {
-      "q": "What shooter is made by layering peppermint green liqueur with cream liqueur (Amarula)?",
+      "q": "What fiery layered party shooter combines Sambuca, Bailey's Irish Cream, and a float of Grand Marnier or Stroh Rum?",
       "answers": [
-        "Springbokkie",
         "B-52",
-        "Slippery Nipple",
-        "Jelly Baby"
+        "Melktertjie",
+        "Tequila Sunrise",
+        "Jägerbomb"
       ],
       "correct": 0,
       "round": "Round 4 · Cocktails, Shooters & Snacks",
-      "fact": "The national shot of South Africa: green and gold in a glass."
+      "fact": "Named after the long-range Boeing B-52 Stratofortress bomber."
     },
     {
       "q": "What triangular pastry snack filled with curried potatoes, peas, or spicy mince is beloved at South African parties?",
@@ -437,16 +437,16 @@
       "fact": "Crispy salted pork scratchings."
     },
     {
-      "q": "What Italian bitter liqueur, vibrant red in color, is the key ingredient in a Negroni cocktail alongside gin and sweet vermouth?",
+      "q": "Which herbal German digestif liqueur, featuring a stag and glowing cross on its green bottle, is brewed with 56 herbs and spices?",
       "answers": [
-        "Aperol",
-        "Campari",
-        "Cynar",
+        "Underberg",
+        "Jägermeister",
+        "Chartreuse",
         "Fernet-Branca"
       ],
       "correct": 1,
       "round": "Round 4 · Cocktails, Shooters & Snacks",
-      "fact": "Equal parts Campari, sweet red vermouth, and gin."
+      "fact": "Literally translates to \"Master Hunter\" in German."
     },
     {
       "q": "What is the classic Cape Malay dish made of spiced minced meat baked with an egg custard topping and bay leaves?",
@@ -557,16 +557,16 @@
       "fact": "Oslo: situated at the head of the Oslofjord."
     },
     {
-      "q": "What is the largest ocean on Earth, covering more surface area than all of the world's landmasses combined?",
+      "q": "Which mighty southern African river plunges over Victoria Falls on the border between Zambia and Zimbabwe?",
       "answers": [
-        "Atlantic Ocean",
-        "Indian Ocean",
-        "Pacific Ocean",
-        "Arctic Ocean"
+        "Limpopo River",
+        "Okavango River",
+        "Zambezi River",
+        "Gariep (Orange) River"
       ],
       "correct": 2,
       "round": "Round 5 · World Rivers, Lakes & Mountains",
-      "fact": "Covering over 165 million square kilometers."
+      "fact": "Known locally as Mosi-oa-Tunya — \"The Smoke That Thunders\"."
     },
     {
       "q": "Which mountain range stretches through Switzerland, France, Italy, Austria, and Germany?",
@@ -605,16 +605,16 @@
       "fact": "Wellington is the world's southernmost sovereign capital city."
     },
     {
-      "q": "What is the official world record time set by Wayde van Niekerk in the 400m sprint in Rio 2016 in seconds?",
+      "q": "How many lanes are marked in a standard Olympic-size swimming pool?",
       "answers": [
-        "42.95 seconds",
-        "43.03 seconds",
-        "43.18 seconds",
-        "43.45 seconds"
+        "6 racing lanes",
+        "12 racing lanes",
+        "5 racing lanes",
+        "8 racing lanes (often 10 total with outer buffer lanes)"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "43.03 seconds on 14 August 2016."
+      "fact": "50 metres long, 25 metres wide, with 8 active competition lanes."
     },
     {
       "q": "Approximately how many kilometers long is the full length of the Vaal River from its source near Breyten to its confluence with the Orange River?",
@@ -629,16 +629,16 @@
       "fact": "Approximately 1,120 km in length."
     },
     {
-      "q": "In what calendar year was the first ever Comrades Marathon run between Pietermaritzburg and Durban?",
+      "q": "Which dam on the Vaal River is South Africa's second-largest dam by surface area, featuring over 800 kilometres of shoreline?",
       "answers": [
-        "1910",
-        "1921",
-        "1932",
-        "1945"
+        "Vaal Dam",
+        "Hartbeespoort Dam",
+        "Sterkfontein Dam",
+        "Midmar Dam"
       ],
-      "correct": 1,
+      "correct": 0,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "24 May 1921, founded by Vic Clapham."
+      "fact": "Completed in 1938 and expanded in the 1950s."
     }
   ]
 }

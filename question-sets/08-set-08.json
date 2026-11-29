@@ -125,16 +125,16 @@
       "fact": "Wimpy opened its first South African restaurant in Durban in 1967."
     },
     {
-      "q": "In the 1992 Cricket World Cup in Australia, which South African fielder produced the most iconic flying run-out in history by diving headfirst into the stumps to dismiss Inzamam-ul-Haq?",
+      "q": "Nicknamed \"Zulu\", which hard-hitting Proteas all-rounder was named Player of the Tournament at the 1999 Cricket World Cup?",
       "answers": [
-        "Hansie Cronje",
-        "Jonty Rhodes",
-        "Kepler Wessels",
-        "Andrew Hudson"
+        "Albie Morkel",
+        "David Miller",
+        "Faf du Plessis",
+        "Lance Klusener"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Round 2 · Proteas Cricket & Global Cricket Icons",
-      "fact": "8 March 1992 in Brisbane: Jonty was airborne horizontally when he shattered the stumps."
+      "fact": "Averaged 140.50 with the bat and took 17 wickets in the 1999 World Cup."
     },
     {
       "q": "Who was the first South African batsman to score a triple century (311 not out) in Test cricket, achieving the feat at The Oval against England in 2012?",
@@ -209,16 +209,16 @@
       "fact": "Only 2 fielders outside the circle during Powerplay 1 (overs 1-10)."
     },
     {
-      "q": "Which South African wicketkeeper-batsman captained the Mumbai Indians and held the record for most dismissals by a keeper in Test history (555 dismissals)?",
+      "q": "Which Sri Lankan spin wizard holds the all-time world record with 800 Test match wickets?",
       "answers": [
-        "Dave Richardson",
-        "Mark Boucher",
-        "Quinton de Kock",
-        "AB de Villiers"
+        "Muttiah Muralitharan",
+        "Shane Warne",
+        "Anil Kumble",
+        "Rangana Herath"
       ],
-      "correct": 1,
+      "correct": 0,
       "round": "Round 2 · Proteas Cricket & Global Cricket Icons",
-      "fact": "Mark Boucher took 532 catches and 23 stumpings in 147 Tests."
+      "fact": "Reached his 800th wicket on the very final ball of his Test career in 2010."
     },
     {
       "q": "What is the international biennial Test cricket series played between England and Australia called?",
@@ -497,16 +497,16 @@
       "fact": "In the rolling hills of Zululand, KwaZulu-Natal."
     },
     {
-      "q": "What is the capital city of Greece, considered the cradle of Western civilization and democracy?",
+      "q": "What is the capital city of Egypt, straddling the Nile River near the Great Pyramids of Giza?",
       "answers": [
-        "Thessaloniki",
-        "Sparta",
-        "Athens",
-        "Corinth"
+        "Alexandria",
+        "Cairo",
+        "Luxor",
+        "Casablanca"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Round 5 · History & World Capitals",
-      "fact": "Athens, home of the Acropolis and Parthenon."
+      "fact": "Africa's largest metropolitan area."
     },
     {
       "q": "What is the oldest surviving colonial building in South Africa, constructed by the Dutch East India Company between 1666 and 1679 in Cape Town?",
@@ -617,28 +617,28 @@
       "fact": "16 December 1838."
     },
     {
-      "q": "How many total balls did Hashim Amla face when he scored his historic 311 not out at The Oval in 2012?",
+      "q": "In which Karoo town stands the massive Owl House sculpture garden created by eccentric artist Helen Martins?",
       "answers": [
-        "412 balls",
-        "478 balls",
-        "529 balls",
-        "610 balls"
+        "Graaff-Reinet",
+        "Sutherland",
+        "Nieu-Bethesda",
+        "Prince Albert"
       ],
       "correct": 2,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "Amla faced 529 balls across 790 minutes of batting."
+      "fact": "Features hundreds of cement and crushed-glass camels, owls, and pilgrims."
     },
     {
-      "q": "In what calendar year did construction of the Castle of Good Hope in Cape Town begin?",
+      "q": "In which Northern Cape Karoo town is the Southern African Large Telescope (SALT), the largest optical telescope in the Southern Hemisphere, situated?",
       "answers": [
-        "1652",
-        "1666",
-        "1679",
-        "1685"
+        "Carnarvon",
+        "Calvinia",
+        "Colesberg",
+        "Sutherland"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "Started in 1666 and completed in 1679."
+      "fact": "Chosen for its freezing, crystal-clear, light-pollution-free night skies."
     }
   ]
 }

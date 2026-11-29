@@ -101,16 +101,16 @@
       "fact": "Mieliepap: crumbly stywepap or smooth slappap served with sheba tomato relish."
     },
     {
-      "q": "What is the capital city of Italy?",
+      "q": "What is the vibrant capital city of Thailand?",
       "answers": [
-        "Milan",
-        "Florence",
-        "Rome",
-        "Venice"
+        "Phuket",
+        "Chiang Mai",
+        "Bangkok",
+        "Hanoi"
       ],
       "correct": 2,
       "round": "Round 1 · Taproom Warm-Up & General Quizzing",
-      "fact": "Rome: The Eternal City."
+      "fact": "Known in Thai as Krung Thep Maha Nakhon — \"City of Angels\"."
     },
     {
       "q": "In bowling, what term is used when you knock down all 10 pins with your first roll?",
@@ -269,16 +269,16 @@
       "fact": "Canadian rocker Bryan Adams from his album Reckless."
     },
     {
-      "q": "What legendary British singer and songwriter was born Farrokh Bulsara in Zanzibar?",
+      "q": "Which Australian rock band topped global charts in 1982 singing about a man in Brussels handing out a Vegemite sandwich in \"Down Under\"?",
       "answers": [
-        "David Bowie",
-        "Elton John",
-        "Freddie Mercury",
-        "George Michael"
+        "Midnight Oil",
+        "Men at Work",
+        "Crowded House",
+        "Savage Garden"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Round 3 · Radio Hits, One-Hit Wonders & Golden Oldies",
-      "fact": "Freddie Mercury of Queen, born in Stone Town, Zanzibar in 1946."
+      "fact": "Fronted by Colin Hay with that unmistakable flute riff."
     },
     {
       "q": "Which South African music legend was affectionately known as 'The White Zulu' and co-founded the bands Juluka and Savuka?",
@@ -449,16 +449,16 @@
       "fact": "Aniseed contains anethole, which turns cloudy (the louche effect) when water is added."
     },
     {
-      "q": "What type of pastry is used to create traditional South African baked custard melktert (milk tart)?",
+      "q": "What rich traditional Karoo braai delicacy wraps seasoned lamb's liver inside lacy caul fat (\"netvet\") so it crisps golden over hot coals?",
       "answers": [
-        "Puff pastry or sweet shortcrust",
-        "Filo pastry",
-        "Choux pastry",
-        "Sourdough"
+        "Pofadder",
+        "Kaiings",
+        "Skilpadjies",
+        "Frikkadels"
       ],
-      "correct": 0,
+      "correct": 2,
       "round": "Round 4 · Bar Snacks, Spirits & Kitchen Myths",
-      "fact": "Dusting ground cinnamon on top of the baked custard is non-negotiable!"
+      "fact": "Named \"little tortoises\" because the plump parcels resemble tiny tortoise shells on the grid!"
     },
     {
       "q": "Which South African craft gin distillery in the Karoo town of Richmond is famous for distilling botanicals from indigenous fynbos and wild juniper?",
@@ -521,16 +521,16 @@
       "fact": "A UNESCO World Heritage Site formed over 2 billion years ago."
     },
     {
-      "q": "What is the official judicial capital of South Africa, where the Supreme Court of Appeal is located?",
+      "q": "Carved over 160 kilometres across southern Namibia, which dramatic gorge is the largest canyon in Africa?",
       "answers": [
-        "Pretoria",
-        "Cape Town",
-        "Bloemfontein",
-        "Johannesburg"
+        "Oribi Gorge",
+        "Fish River Canyon",
+        "Sesriem Canyon",
+        "Kloof Gorge"
       ],
-      "correct": 2,
+      "correct": 1,
       "round": "Round 5 · Famous Landmarks, Oceans & Road Trips",
-      "fact": "Bloemfontein (Judicial), Pretoria (Administrative), Cape Town (Legislative)."
+      "fact": "Home to one of southern Africa's toughest five-day wilderness hiking trails."
     },
     {
       "q": "What is the largest island in the world that is not a continent?",

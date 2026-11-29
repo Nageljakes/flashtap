@@ -1,4 +1,12 @@
-#app { max-width: 620px; margin: 0 auto; padding: 22px 18px calc(120px + env(safe-area-inset-bottom)); }
+#app { max-width: 620px; margin: 0 auto; padding: 22px 18px calc(156px + env(safe-area-inset-bottom)); }
+.round-totals { width: 100%; max-width: 100%; overflow-x: auto; margin: 16px 0; border: 1px solid #ffffff30; border-radius: 12px; }
+.round-totals table { width: 100%; border-collapse: collapse; font-size: 13px; font-variant-numeric: tabular-nums; }
+.round-totals th, .round-totals td { padding: 10px 8px; text-align: right; border-bottom: 1px solid #ffffff20; white-space: nowrap; }
+.round-totals th:first-child { text-align: left; }
+.round-totals thead { background: #2b1f56; }
+.round-totals .me { background: #ffd60a15; }
+.round-totals .grand-total { color: #ffd60a; font-weight: 900; }
+.round-scroll-hint { margin-top: -8px; font-size: 12px; }
 
 /* join screen */
 :root { --venue: #ffd60a; }
@@ -135,30 +143,40 @@
   position: fixed;
   left: 50%;
   transform: translateX(-50%);
-  bottom: calc(16px + env(safe-area-inset-bottom));
-  display: flex;
-  gap: 18px;
+  bottom: calc(26px + env(safe-area-inset-bottom));
+  width: min(94vw, 430px);
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 6px;
+  padding: 8px 10px;
+  border-radius: 22px;
+  background: rgba(20, 14, 38, 0.88);
+  border: 1.5px solid rgba(255, 255, 255, 0.18);
+  backdrop-filter: blur(10px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.45);
   z-index: 30;
 }
 #reaction-bar button {
-  width: 64px;
-  height: 64px;
-  border-radius: 50%;
-  font-size: 30px;
-  background: rgba(255, 255, 255, 0.13);
-  border: 1.5px solid rgba(255, 255, 255, 0.2);
-  backdrop-filter: blur(8px);
-  transition: transform 0.08s;
+  width: 100%;
+  height: 44px;
+  border-radius: 14px;
+  font-size: 24px;
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  transition: transform 0.08s, background 0.12s;
   touch-action: manipulation;
   user-select: none;
   -webkit-user-select: none;
+  padding: 0;
+  display: grid;
+  place-items: center;
 }
-#reaction-bar button:active { transform: scale(1.22); }
+#reaction-bar button:active { transform: scale(1.22); background: rgba(255, 214, 10, 0.28); }
 .mini-float {
   position: fixed;
-  bottom: 100px;
+  bottom: 132px;
   z-index: 29;
-  font-size: 30px;
+  font-size: 32px;
   pointer-events: none;
   animation: rise 1.15s ease-out forwards;
 }
@@ -244,3 +262,74 @@
   opacity: 0.85;
 }
 #credit b { color: var(--venue); }
+
+/* surprise shooter modal & bar ticket */
+.shooter-voucher-bar {
+  display: block;
+  width: calc(100% - 24px);
+  max-width: 580px;
+  margin: 10px auto -8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #ffd60a, #ff9f1c);
+  color: #1b1035;
+  font-weight: 900;
+  font-size: 14px;
+  border: 0;
+  box-shadow: 0 8px 24px rgba(255, 214, 10, 0.35);
+  cursor: pointer;
+}
+.shooter-modal {
+  position: fixed;
+  inset: 0;
+  z-index: 85;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  background: rgba(10, 6, 26, 0.82);
+  backdrop-filter: blur(8px);
+}
+.shooter-box {
+  width: min(420px, 94vw);
+  padding: 26px 22px;
+  border-radius: 26px;
+  background: radial-gradient(circle at 50% 0%, rgba(255, 214, 10, 0.28), transparent 70%), linear-gradient(165deg, #34195b, #1c1134);
+  border: 2.5px solid #ffd60a;
+  box-shadow: 0 0 55px rgba(255, 214, 10, 0.4), 0 20px 60px rgba(0, 0, 0, 0.65);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+.shooter-modal.winner .shooter-box {
+  border-width: 3px;
+  background: radial-gradient(circle at 50% 0%, rgba(255, 214, 10, 0.42), transparent 72%), linear-gradient(165deg, #3f1d6b, #1d1238);
+}
+.sm-siren {
+  font-size: 12px;
+  font-weight: 900;
+  letter-spacing: 1px;
+  padding: 5px 14px;
+  border-radius: 999px;
+  background: rgba(255, 92, 122, 0.25);
+  border: 1px solid #ff5c7a;
+  color: #ffb3c6;
+}
+.sm-icon { font-size: 56px; line-height: 1.05; }
+.shooter-box h2 { font-size: 26px; font-weight: 900; color: #ffd60a; margin: 0; }
+.sm-name { font-size: 22px; font-weight: 900; color: #fff; }
+.sm-prize { font-size: 17px; font-weight: 800; color: #ffe599; }
+.sm-ticket {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 16px;
+  font-weight: 900;
+  padding: 10px 16px;
+  border-radius: 12px;
+  background: rgba(0, 0, 0, 0.4);
+  border: 1.5px dashed #ffd60a;
+  color: #fff;
+  width: 100%;
+}
+.sm-close { width: 100%; padding: 14px 20px; font-size: 18px; margin-top: 4px; }

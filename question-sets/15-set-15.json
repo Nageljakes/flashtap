@@ -1,0 +1,644 @@
+{
+  "id": "set-15-motorsport-wheels-adrenaline",
+  "name": "Set 15: Motorsport, Supercars & Adrenaline",
+  "badge": "Set 15 • Full Throttle",
+  "description": "F1, MotoGP, Legendary SA Cars & Bakkies, Aviation & Extreme Feats",
+  "questions": [
+    {
+      "q": "Revered for his bright yellow helmet and supernatural wet-weather car control, which Brazilian icon won three Formula 1 World Championships with McLaren in 1988, 1990, and 1991?",
+      "answers": [
+        "Nelson Piquet",
+        "Emerson Fittipaldi",
+        "Ayrton Senna",
+        "Rubens Barrichello"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Took 65 pole positions and 41 Grand Prix victories."
+    },
+    {
+      "q": "Which South African motorcycle GP legend won FOUR FIM World Championships — doing the 250cc and 350cc double back-to-back in 1978 and 1979 for Kawasaki?",
+      "answers": [
+        "Jon Ekerold",
+        "Paddy Driver",
+        "Greg Albertyn",
+        "Kork Ballington"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Inducted into the official MotoGP Legends Hall of Fame in 2018."
+    },
+    {
+      "q": "Set deep in Belgium's Ardennes forest, which classic Formula 1 circuit features the legendary flat-out uphill \"Eau Rouge / Raidillon\" sweep?",
+      "answers": [
+        "Circuit de Spa-Francorchamps",
+        "Zandvoort",
+        "Imola",
+        "Silverstone"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "At 7.004 km, Spa is the longest circuit on the modern F1 calendar."
+    },
+    {
+      "q": "In Formula 1, what flag is waved to order a lapped car to let a faster race leader pass safely?",
+      "answers": [
+        "Yellow and Red Striped Flag",
+        "Black Flag",
+        "Solid Blue Flag",
+        "White Flag"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Ignoring three blue-flag warnings earns a driver a time penalty."
+    },
+    {
+      "q": "Which street circuit on the French Riviera is the slowest, narrowest, and most glamorous race on the Formula 1 calendar, winding past a casino and yacht harbour?",
+      "answers": [
+        "Marina Bay (Singapore)",
+        "Baku City Circuit",
+        "Las Vegas Strip Circuit",
+        "Circuit de Monaco (Monte Carlo)"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Part of Motorsport's coveted \"Triple Crown\" alongside the Indy 500 and 24 Hours of Le Mans."
+    },
+    {
+      "q": "Which Dutch driver won four consecutive Formula 1 World Championships with Red Bull Racing from 2021 to 2024, backed by an army of orange-clad fans?",
+      "answers": [
+        "Max Verstappen",
+        "Lando Norris",
+        "Charles Leclerc",
+        "Fernando Alonso"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Set an all-time record winning 19 out of 22 grands prix in the 2023 season."
+    },
+    {
+      "q": "Nicknamed \"The Doctor\" and forever linked to bright yellow #46, which Italian legend won nine Grand Prix motorcycle World Championships?",
+      "answers": [
+        "Marc Márquez",
+        "Valentino Rossi",
+        "Giacomo Agostini",
+        "Casey Stoner"
+      ],
+      "correct": 1,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Turned MotoGP celebrations into theatre across a 26-season career."
+    },
+    {
+      "q": "What is the nickname of Ferrari's devoted scarlet-clad fanbase, especially famous at the Italian Grand Prix at Monza?",
+      "answers": [
+        "The Scuderia",
+        "The Azzurri",
+        "The Tifosi",
+        "The Corsa"
+      ],
+      "correct": 2,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Monza itself is revered as \"La Pista Magica\" — The Temple of Speed."
+    },
+    {
+      "q": "In modern Formula 1 cars, what do the three letters \"DRS\" stand for when the rear wing flap opens on straights for overtaking?",
+      "answers": [
+        "Downforce Recovery Spoiler",
+        "Direct Rear Slipstream",
+        "Dynamic Racing Stability",
+        "Drag Reduction System"
+      ],
+      "correct": 3,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Activated when a chasing car is within 1.0 second at the detection line."
+    },
+    {
+      "q": "Which seven-time Formula 1 World Champion stunned the sport by announcing a move from Mercedes to Ferrari for 2025?",
+      "answers": [
+        "Sir Lewis Hamilton",
+        "Jenson Button",
+        "Damon Hill",
+        "George Russell"
+      ],
+      "correct": 0,
+      "round": "Round 1 · Formula 1 & MotoGP Glory",
+      "fact": "Tied Michael Schumacher's 7 titles while holding the all-time records for poles and race wins (105+)."
+    },
+    {
+      "q": "In South African townships and car-culture folklore, which legendary homologation BMW E30 coupé earned the affectionate street name \"Gusheshe\"?",
+      "answers": [
+        "VW Golf GTI Mk1",
+        "BMW 325iS",
+        "Opel Kadett Superboss",
+        "Ford Cortina XR6"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Developed exclusively by BMW South Africa at Rosslyn to beat Opel on local racetracks!"
+    },
+    {
+      "q": "When Top Gear tried to destroy a redbak — dropping a wrecking ball on it, drowning it in the Bristol Channel, and blowing up a tower block underneath it — which unstoppable pickup drove into the studio under its own power?",
+      "answers": [
+        "Ford Ranger",
+        "Isuzu KB",
+        "Toyota Hilux",
+        "Nissan Hardbody"
+      ],
+      "correct": 2,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Built locally at Prospecton in Durban, the Hilux is South Africa's perennial top-selling vehicle."
+    },
+    {
+      "q": "Originally launched in vibrant Red, Yellow, and Blue in 1984 at Uitenhage (Kariega), which beloved South African hatchback stayed in production all the way until 2009?",
+      "answers": [
+        "Toyota Conquest Tazz",
+        "Fiat Uno Mia",
+        "Mazda 323 Sting",
+        "Volkswagen Citi Golf"
+      ],
+      "correct": 3,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Over 377,000 Citi Golfs rolled off the Kariega assembly line!"
+    },
+    {
+      "q": "What animal appears rearing up on its hind legs on BOTH Ferrari's yellow shield AND Porsche's Stuttgart crest?",
+      "answers": [
+        "A black horse (stallion)",
+        "A charging bull",
+        "A winged griffin",
+        "A crowned lion"
+      ],
+      "correct": 0,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Lamborghini famously uses the charging bull — Ferrari and Porsche both feature a black prancing horse!"
+    },
+    {
+      "q": "Why did Ferruccio Lamborghini decide to build his own V12 supercars in the 1960s?",
+      "answers": [
+        "He was Ferrari's chief aerodynamicist who got fired",
+        "He was a wealthy tractor manufacturer insulted by Enzo Ferrari when he complained about his Ferrari's clutch",
+        "He won an Italian lottery jackpot",
+        "He built fighter aircraft engines during WWII"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Discovered Ferrari was literally using the exact same Borg & Beck clutch fitted to Lamborghini's tractors!"
+    },
+    {
+      "q": "Which iconic German sports car has kept its flat-six (\"boxer\") engine mounted behind the rear axle continuously since 1964?",
+      "answers": [
+        "BMW M3",
+        "Audi R8",
+        "Porsche 911",
+        "Mercedes-AMG GT"
+      ],
+      "correct": 2,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Originally named the 901 until Peugeot objected to three-digit car names with a zero in the middle!"
+    },
+    {
+      "q": "Born in Durban, which legendary Formula 1 engineer designed Championship-winning Brabham and McLaren cars before creating the iconic three-seat McLaren F1 road supercar?",
+      "answers": [
+        "Adrian Newey",
+        "Gordon Murray",
+        "Colin Chapman",
+        "Ross Brawn"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Placed the driver's seat dead-centre in the McLaren F1 with a gold-foil-lined BMW V12 engine bay!"
+    },
+    {
+      "q": "What unique South African motorsport — born out of Soweto and now a sanctioned crowd-pulling spectacle with smoke, sparks, and passengers hanging out open doors — is known simply as what?",
+      "answers": [
+        "Spinning (Car Spinning)",
+        "Autocross",
+        "Gymkhana",
+        "Banger Racing"
+      ],
+      "correct": 0,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Immortalised by icons like Jeff James, Magesh, and Samkeliso \"SamSam\" Thubane in E30s."
+    },
+    {
+      "q": "Which iconic American \"pony car\" unveiled at the 1964 New York World's Fair features a galloping wild horse badge on its grille?",
+      "answers": [
+        "Chevrolet Camaro",
+        "Ford Mustang",
+        "Dodge Charger",
+        "Pontiac Firebird"
+      ],
+      "correct": 1,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Sold over 400,000 cars in its very first year, creating a whole new muscle-car class."
+    },
+    {
+      "q": "What do the three letters \"SUV\" stand for in the motoring world?",
+      "answers": [
+        "Suburban Urban Van",
+        "Standard Utility Wagon",
+        "Sport Utility Vehicle",
+        "Super All-Terrain Vehicle"
+      ],
+      "correct": 2,
+      "round": "Round 2 · SA Bakkie Culture & Iconic Cars",
+      "fact": "Now accounts for more than half of new passenger car sales globally."
+    },
+    {
+      "q": "Driving a locally built Gauteng Hilux for Toyota Gazoo Racing, which young South African star took multiple stage wins and finished 2nd overall at the 2025 Dakar Rally?",
+      "answers": [
+        "Saood Variawa",
+        "Henk Lategan",
+        "Brian Baragwanath",
+        "Guy Botterill"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Finished within minutes of victory after two gruelling weeks across Saudi Arabia!"
+    },
+    {
+      "q": "Held annually every June in France since 1923, which legendary endurance race challenges three-driver crews to cover the greatest distance over a full day and night?",
+      "answers": [
+        "24 Hours of Le Mans",
+        "Mille Miglia",
+        "Bathurst 1000",
+        "Daytona 500"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Portrayed on screen in the 2019 hit film Ford v Ferrari (Le Mans '66)."
+    },
+    {
+      "q": "Originally run from Paris across the Sahara to Senegal's capital in 1978, in which country has the Dakar Rally been staged since 2020?",
+      "answers": [
+        "Morocco",
+        "Saudi Arabia",
+        "Argentina",
+        "Namibia"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Moved from Africa to South America (2009–2019) and then to Saudi Arabia's Empty Quarter dunes in 2020."
+    },
+    {
+      "q": "Held on a tiny island in the Irish Sea since 1907 on closed public stone-wall roads at 200+ mph, what is widely called the most dangerous motorcycle race on Earth?",
+      "answers": [
+        "Pikes Peak Hill Climb",
+        "Macau Grand Prix",
+        "Isle of Man TT (Tourist Trophy)",
+        "Erzbergrodeo"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Riders lap the 60.7 km Snaefell Mountain Course past houses, pubs, and lampposts."
+    },
+    {
+      "q": "Known for his fearless motto \"If in doubt, flat out\", which flying Scotsman won the 1995 World Rally Championship in a blue-and-gold Subaru Impreza and lent his name to a classic gaming series?",
+      "answers": [
+        "Richard Burns",
+        "Carlos Sainz Sr.",
+        "Colin McRae",
+        "Sébastien Loeb"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Youngest WRC champion in history until Kalle Rovanperä broke his record in 2022."
+    },
+    {
+      "q": "In IndyCar's famous Indianapolis 500, what beverage do winners traditionally chug on Victory Lane instead of spraying Champagne?",
+      "answers": [
+        "A bottle of ice-cold Milk",
+        "Root Beer",
+        "Bourbon Whiskey",
+        "Orange Juice"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Started in 1936 when three-time winner Louis Meyer asked for buttermilk on a scorching afternoon."
+    },
+    {
+      "q": "Nicknamed \"The Green Hell\" by Jackie Stewart, which 20.8-kilometre German circuit through the Eifel forest has over 150 corners and lets the public pay per lap?",
+      "answers": [
+        "Hockenheimring",
+        "Nürburgring Nordschleife",
+        "Spa-Francorchamps",
+        "Red Bull Ring"
+      ],
+      "correct": 1,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Automakers use Nordschleife lap times as the ultimate benchmark for performance cars."
+    },
+    {
+      "q": "Which flamboyant American rally icon and co-founder of Hoonigan stunned hundreds of millions of YouTube viewers with his precision urban \"Gymkhana\" drift films?",
+      "answers": [
+        "Travis Pastrana",
+        "Tanner Foust",
+        "Ken Block",
+        "Colin McRae"
+      ],
+      "correct": 2,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Forever honoured with #43."
+    },
+    {
+      "q": "Slicing straight through towering folded sandstone cliffs between De Rust and Klaarstroom, which scenic Klein Karoo gorge crosses the Groot River 25 times?",
+      "answers": [
+        "Tradouw Pass",
+        "Garcia's Pass",
+        "Outeniqua Pass",
+        "Meiringspoort"
+      ],
+      "correct": 3,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Home to a 60-metre waterfall and an annual fast-paced half-marathon."
+    },
+    {
+      "q": "Held over eight gruelling days across the Western Cape mountains each March, what two-rider stage race is dubbed \"the Tour de France of mountain biking\"?",
+      "answers": [
+        "Absa Cape Epic",
+        "Sani2c",
+        "947 Ride Joburg",
+        "Cape Town Cycle Tour"
+      ],
+      "correct": 0,
+      "round": "Round 3 · Dakar, Rallies & Endurance Legends",
+      "fact": "Attracts Olympic champions and amateur warriors from over 50 countries."
+    },
+    {
+      "q": "Which sleek delta-winged Anglo-French airliner flew passengers across the Atlantic from London to New York in under 3 hours at twice the speed of sound (Mach 2)?",
+      "answers": [
+        "Boeing 747 Jumbo",
+        "Concorde",
+        "SR-71 Blackbird",
+        "Airbus A380"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Because it flew faster than Earth rotates westward, passengers landed in New York at an earlier local clock time than they took off from London!"
+    },
+    {
+      "q": "Which twin-deck passenger jet — capable of seating over 800 passengers in an all-economy layout — is the largest commercial passenger airliner ever built?",
+      "answers": [
+        "Boeing 777X",
+        "Lockheed C-5 Galaxy",
+        "Airbus A380",
+        "Boeing 787 Dreamliner"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Features two full-length passenger decks from nose to tail."
+    },
+    {
+      "q": "In 1997 in Nevada's Black Rock Desert, Royal Air Force fighter pilot Andy Green drove ThrustSSC to become the first car in history to break what barrier on land?",
+      "answers": [
+        "500 mph",
+        "1,000 mph",
+        "Zero-emission electric 400 mph",
+        "The Sound Barrier (763 mph / 1,227 km/h)"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Powered by two Rolls-Royce Phantom fighter jet afterburning turbofans — creating sonic booms across the desert floor!"
+    },
+    {
+      "q": "On which vast, flat mud pan in South Africa's Northern Cape did the supersonic Bloodhound LSR jet-and-rocket car clock over 1,000 km/h during desert speed trials?",
+      "answers": [
+        "Hakskeen Pan",
+        "Makgadikgadi Pan",
+        "Etosha Pan",
+        "Sossusvlei"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Over 300 local Mier community members cleared 16,500 tonnes of desert stones by hand across Hakskeen Pan!"
+    },
+    {
+      "q": "Which matte-black Cold War titanium reconnaissance jet — the Lockheed SR-71 \"Blackbird\" — evaded every missile ever fired at it simply by doing what?",
+      "answers": [
+        "Turning invisible on optical cameras",
+        "Accelerating above Mach 3.2 at 85,000 feet to outrun the missiles",
+        "Diving beneath ocean radar waves",
+        "Firing laser decoys backwards"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Over 4,000 missiles were fired at SR-71s; not a single Blackbird was ever shot down!"
+    },
+    {
+      "q": "In aviation, what bright orange crash-survivable cockpit voice and flight-data recorders are paradoxically called what?",
+      "answers": [
+        "Red cubes",
+        "Flight vaults",
+        "Black boxes",
+        "Telemetry canisters"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Painted international \"blaze orange\" with reflective strips so searchers can spot them easily underwater or in wreckage."
+    },
+    {
+      "q": "In December 1903 at Kitty Hawk, North Carolina, which two bicycle-making brothers achieved the first controlled, powered heavier-than-air human flight?",
+      "answers": [
+        "The Montgolfier Brothers",
+        "Charles Lindbergh & Chuck Yeager",
+        "Louis Blériot & Igor Sikorsky",
+        "Orville and Wilbur Wright"
+      ],
+      "correct": 3,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Orville's first flight lasted 12 seconds and covered 36.5 metres — shorter than a Boeing 747's wingspan!"
+    },
+    {
+      "q": "In the phonetic NATO aviation alphabet used by pilots and security radios, which words represent the letters \"B\", \"R\", and \"Z\"?",
+      "answers": [
+        "Bravo, Romeo, Zulu",
+        "Beta, Roger, Zebra",
+        "Baker, Radio, Zero",
+        "Boston, Ranger, Zenith"
+      ],
+      "correct": 0,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Standardised globally so accented voices crackle-free over radio are never confused."
+    },
+    {
+      "q": "What unit of speed — equal to one nautical mile per hour (1.852 km/h) — is used universally by both ships and aircraft?",
+      "answers": [
+        "A Fathom",
+        "A Knot",
+        "A League",
+        "A Furlong"
+      ],
+      "correct": 1,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Originates from sailors tossing a knotted rope overboard and counting how many knots slipped through their hands against a sandglass!"
+    },
+    {
+      "q": "In October 2012, Austrian skydiver Felix Baumgartner leaped from a helium capsule 39 kilometres up in the stratosphere — breaking what record during freefall?",
+      "answers": [
+        "He opened three parachutes in sequence",
+        "He landed without a parachute into a giant net",
+        "He broke the speed of sound (Mach 1.25 / 1,357 km/h) using only his body in freefall",
+        "He glided across the English Channel"
+      ],
+      "correct": 2,
+      "round": "Round 4 · Wings, Speed Records & Engineering",
+      "fact": "Sponsored by Red Bull Stratos, watched live by 8 million concurrent viewers."
+    },
+    {
+      "q": "In 2017, American climber Alex Honnold stunned the world (and won an Oscar for the documentary Free Solo) by climbing Yosemite's 900-metre El Capitan without what?",
+      "answers": [
+        "Climbing chalk",
+        "Shoes",
+        "Daylight",
+        "Any ropes, harnesses, or safety gear"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Completed the sheer granite face of Freerider in 3 hours and 56 minutes."
+    },
+    {
+      "q": "At Big Wave surfing mecca Nazaré in Portugal, underwater canyon funnels generate monster waves exceeding what staggering height ridden by tow-in surfers?",
+      "answers": [
+        "Over 24–26 metres (80+ feet — an 8-storey building!)",
+        "8 metres (26 feet)",
+        "12 metres (40 feet)",
+        "45 metres (150 feet)"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Sebastian Steudtner holds the Guinness World Record at Nazaré at 26.21 metres (86 feet)!"
+    },
+    {
+      "q": "In a full Ironman Triathlon, athletes swim 3.86 km, cycle 180.25 km, and immediately finish by running what distance?",
+      "answers": [
+        "A 21.1 km half-marathon",
+        "A full 42.2 km marathon",
+        "A 10 km sprint",
+        "A 50 km ultramarathon"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "All back-to-back within a strict 17-hour cutoff!"
+    },
+    {
+      "q": "What extreme winter sliding sport sends athletes hurtling head-first, face-down on a tiny flat sled down an icy bobsleigh track at over 130 km/h?",
+      "answers": [
+        "Luge",
+        "Curling",
+        "Skeleton",
+        "Biathlon"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Luge riders go feet-first on their backs; Skeleton riders dive head-first with their chin inches above solid ice!"
+    },
+    {
+      "q": "In October 2019 in Vienna, Kenyan marathon legend Eliud Kipchoge became the first human ever to run the 42.195 km marathon distance under what mythical barrier?",
+      "answers": [
+        "Under 2 hours 15 minutes",
+        "Under 1 hour 45 minutes",
+        "Under 2 hours 05 minutes",
+        "Under 2 hours (1:59:40)"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Maintained an astonishing 2 minutes 50 seconds per kilometre for 42 straight kilometres!"
+    },
+    {
+      "q": "Which fearless 1970s American motorcycle stuntman broke over 35 bones jumping buses at Wembley Stadium and attempting to rocket across Snake River Canyon?",
+      "answers": [
+        "Evel Knievel",
+        "Burt Munro",
+        "Eddie Kidd",
+        "Robbie Maddison"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Wore his trademark star-spangled white leather jumpsuit and cape."
+    },
+    {
+      "q": "In professional bull riding (PBR), how many seconds must a rider stay mounted on a bucking bull using only ONE hand to record a qualified score?",
+      "answers": [
+        "10 seconds",
+        "8 seconds",
+        "6 seconds",
+        "12 seconds"
+      ],
+      "correct": 1,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "If the rider's free hand touches the bull, himself, or his hat, he is instantly disqualified!"
+    },
+    {
+      "q": "Which Sherpa mountaineer stood alongside New Zealander Sir Edmund Hillary as the very first two climbers to reach the summit of Mount Everest on May 29, 1953?",
+      "answers": [
+        "Apa Sherpa",
+        "Nimsdai Purja",
+        "Tenzing Norgay",
+        "Reinhold Messner"
+      ],
+      "correct": 2,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Reached the 8,848 m roof of the world at 11:30 AM."
+    },
+    {
+      "q": "In scuba diving, ascending too rapidly causes dissolved gases to form dangerous bubbles in the bloodstream — an ailment nicknamed what?",
+      "answers": [
+        "Rapture of the Deep",
+        "Trench Foot",
+        "Vertigo Lock",
+        "The Bends (Decompression Sickness)"
+      ],
+      "correct": 3,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Named in the 1870s after Brooklyn Bridge caisson workers hunched over in joint pain."
+    },
+    {
+      "q": "Which South African big-wave surfer and adventurer won the prestigious Twiggy / XXL Big Wave World Tour multiple times and conquered Cortes Bank and Jaws?",
+      "answers": [
+        "Grant \"Twiggy\" Baker",
+        "Jordy Smith",
+        "Shaun Tomson",
+        "Bianca Buitendag"
+      ],
+      "correct": 0,
+      "round": "Round 5 · Extreme Feats & Adrenaline Trivia",
+      "fact": "Durban-born big-wave legend and three-time Big Wave World Tour champion."
+    },
+    {
+      "q": "How many tyres are fitted to a Formula 1 car on track, AND how fast was McLaren's 2023 world-record F1 pit stop to change all four?",
+      "answers": [
+        "4 tyres in 3.40 seconds",
+        "4 tyres in 1.80 seconds",
+        "4 tyres in 2.95 seconds",
+        "4 tyres in 0.90 seconds"
+      ],
+      "correct": 1,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "McLaren changed all four wheels on Lando Norris's car in Qatar 2023 in a mind-boggling 1.80 seconds!"
+    },
+    {
+      "q": "How many cylinders power a classic Bugatti Veyron or Chiron's quad-turbocharged \"W\" engine?",
+      "answers": [
+        "12 cylinders (V12)",
+        "10 cylinders (V10)",
+        "16 cylinders (W16)",
+        "8 cylinders (V8)"
+      ],
+      "correct": 2,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "An 8.0-litre quad-turbo W16 producing 1,001 to 1,500+ horsepower!"
+    },
+    {
+      "q": "On a standard manual 5-speed car gear knob (excluding reverse), how many forward gears are there?",
+      "answers": [
+        "4 forward gears",
+        "6 forward gears",
+        "3 forward gears",
+        "5 forward gears"
+      ],
+      "correct": 3,
+      "round": "Sudden-Death Tie-Breakers",
+      "fact": "Arranged in the classic H-pattern."
+    }
+  ]
+}

@@ -53,16 +53,16 @@
       "fact": "Founded in 1960 by George Halamandaris."
     },
     {
-      "q": "Which mammal is the only one capable of true, sustained flight?",
+      "q": "Which flightless bird is the largest living bird species on Earth by both height and weight?",
       "answers": [
-        "Flying Squirrel",
-        "Bat",
-        "Sugar Glider",
-        "Lemur"
+        "Emu",
+        "Emperor Penguin",
+        "Ostrich",
+        "Cassowary"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 1 · Counter Chat & Fun Trivia",
-      "fact": "Bats possess webbed wings for true powered flight."
+      "fact": "Native to Africa, an ostrich can sprint at up to 70 km/h and lays the largest eggs of any bird."
     },
     {
       "q": "What is the capital city of Spain?",
@@ -173,16 +173,16 @@
       "fact": "Victor Matfield's mastery of the lineout choked England's possession throughout the final."
     },
     {
-      "q": "Who was the legendary South African cricket captain who famously batted with a broken hand at the SCG against Australia in 2009?",
+      "q": "Known as the \"Mdingi Express\", which tireless Proteas fast bowler took 390 Test wickets and became the first South African to take 10 wickets at Lord's?",
       "answers": [
-        "Hansie Cronje",
-        "Graeme Smith",
-        "Shaun Pollock",
-        "Faf du Plessis"
+        "Kagiso Rabada",
+        "Makhaya Ntini",
+        "Lungi Ngidi",
+        "Monde Zondeki"
       ],
       "correct": 1,
       "round": "Round 2 · Cricket Centuries & Rugby Hat-Tricks",
-      "fact": "Graeme Smith walked out to bat at number 11 with a broken left hand and damaged elbow to try and save the Test."
+      "fact": "Beloved across South Africa for his boundless energy and infectious smile."
     },
     {
       "q": "In tennis, what Grand Slam tournament is played on traditional grass courts in London every July?",
@@ -233,16 +233,16 @@
       "fact": "Khotso Mokoena won South Africa's only medal at the 2008 Beijing Olympics."
     },
     {
-      "q": "In rugby league or union, how many points are awarded for an unconverted try in modern rugby union?",
+      "q": "In rugby union, how many points is a successful drop goal kicked during open play worth?",
       "answers": [
         "3 points",
+        "2 points",
         "4 points",
-        "5 points",
-        "6 points"
+        "1 point"
       ],
-      "correct": 2,
+      "correct": 0,
       "round": "Round 2 · Cricket Centuries & Rugby Hat-Tricks",
-      "fact": "Raised from 4 points to 5 points in 1992."
+      "fact": "Same value as a penalty goal — 3 crucial points."
     },
     {
       "q": "Which Seattle grunge band released the genre-defining 1991 album Nevermind, featuring 'Smells Like Teen Spirit'?",
@@ -449,16 +449,16 @@
       "fact": "Van Der Hum is flavored with Cape naartjie peels, brandy, and spices."
     },
     {
-      "q": "What popular burger topping consists of thinly sliced beef cured and dried, crumbled over the melted cheese?",
+      "q": "Founded by George Sombonos in Ridgeway, Johannesburg, which South African fried-chicken chain is famous for \"Hotwings\", \"Soulfire\" sauce, and hilarious spoof TV ads?",
       "answers": [
-        "Bacon bits",
-        "Biltong shavings",
-        "Pork crackling",
-        "Droëwors coins"
+        "Hungry Lion",
+        "Barcelos",
+        "Chicken Licken",
+        "Galito's"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 4 · Fast Food Empires & Secret Recipes",
-      "fact": "The biltong burger: a pub classic across South Africa."
+      "fact": "The largest non-American-owned fried chicken franchise in the world!"
     },
     {
       "q": "Which Mexican distilled spirit must be produced specifically within the Mexican state of Jalisco and designated regions, unlike general Mezcal?",
@@ -509,28 +509,28 @@
       "fact": "Table Mountain's sandstone and granite base dates back over 500-600 million years, making it six times older than the Himalayas."
     },
     {
-      "q": "In which city stands the colossal Roman amphitheater known as the Colosseum, completed in 80 AD?",
+      "q": "High in the Andes Mountains of Peru sits a 15th-century Inca citadel known as the \"Lost City of the Incas\". What is its name?",
       "answers": [
-        "Athens",
-        "Rome",
-        "Naples",
-        "Verona"
+        "Chichen Itza",
+        "Petra",
+        "Machu Picchu",
+        "Angkor Wat"
       ],
-      "correct": 1,
+      "correct": 2,
       "round": "Round 5 · Wonders of the Ancient & Modern World",
-      "fact": "The Flavian Amphitheatre, capable of holding up to 80,000 spectators."
+      "fact": "Rediscovered internationally by Hiram Bingham in 1911."
     },
     {
-      "q": "What is the deepest known location in the world's oceans, plunging nearly 11,000 meters down in the western Pacific?",
+      "q": "Carved directly into rose-red sandstone cliffs in southern Jordan, which ancient Nabataean city featured in Indiana Jones and the Last Crusade?",
       "answers": [
-        "Puerto Rico Trench",
-        "Mariana Trench (Challenger Deep)",
-        "Java Trench",
-        "Tonga Trench"
+        "Palmyra",
+        "Luxor",
+        "Babylon",
+        "Petra"
       ],
-      "correct": 1,
+      "correct": 3,
       "round": "Round 5 · Wonders of the Ancient & Modern World",
-      "fact": "Challenger Deep reaches approximately 10,994 meters below sea level."
+      "fact": "Nicknamed the \"Rose City\", famous for Al-Khazneh (The Treasury)."
     },
     {
       "q": "Which ivory-white marble mausoleum on the Yamuna river in Agra, India was commissioned in 1631 by Mughal Emperor Shah Jahan?",
@@ -569,16 +569,16 @@
       "fact": "Built around 1450 AD above the Sacred Valley."
     },
     {
-      "q": "What is the capital city of Germany, reunited after the fall of the Wall in 1989?",
+      "q": "Hidden in the jungles of Siem Reap, Cambodia, which vast 12th-century temple complex is the largest religious monument on Earth?",
       "answers": [
-        "Munich",
-        "Frankfurt",
-        "Berlin",
-        "Hamburg"
+        "Borobudur",
+        "Taj Mahal",
+        "Forbidden City",
+        "Angkor Wat"
       ],
-      "correct": 2,
+      "correct": 3,
       "round": "Round 5 · Wonders of the Ancient & Modern World",
-      "fact": "Berlin is the largest city in Germany by population and area."
+      "fact": "So iconic to Cambodia that Angkor Wat appears right in the middle of its national flag."
     },
     {
       "q": "What colossal suspension bridge in San Francisco, painted in 'International Orange', opened to traffic in 1937?",
@@ -629,16 +629,16 @@
       "fact": "216 meters (709 feet)."
     },
     {
-      "q": "In what calendar year did AB de Villiers score his 31-ball world record century against the West Indies at the Wanderers?",
+      "q": "How many players per team (including the goalkeeper) are in the swimming pool at one time during a regulation water polo match?",
       "answers": [
-        "2013",
-        "2014",
-        "2015",
-        "2016"
+        "7 players",
+        "6 players",
+        "8 players",
+        "5 players"
       ],
-      "correct": 2,
+      "correct": 0,
       "round": "Sudden-Death Tie-Breakers",
-      "fact": "18 January 2015."
+      "fact": "6 field swimmers plus 1 goalkeeper treading water continuously without touching the floor!"
     }
   ]
 }
