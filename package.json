@@ -1,7 +1,7 @@
 {
   "name": "flash-games",
   "version": "2.6.0",
-  "description": "FlashTap and FlashBingo — LAN game nights",
+  "description": "FlashTap, FlashBingo, MoneyBag & Monopoly — LAN game nights",
   "type": "module",
   "main": "electron/platform.cjs",
   "author": "Jaxtech (Nageljakes)",
@@ -9,14 +9,88 @@
   "engines": {
     "node": ">=18"
   },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "electron .",
+    "dist": "electron-builder",
+    "dist:win": "electron-builder --win --x64",
+    "dist:linux": "electron-builder --linux --x64"
+  },
   "dependencies": {
     "express": "^4.21.2",
     "msedge-tts": "^2.1.1",
     "qrcode": "^1.5.4",
     "socket.io": "^4.8.1"
   },
+  "devDependencies": {
+    "electron": "34.5.8",
+    "electron-builder": "^25.1.8"
+  },
   "allowScripts": {
-    "electron@34.5.8": true,
-    "electron-winstaller@5.4.0": true
+    "electron@34.5.8": true
+  },
+  "build": {
+    "appId": "com.jaxtech.flashgames",
+    "productName": "Flash Games",
+    "asar": false,
+    "directories": {
+      "output": "dist",
+      "buildResources": "build"
+    },
+    "files": [
+      "server.js",
+      "bingo-*.js",
+      "bingo-*.cjs",
+      "moneybag-server.js",
+      "monopoly-server.js",
+      "electron/**/*",
+      "data/**/*",
+      "public/**/*",
+      "question-sets/**/*",
+      "build/icon.ico",
+      "build/icon.png",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.ico",
+      "artifactName": "Flash-Games-Setup-${version}-win-${arch}.${ext}"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "shortcutName": "Flash Games"
+    },
+    "linux": {
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "icon": "build/icon.png",
+      "category": "Game",
+      "maintainer": "Jaxtech <nageljakes@gmail.com>",
+      "synopsis": "FlashTap, FlashBingo, MoneyBag & Monopoly — LAN game nights",
+      "description": "Self-hosted LAN party game suite (FlashTap, FlashBingo, MoneyBag, Monopoly) for event hosts and DJs.",
+      "artifactName": "Flash-Games-${version}-linux-${arch}.${ext}"
+    }
   }
 }
